@@ -1,3 +1,8 @@
+#define COLOSSUS_STATE_NORMAL "normal"
+#define COLOSSUS_STATE_SUNDER "sunder"
+#define COLOSSUS_STATE_DEAD "dead"
+#define COLOSSUS_STATE_HIBERNATING "hibernating"
+
 /mob/living/simple_animal/colossus
 	name = "entropic colossus"
 	desc = "A colossal monstrosity wrought of malign plating."
@@ -26,15 +31,19 @@
 	var/datum/sound_token/colossus_ambience = null
 	natural_weapon = /obj/item/natural_weapon/colossus
 
+	var/appearance_state = COLOSSUS_STATE_NORMAL
+	var/sunder_radius = 5
+	var/sunder_wait = 0.5 SECONDS
+
 /mob/living/simple_animal/colossus/Initialize()
 	. = ..()
 	update_icon()
-	set_light(2, 2, "#42a4ae")
 	colossus_ambience = GLOB.sound_player.PlayLoopingSound(src, "[type]-ambience", 'sound/coscult/colossus-ambience.ogg', volume = 100, range = 18, falloff = 2)
 
 	mind_initialize()
 	var/datum/cosmic_cultist/cultist = new(src.mind, FALSE)
 	cultist.grant_power(/datum/power/cosmic_cult/ingress/colossus)
+	cultist.grant_power(/datum/power/cosmic_cult/sunder)
 
 /mob/living/simple_animal/colossus/Destroy()
 	QDEL_NULL(colossus_ambience)
@@ -42,20 +51,85 @@
 
 /mob/living/simple_animal/colossus/on_update_icon()
 	ClearOverlays()
-	AddOverlays(list(
-		overlay_image(icon, "vfx-bg"),
-		emissive_appearance(icon, "vfx-bg"),
-		overlay_image(icon, "colossus"),
-		emissive_blocker(icon, "colossus"),
-		overlay_image(icon, "vfx-fg"),
-		emissive_appearance(icon, "vfx-fg")
-	))
+
+	switch (appearance_state)
+		if (COLOSSUS_STATE_NORMAL)
+			set_light(4, 2, "#42a4ae")
+			AddOverlays(list(
+				overlay_image(icon, "vfx-bg"),
+				emissive_appearance(icon, "vfx-bg"),
+				overlay_image(icon, "colossus"),
+				emissive_blocker(icon, "colossus"),
+				overlay_image(icon, "vfx-fg"),
+				emissive_appearance(icon, "vfx-fg")
+			))
+		if (COLOSSUS_STATE_SUNDER)
+			set_light(4, 2, "#42a4ae")
+			AddOverlays(list(
+				overlay_image(icon, "attacking"),
+			))
+		if (COLOSSUS_STATE_DEAD)
+			set_light(0)
+			AddOverlays(list(
+				overlay_image(icon, "dead"),
+			))
+		if (COLOSSUS_STATE_HIBERNATING)
+			set_light(2, 4, "#42a4ae")
+			AddOverlays(list(
+				overlay_image(icon, "hibernate"),
+				emissive_appearance(icon, "hibernate"),
+			))
 
 /mob/living/simple_animal/colossus/can_fall(anchor_bypass = FALSE, turf/location_override = loc)
 	return !HAS_FLAGS(pass_flags, PASS_FLAG_TABLE)
 
 /mob/living/simple_animal/colossus/can_overcome_gravity()
 	return HAS_FLAGS(pass_flags, PASS_FLAG_TABLE)
+
+/mob/living/simple_animal/colossus/death(gibbed, deathmessage, show_dead_message)
+	appearance_state = COLOSSUS_STATE_DEAD
+	. = ..()
+
+/mob/living/simple_animal/colossus/rejuvenate()
+	appearance_state = COLOSSUS_STATE_NORMAL
+	. = ..()
+
+/mob/living/simple_animal/colossus/proc/switch_appearance_state(state)
+	appearance_state = state
+	update_icon()
+
+/mob/living/simple_animal/colossus/proc/sunder_to(target)
+	var/location = get_turf(target)
+
+	forceMove(location)
+	do_cascade(location)
+	anchored = TRUE
+	facedir(SOUTH)
+	switch_appearance_state(COLOSSUS_STATE_SUNDER)
+	cosmic_cult_colossus_attack(location)
+	sleep(14)
+	switch_appearance_state(COLOSSUS_STATE_NORMAL)
+	anchored = FALSE
+
+/mob/living/simple_animal/colossus/proc/do_cascade(turf/location)
+	set waitfor = FALSE
+
+	sleep(sunder_wait)
+
+	new /obj/cosmic_cult/tile_attack(location)
+	visible_message(
+		SPAN_DANGER(SPAN_MALIGN("\the [src] unleashes a cascade of malign energy!")),
+		SPAN_DANGER(SPAN_MALIGN("You unleash a cascade of malign energy!")),
+		SPAN_DANGER(SPAN_MALIGN("You hear a wave of detonations approaching you.")),
+	)
+
+	sleep(sunder_wait)
+
+	for (var/radius in 1 to sunder_radius)
+		for (var/turf/turf as anything in RANGE_TURFS(location, radius) - RANGE_TURFS(location, radius-1))
+			new /obj/cosmic_cult/tile_attack(turf)
+
+		sleep(sunder_wait)
 
 /obj/item/natural_weapon/colossus
 	name = "malign fists"
@@ -93,3 +167,8 @@
 	force = old_force
 	if (!.)
 		return ..()
+
+#undef COLOSSUS_STATE_NORMAL
+#undef COLOSSUS_STATE_SUNDER
+#undef COLOSSUS_STATE_DEAD
+#undef COLOSSUS_STATE_HIBERNATING

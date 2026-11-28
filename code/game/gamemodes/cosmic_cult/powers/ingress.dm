@@ -20,6 +20,12 @@
 
 	cosmic_cult_ingress_vfx(airlock)
 
+	usr.visible_message(
+		SPAN_MALIGN("\the [src] forces \the [airlock] open!"),
+		SPAN_MALIGN("You force \the [airlock] open!"),
+		SPAN_MALIGN("You hear a strange burst of energy, followed by a door opening."),
+	)
+
 	airlock.unlock(TRUE)
 	airlock.open(TRUE)
 
