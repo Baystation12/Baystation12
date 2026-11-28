@@ -131,6 +131,12 @@
 
 		sleep(sunder_wait)
 
+/mob/living/simple_animal/colossus/get_overhead_text_x_offset()
+	return 16
+
+/mob/living/simple_animal/colossus/get_overhead_text_y_offset()
+	return 32
+
 /obj/item/natural_weapon/colossus
 	name = "malign fists"
 	attack_verb = list("smashed", "crushed", "pummeled")
