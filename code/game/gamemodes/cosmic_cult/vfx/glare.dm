@@ -13,6 +13,5 @@
 	time_out = 6
 
 /proc/cosmic_cult_glare_vfx(atom/target)
-	playsound(target.loc, 'sound/coscult/ability-glare.ogg', 75, FALSE)
-	new /obj/cosmic_cult/vfx/ability_glare(target.loc)
-	new /obj/cosmic_cult/light_fx/ability_glare(target.loc)
+	new /obj/cosmic_cult/vfx/ability_glare(get_turf(target))
+	new /obj/cosmic_cult/light_fx/ability_glare(get_turf(target))

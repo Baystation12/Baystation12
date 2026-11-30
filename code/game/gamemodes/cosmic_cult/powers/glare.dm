@@ -17,6 +17,7 @@
 
 /datum/power/cosmic_cult/malign_glare/execute(datum/cosmic_cultist/cultist, datum/action/cosmic_cult/action)
 	cosmic_cult_glare_vfx(cultist.owning_mind.current)
+	playsound(cultist.owning_mind.current.loc, 'sound/coscult/ability-glare.ogg', 75, FALSE)
 	do_area_flash(cultist.owning_mind.current, 8, 15, FLASH_PROTECTION_MODERATE, callback)
 
 	for(var/obj/machinery/light/L in view(8, cultist.owning_mind.current))

@@ -4,7 +4,9 @@ var/global/list/cosmic_debug_verbs = list(
 	/client/proc/cosmic_spawn_rift,
 	/client/proc/cosmic_increment_global_progress,
 	/client/proc/cosmic_check_global_progress,
-	/client/proc/cosmic_spawn_rift_wave
+	/client/proc/cosmic_spawn_rift_wave,
+	/client/proc/cosmic_grant_power,
+	/client/proc/cosmic_revoke_power,
 )
 
 /client/proc/cosmic_increment_progress(mob/target in world, delta as num)
@@ -64,3 +66,53 @@ var/global/list/cosmic_debug_verbs = list(
 
 	var/datum/antagonist/cosmic_cultist/cult = GLOB.cosmic_cult
 	to_chat(usr, SPAN_DEBUG("The Cosmic Cult is at [cult.progress] progress on tier [cult.tier], and needs [cult.get_target_progress(cult.tier + 1)] to get to tier [cult.tier + 1]"))
+
+/client/proc/pick_cosmic_power(name)
+	var/list/matches = typesof_filtered(/datum/power/cosmic_cult, name)
+
+	if (length(matches) == 0)
+		return null
+
+	var/chosen
+	if (length(matches) == 1)
+		chosen = matches[1]
+	else
+		chosen = input("Select a power", "Select Power", matches[1]) as null|anything in matches
+		if(!chosen)
+			return null
+
+	return chosen
+
+/client/proc/cosmic_grant_power(mob/target in world, object as text)
+	set category = "Cosmic Debug"
+	set name = "Grant Cosmic Power"
+
+	if(!check_rights(R_ADMIN))	return
+
+	if (!is_cosmic_cultist(target))
+		to_chat(usr, SPAN_DEBUG("[target] is not a Cosmic Cultist!"))
+		return
+
+	var/power = pick_cosmic_power(object)
+	if (!power)
+		return
+
+	target.mind.cosmic_cultist.grant_power(power)
+	to_chat(usr, SPAN_DEBUG("Granted [power] to \the [target]"))
+
+/client/proc/cosmic_revoke_power(mob/target in world, object as text)
+	set category = "Cosmic Debug"
+	set name = "Revoke Cosmic Power"
+
+	if(!check_rights(R_ADMIN))	return
+
+	if (!is_cosmic_cultist(target))
+		to_chat(usr, SPAN_DEBUG("[target] is not a Cosmic Cultist!"))
+		return
+
+	var/power = pick_cosmic_power(object)
+	if (!power)
+		return
+
+	target.mind.cosmic_cultist.revoke_power(power)
+	to_chat(usr, SPAN_DEBUG("Revoked [power] from \the [target]"))

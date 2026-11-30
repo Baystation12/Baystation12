@@ -385,6 +385,42 @@ INITIALIZE_IMMEDIATE(/atom/movable/renderer)
 	mouse_opacity = MOUSE_OPACITY_UNCLICKABLE
 	renderer_flags = RENDERER_FLAG_AUTO
 
+/atom/movable/renderer/nova
+	group = RENDER_GROUP_NONE
+	mouse_opacity = MOUSE_OPACITY_UNCLICKABLE
+
+	var/atom/movable/backdrop
+
+/atom/movable/renderer/nova/Initialize()
+	. = ..()
+	backdrop = new
+	backdrop.name = "[render_target] backdrop"
+	backdrop.icon = 'icons/effects/effects.dmi'
+	backdrop.icon_state = "white"
+	backdrop.color = "#808080"
+	backdrop.plane = plane
+	backdrop.layer = BACKGROUND_LAYER
+	backdrop.screen_loc = "SOUTHWEST to NORTHEAST"
+	backdrop.mouse_opacity = MOUSE_OPACITY_UNCLICKABLE
+	backdrop.appearance_flags = DEFAULT_APPEARANCE_FLAGS | NO_CLIENT_COLOR
+	owner?.my_client?.screen += backdrop
+
+/atom/movable/renderer/nova/Destroy()
+	owner?.my_client?.screen -= backdrop
+	QDEL_NULL(backdrop)
+	return ..()
+
+/atom/movable/renderer/nova/positive
+	name = "Nova Positive Effect"
+	plane = NOVA_POSITIVE_PLANE
+	render_target_name = NOVA_POSITIVE_TARGET
+	renderer_flags = RENDERER_FLAG_AUTO
+
+/atom/movable/renderer/nova/negative
+	name = "Nova Negative Effect"
+	plane = NOVA_NEGATIVE_PLANE
+	render_target_name = NOVA_NEGATIVE_TARGET
+	renderer_flags = RENDERER_FLAG_AUTO
 
 //Similar to warp but not as strong
 /atom/movable/renderer/heat
@@ -446,6 +482,16 @@ INITIALIZE_IMMEDIATE(/atom/movable/renderer)
 		type = "displace",
 		render_source = SHOCKWAVE_EFFECT_TARGET,
 		size = SHOCKWAVE_ABERRATION_SIZE
+	)
+	filters += filter(
+		type = "displace",
+		render_source = NOVA_POSITIVE_TARGET,
+		size = NOVA_ABERRATION_SIZE
+	)
+	filters += filter(
+		type = "displace",
+		render_source = NOVA_NEGATIVE_TARGET,
+		size = -NOVA_ABERRATION_SIZE
 	)
 	// these are split out to the /atom/movable/renderer/chromatic_abberation renderers
 	relay.filters += filter(

@@ -48,6 +48,11 @@
 #define SHOCKWAVE_EFFECT_PLANE -2
 #define SHOCKWAVE_EFFECT_TARGET "*shockwave"
 
+#define NOVA_POSITIVE_PLANE -6
+#define NOVA_POSITIVE_TARGET "*nova_positive"
+#define NOVA_NEGATIVE_PLANE -5
+#define NOVA_NEGATIVE_TARGET "*nova_negative"
+
 #define DEFAULT_PLANE                   1
 	#define PLATING_LAYER               1
 	//ABOVE PLATING
@@ -190,6 +195,9 @@
 
 /// Pixels of displacement at full shockwave strength.
 #define SHOCKWAVE_ABERRATION_SIZE 28
+
+/// Pixels of displacement at full nova strength.
+#define NOVA_ABERRATION_SIZE 16
 
 /// Modifier for how much the red/blue channels diverge from the green in the shockwave aberration
 #define SHOCKWAVE_ABERRATION_VARIANCE 0.25
