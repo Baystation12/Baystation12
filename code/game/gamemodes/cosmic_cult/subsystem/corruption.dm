@@ -33,10 +33,12 @@ PROCESSING_SUBSYSTEM_DEF(cosmic_corruption)
 	var/next_tick = 0
 	var/list/candidates = list()
 
-/datum/extension/cosmic_cult/corruptor/New(holder)
+/datum/extension/cosmic_cult/corruptor/New(holder, mobile = FALSE, conversion_time = 8 SECONDS)
 	..()
 	START_PROCESSING(SScosmic_corruption, src)
-	next_tick = world.time + conversion_time
+	src.mobile = mobile
+	src.conversion_time = conversion_time
+	next_tick = world.time + src.conversion_time
 	rebuild_candidates()
 	convert(get_turf(holder))
 

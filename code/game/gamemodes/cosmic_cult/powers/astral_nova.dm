@@ -25,6 +25,12 @@
 	P.firer = usr
 	P.target = true_target
 
+	usr.visible_message(
+		SPAN_DANGER(SPAN_MALIGN("\The [usr] hurls a blast of astral energy!")),
+		SPAN_DANGER(SPAN_MALIGN("You hurl a blast of astral energy!")),
+		SPAN_DANGER(SPAN_MALIGN("You hear a large amount of energy collapse into a single point."))
+	)
+
 	return TRUE
 
 /obj/cosmic_cult/astral_nova
@@ -39,6 +45,9 @@
 	var/mob/firer
 	var/atom/target
 	var/gravity_pull_range = 4
+	var/damage = 20
+
+	var/impacting = FALSE
 
 	plane = EFFECTS_ABOVE_LIGHTING_PLANE
 	layer = ABOVE_LIGHTING_LAYER
@@ -47,6 +56,8 @@
 
 /obj/cosmic_cult/astral_nova/Initialize()
 	. = ..()
+
+	set_extension(src, /datum/extension/cosmic_cult/corruptor, TRUE, 1 SECONDS)
 	playsound(src.loc, 'sound/coscult/ability-nova-cast.ogg', 75, FALSE, 4, falloff = 4)
 	update_icon()
 	START_PROCESSING(SSobj, src)
@@ -59,10 +70,13 @@
 
 /obj/cosmic_cult/astral_nova/Process()
 	step_towards(src, target)
-	if (QDELETED(src))
+	if (impacting || QDELETED(src))
 		return
 
 	for(var/atom/affected in orange(gravity_pull_range, src))
+		if (affected == firer)
+			continue
+
 		affected.singularity_pull(src, 0)
 		if (QDELETED(src))
 			return
@@ -74,14 +88,36 @@
 	collided_with(atom)
 
 /obj/cosmic_cult/astral_nova/proc/collided_with(atom/atom)
-	if (firer == atom || QDELETED(src))
+	if (firer == atom || impacting || QDELETED(src))
 		return
 
 	if (!atom.density)
 		return
 
-	playsound(src.loc, 'sound/coscult/ability-nova-impact.ogg', 75, FALSE, 4, falloff = 4)
+	impacting = TRUE
+	var/turf/impact = get_turf(atom)
+	var/glide_time = world.icon_size / glide_size * world.tick_lag
+	animate(src, pixel_x = (impact.x - x) * world.icon_size, pixel_y = (impact.y - y) * world.icon_size, time = glide_time)
+	addtimer(new Callback(src, PROC_REF(detonate), atom), glide_time)
+
+/obj/cosmic_cult/astral_nova/proc/detonate(atom/atom)
+	if (QDELETED(src) || QDELETED(atom))
+		return
+
+	impacting = FALSE
+	playsound(get_turf(src), 'sound/coscult/ability-nova-impact.ogg', 75, FALSE, 4, falloff = 4)
 	cosmic_cult_glare_vfx(atom)
+
+	visible_message(
+		SPAN_DANGER(SPAN_MALIGN("\The [src] crashes into \the [atom]!")),
+		SPAN_DANGER(SPAN_MALIGN("You hear a large amount of energy crash into something."))
+	)
+
+	if (isliving(atom))
+		var/mob/living/living = atom
+		living.apply_damage(damage, DAMAGE_BURN)
+		do_individual_flash(atom, 15)
+
 	qdel(src)
 
 /obj/cosmic_cult/astral_nova/on_update_icon()
