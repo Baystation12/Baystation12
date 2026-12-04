@@ -1022,9 +1022,9 @@
 		if(wear_id)
 			var/obj/item/card/id/I = wear_id.GetIdCard()
 			if(I)
-				var/datum/job/J = SSjobs.get_by_title(I.GetJobName())
-				if(J)
-					holder.icon_state = J.hud_icon
+				var/job_name = I.GetJobName()
+				var/datum/job/J = SSjobs.get_by_title(job_name)
+				holder.icon_state = J ? J.hud_icon : "hud[ckey(job_name)]"
 
 		hud_list[ID_HUD] = holder
 
