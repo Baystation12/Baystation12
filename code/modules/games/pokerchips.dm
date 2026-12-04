@@ -1,7 +1,7 @@
 // chip sprites from this PR: https://github.com/new-frontiers-14/frontier-station-14/pull/4445
 
 /obj/item/stack/pokerchip
-	name = ""
+	name = "pokerchip stack"
 	singular_name = "Poker chip"
 	plural_name = "Poker chips"
 	icon = 'icons/obj/pokerchips.dmi'
@@ -73,22 +73,22 @@
 /obj/item/stack/pokerchip/proc/update()
 	SetName(get_stack_name())
 	if(amount>1 && value > 1)
-		SetName("[name] [plural_name]")
+		SetName("[plural_name]")
 		desc = "A stack of poker chips. These are worth [value] credits each."
 		gender = PLURAL
 		icon_state = plural_icon_state
 	else if(amount>1)
-		SetName("[name] [plural_name]")
+		SetName("[plural_name]")
 		desc = "A stack of poker chips. These are worth one credit each."
 		icon_state = plural_icon_state
 		gender = PLURAL
 	else if(value > 1)
-		SetName("[name] [plural_name]")
+		SetName("[plural_name]")
 		desc = "A poker chip. This are worth [value] credits each."
 		gender = NEUTER
 		icon_state = base_state
 	else
-		SetName("[name] [singular_name]")
+		SetName("[singular_name]")
 		desc = "A poker chip. This one is worth one credit."
 		gender = NEUTER
 		icon_state = base_state

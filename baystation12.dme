@@ -1246,6 +1246,7 @@
 #include "code\game\objects\items\weapons\storage\fancy\egg_box.dm"
 #include "code\game\objects\items\weapons\storage\fancy\matchbox.dm"
 #include "code\game\objects\items\weapons\storage\fancy\pencilcase.dm"
+#include "code\game\objects\items\weapons\storage\fancy\pokerchipbox.dm"
 #include "code\game\objects\items\weapons\storage\fancy\vials.dm"
 #include "code\game\objects\items\weapons\storage\fancy\smokable\_smokable.dm"
 #include "code\game\objects\items\weapons\storage\fancy\smokable\antag.dm"
