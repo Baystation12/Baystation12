@@ -153,16 +153,18 @@ SUBSYSTEM_DEF(machines)
 		propagate_network(cable, cable.powernet)
 
 
-/datum/controller/subsystem/machines/proc/setup_atmos_machinery(list/machines)
+/datum/controller/subsystem/machines/proc/setup_atmos_machinery(list/machines, silent = FALSE)
 	set background = TRUE
 	var/list/atmos_machines = list()
 	for (var/obj/machinery/atmospherics/machine in machines)
 		atmos_machines += machine
-	report_progress("Initializing atmos machinery")
+	if (!silent)
+		report_progress("Initializing atmos machinery")
 	for (var/obj/machinery/atmospherics/machine as anything in atmos_machines)
 		machine.atmos_init()
 		CHECK_TICK
-	report_progress("Initializing pipe networks")
+	if (!silent)
+		report_progress("Initializing pipe networks")
 	for (var/obj/machinery/atmospherics/machine as anything in atmos_machines)
 		machine.build_network()
 		CHECK_TICK
