@@ -311,10 +311,10 @@ meteor_act
 	var/obj/item/organ/external/affecting = get_organ(user.zone_sel.selecting)
 	if(!affecting || !BP_IS_ROBOTIC(affecting))
 		to_chat(user, SPAN_WARNING("That limb isn't robotic."))
-		return -1
+		return NO_EMAG_ACT
 	if(affecting.status & ORGAN_SABOTAGED)
 		to_chat(user, SPAN_WARNING("[src]'s [affecting.name] is already sabotaged!"))
-		return -1
+		return NO_EMAG_ACT
 	to_chat(user, SPAN_NOTICE("You sneakily slide [emag_source] into the dataport on [src]'s [affecting.name] and short out the safeties."))
 	affecting.status |= ORGAN_SABOTAGED
 	return 1
