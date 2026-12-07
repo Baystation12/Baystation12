@@ -87,7 +87,9 @@ var/global/const/FINGERPRINT_COMPLETE = 6
 		if (H.gloves && H.gloves.body_parts_covered & HANDS && H.gloves != src)
 			if(istype(H.gloves, /obj/item/clothing/gloves)) //Don't add prints if you are wearing gloves.
 				var/obj/item/clothing/gloves/G = H.gloves
-				if(!G.clipped) //Fingerless gloves leave prints.
+				var/obj/item/organ/external/hand = H.organs_by_name[H.hand ? BP_L_HAND : BP_R_HAND]
+
+				if(!G.clipped || (hand && (hand.limb_flags & ORGAN_FLAG_COVERED_BY_CLIPPED_GLOVES))) // Fingerless gloves leave prints. Unless you're an unat.
 					return 0
 			else if(prob(75))
 				return 0
