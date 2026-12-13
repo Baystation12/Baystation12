@@ -7,6 +7,12 @@
 	obj_flags = OBJ_FLAG_NOFALL
 
 
+/obj/structure/broken_door/firedoor
+	name = "broken emergency shutter"
+	desc = "An emergency shutter that's been completely and forcefully broken open. There's barely anything left to salvage."
+	icon = 'icons/obj/doors/hazard/door.dmi'
+
+
 /obj/structure/broken_door/get_interactions_info()
 	. = ..()
 	.[CODEX_INTERACTION_WELDER] = "<p>Dismantles \the [initial(name)]. Costs 1 unit of fuel and provides 1 sheet of steel.</p>"
