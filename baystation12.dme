@@ -697,6 +697,7 @@
 #include "code\game\gamemodes\cosmic_cult\subsystem\corruption.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\areas.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\breach.dm"
+#include "code\game\gamemodes\cosmic_cult\tileset\breach_landmark.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\flooring.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\flooring_turf.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\font.dm"
