@@ -9,9 +9,20 @@
 	// tier
 	var/tier = 0
 
+	// whether the power is passive and lacks an action
+	var/passive = FALSE
+
 // executes the power
 /datum/power/cosmic_cult/proc/execute(datum/cosmic_cultist/cultist, datum/action/cosmic_cult/action)
 	return FALSE
+
+// applies this power to a body
+/datum/power/cosmic_cult/proc/apply_to_body(mob/living/cultist)
+	return
+
+// removes this power from a body
+/datum/power/cosmic_cult/proc/remove_from_body(mob/living/cultist)
+	return
 
 // gets a target
 /datum/power/cosmic_cult/proc/get_target(datum/cosmic_cultist/cultist)

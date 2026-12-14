@@ -38,10 +38,9 @@ GLOBAL_ALIST_EMPTY(cosmic_cult_power_instances)
 	if (!active_powers[T])
 		return
 
+	var/datum/power/cosmic_cult/power = get_power_instance(T)
 	var/datum/action/cosmic_cult/action = active_powers[T]
-	if (!istype(action))
-		var/datum/power/cosmic_cult/power = get_power_instance(T)
-
+	if (!istype(action) && !power.passive)
 		action = new
 		action.name = power.name
 		action.desc = power.desc
@@ -52,7 +51,10 @@ GLOBAL_ALIST_EMPTY(cosmic_cult_power_instances)
 
 		active_powers[T] = action
 
-	action.Grant(body)
+	if (istype(action))
+		action.Grant(body)
+
+	power.apply_to_body(body)
 
 // revokes a power from the cosmic cultist
 /datum/cosmic_cultist/proc/revoke_power(T)
@@ -71,6 +73,9 @@ GLOBAL_ALIST_EMPTY(cosmic_cult_power_instances)
 /datum/cosmic_cultist/proc/revoke_power_from_body(T, mob/living/body)
 	if (!ispath(T, /datum/power/cosmic_cult))
 		return
+
+	var/datum/power/cosmic_cult/power = get_power_instance(T)
+	power.remove_from_body(body)
 
 	var/datum/action/cosmic_cult/action = active_powers[T]
 	if (!istype(action))
