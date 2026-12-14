@@ -691,6 +691,7 @@
 #include "code\game\gamemodes\cosmic_cult\powers\shift.dm"
 #include "code\game\gamemodes\cosmic_cult\powers\shunt.dm"
 #include "code\game\gamemodes\cosmic_cult\powers\siphon.dm"
+#include "code\game\gamemodes\cosmic_cult\powers\slumber.dm"
 #include "code\game\gamemodes\cosmic_cult\powers\sunder.dm"
 #include "code\game\gamemodes\cosmic_cult\subsystem\corruption.dm"
 #include "code\game\gamemodes\cosmic_cult\tileset\areas.dm"

@@ -34,6 +34,8 @@
 	var/appearance_state = COLOSSUS_STATE_NORMAL
 	var/sunder_radius = 5
 	var/sunder_wait = 0.5 SECONDS
+	var/slumber_duration = 30 SECONDS
+	var/slumber_timer
 
 /mob/living/simple_animal/colossus/Initialize()
 	. = ..()
@@ -44,6 +46,7 @@
 	var/datum/cosmic_cultist/cultist = new(src.mind, FALSE)
 	cultist.grant_power(/datum/power/cosmic_cult/ingress/colossus)
 	cultist.grant_power(/datum/power/cosmic_cult/sunder)
+	cultist.grant_power(/datum/power/cosmic_cult/slumber)
 
 /mob/living/simple_animal/colossus/Destroy()
 	QDEL_NULL(colossus_ambience)
@@ -88,6 +91,9 @@
 
 /mob/living/simple_animal/colossus/death(gibbed, deathmessage, show_dead_message)
 	appearance_state = COLOSSUS_STATE_DEAD
+	if (slumber_timer)
+		anchored = FALSE
+		deltimer(slumber_timer)
 	. = ..()
 
 /mob/living/simple_animal/colossus/rejuvenate()
@@ -130,6 +136,22 @@
 			new /obj/cosmic_cult/tile_attack(turf)
 
 		sleep(sunder_wait)
+
+/mob/living/simple_animal/colossus/proc/do_slumber()
+	visible_message(
+		SPAN_DANGER(SPAN_MALIGN("\the [src] slumps to the ground in deep slumber.")),
+		SPAN_DANGER(SPAN_MALIGN("You slump to the ground in deep slumber.")),
+		SPAN_DANGER(SPAN_MALIGN("You hear massive, hollow stone laying against the ground.")),
+	)
+
+	switch_appearance_state(COLOSSUS_STATE_HIBERNATING)
+	slumber_timer = addtimer(new Callback(src, PROC_REF(exit_slumber)), slumber_duration, TIMER_STOPPABLE | TIMER_UNIQUE)
+	anchored = TRUE
+
+/mob/living/simple_animal/colossus/proc/exit_slumber()
+	switch_appearance_state(COLOSSUS_STATE_NORMAL)
+	anchored = FALSE
+	cosmic_cult_glare_vfx(get_turf(src))
 
 /mob/living/simple_animal/colossus/get_overhead_text_x_offset()
 	return 16
