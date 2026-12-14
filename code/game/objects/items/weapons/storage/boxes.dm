@@ -565,7 +565,6 @@
 		/obj/item/checker/king/red = 1
 	)
 
-
 /obj/item/storage/box/headset
 	name = "box of spare headsets"
 	desc = "A box full of headsets."

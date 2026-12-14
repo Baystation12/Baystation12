@@ -21,7 +21,7 @@
 /obj/item/storage/fancy/pencilcase/on_update_icon()
 	if (!opened)
 		icon_state = initial(icon_state)
-	else if (key_type_count)
+	else if (total_keys > 0)
 		icon_state = "[initial(icon_state)]1"
 	else
 		icon_state = "[initial(icon_state)]0"

@@ -51,6 +51,7 @@
 #define ORGAN_FLAG_GENDERED_ICON  FLAG_07 // The icon state for this organ appends _m/_f.
 #define ORGAN_FLAG_HEALS_OVERKILL FLAG_08 // The organ heals from overkill damage.
 #define ORGAN_FLAG_DEFORMED       FLAG_09 // The organ is permanently disfigured.
+#define ORGAN_FLAG_COVERED_BY_CLIPPED_GLOVES FLAG_10 // The organ's fingerprints can be obscured by clipped gloves
 
 // Droplimb types.
 #define DROPLIMB_EDGE 0

@@ -69,3 +69,7 @@
 /datum/sound_token/instrument/Destroy()
 	. = ..()
 	player = null
+
+/datum/sound_token/instrument/PrivUpdateListeners()
+	for(var/listener in listeners)
+		PrivUpdateListenerLoc(listener)

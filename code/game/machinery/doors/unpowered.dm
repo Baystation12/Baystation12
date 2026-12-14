@@ -15,7 +15,7 @@
 	return ..()
 
 /obj/machinery/door/unpowered/emag_act()
-	return -1
+	return NO_EMAG_ACT
 
 /obj/machinery/door/unpowered/shuttle
 	icon = 'icons/turf/shuttle.dmi'

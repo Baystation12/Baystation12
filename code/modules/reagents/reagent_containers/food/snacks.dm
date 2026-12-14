@@ -1349,11 +1349,11 @@
 	.=..()
 	reagents.add_reagent(/datum/reagent/nutriment/protein, 10)
 
-/obj/item/reagent_containers/food/snacks/corpse_cube/proc/CorpseExpand(source_DNA,source_name,source_species,source_pronouns, source_faction, source_flavor)
+/obj/item/reagent_containers/food/snacks/corpse_cube/proc/CorpseExpand(datum/dna/source_DNA,source_name,source_species,source_pronouns, source_faction, source_flavor)
 	if(!growing)
 		growing = TRUE
 		var/mob/living/carbon/human/H = new spawn_type
-		H.dna = source_DNA
+		H.dna = source_DNA.Clone()
 		playsound(loc, 'sound/effects/corpsecube.ogg', 60)
 		H.faction = source_faction
 		H.real_name = source_name
@@ -1363,6 +1363,9 @@
 		H.change_pronouns(source_pronouns)
 		H.change_species(source_species)
 		H.flavor_texts = source_flavor
+		H.sync_organ_dna()
+		H.b_type = H.dna.b_type
+		H.fixblood()
 		src.visible_message(SPAN_WARNING("[src] transforms, the dummy body's features twisting and cracking as it imitates the provided blood!"))
 		H.dropInto(src.loc)
 		H.setBrainLoss(200)
