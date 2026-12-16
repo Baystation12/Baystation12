@@ -93,6 +93,7 @@ var/global/list/floating_chat_colors = list()
 
 /proc/generate_floating_text(atom/movable/holder, message, style, size, duration, show_to, height_adjust, shift_existing = TRUE)
 	var/image/I = image(null, get_atom_on_turf(holder))
+	var/base_y_offset = holder.get_overhead_text_y_offset()
 	I.plane = HUD_PLANE
 	I.layer = HUD_ABOVE_ITEM_LAYER
 	I.alpha = 0
@@ -100,11 +101,11 @@ var/global/list/floating_chat_colors = list()
 	I.maptext_height = CHAT_MESSAGE_HEIGHT
 	I.appearance_flags = APPEARANCE_UI_IGNORE_ALPHA | KEEP_APART
 	I.pixel_w = -round(I.maptext_width/2) + 16 + holder.get_overhead_text_x_offset()
-	I.pixel_z = holder.get_overhead_text_y_offset()
+	I.pixel_z = base_y_offset
 
 	style = "-dm-text-outline: 1px black; font-size: [size]px; line-height: 1.1; [style]"
 	I.maptext = "<center><span style=\"[style]\">[message]</span></center>"
-	animate(I, CHAT_MESSAGE_SPAWN_TIME, alpha = 255, pixel_z = 28)
+	animate(I, CHAT_MESSAGE_SPAWN_TIME, alpha = 255, pixel_z = 28 + base_y_offset)
 
 	if(shift_existing)
 		var/move_up_z = 10
