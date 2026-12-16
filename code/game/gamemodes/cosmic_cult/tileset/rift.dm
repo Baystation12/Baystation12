@@ -4,6 +4,8 @@
 	icon = 'icons/coscult/cosmic-rift.dmi'
 	icon_state = "base"
 	anchored = TRUE
+	health_max = 300
+	health_min_damage = 5
 
 /obj/cosmic_cult/rift/Initialize()
 	. = ..()
@@ -17,3 +19,25 @@
 		overlay_image(icon, "vfx"),
 		emissive_appearance(icon, "vfx")
 	))
+
+/obj/cosmic_cult/rift/post_health_change(health_mod, prior_health, damage_type)
+	if (health_mod > 0 || health_dead())
+		return
+
+	var/initial_damage_percentage = Percent(get_max_health() - prior_health, get_max_health(), 0)
+	var/damage_percentage = get_damage_percentage()
+	if (damage_percentage >= 75 && initial_damage_percentage < 75)
+		cosmic_cult_shockwave_vfx_small(src)
+		visible_message(SPAN_MALIGN("\The [src] looks like it's about to collapse in on itself!"))
+	else if (damage_percentage >= 50 && initial_damage_percentage < 50)
+		cosmic_cult_shockwave_vfx_small(src)
+		visible_message(SPAN_MALIGN("\The [src] frays at the edges!" ))
+	else if (damage_percentage >= 25 && initial_damage_percentage < 25)
+		cosmic_cult_shockwave_vfx_small(src)
+		visible_message(SPAN_MALIGN("\The [src] warps uneasily!" ))
+
+/obj/cosmic_cult/rift/on_death()
+	..()
+	cosmic_cult_shockwave_vfx(src)
+	cosmic_cult_generic_vfx(src)
+	qdel(src)

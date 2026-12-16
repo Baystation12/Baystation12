@@ -13,5 +13,8 @@
 
 /proc/cosmic_cult_ingress_vfx(atom/target)
 	playsound(target.loc, 'sound/coscult/ability-ingress.ogg', 75, FALSE)
+	cosmic_cult_generic_vfx(target)
+
+/proc/cosmic_cult_generic_vfx(atom/target)
 	new /obj/cosmic_cult/vfx/generic(get_turf(target))
 	new /obj/cosmic_cult/light_fx/generic(get_turf(target))

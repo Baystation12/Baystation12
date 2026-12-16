@@ -100,5 +100,14 @@
 /proc/cosmic_cult_shockwave_vfx(target)
 	new /obj/cosmic_cult/vfx/shockwave(get_turf(target))
 
+/obj/cosmic_cult/vfx/shockwave/small
+	radius = 5
+	edge_width = 1
+	width = 1
+	steps = 6
+
+/proc/cosmic_cult_shockwave_vfx_small(target)
+	new /obj/cosmic_cult/vfx/shockwave/small(get_turf(target))
+
 #undef SHOCKWAVE_GROWTH
 #undef SHOCKWAVE_SEGMENTS
