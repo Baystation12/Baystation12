@@ -14,6 +14,7 @@
 /area/spy_station/com
 	name = "\improper Bridge"
 	icon_state = "command"
+	apc_req_access = list()
 
 
 /area/spy_station/barrack
@@ -39,11 +40,13 @@
 /area/spy_station/canteen
 	name = "\improper Canteen"
 	icon_state = "eat"
+	apc_req_access = list()
 
 
 /area/spy_station/engin
 	name = "\improper Engineering"
 	icon_state = "Eng"
+	apc_req_access = list()
 
 
 /area/spy_station/dock

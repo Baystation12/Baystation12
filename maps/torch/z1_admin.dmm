@@ -10086,8 +10086,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_MERCHANT")
+	pixel_y = 24
 	},
 /turf/simulated/floor/tiled,
 /area/merchant_station)

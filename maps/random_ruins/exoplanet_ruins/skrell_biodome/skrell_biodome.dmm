@@ -345,8 +345,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/structure/cable,
 /turf/simulated/floor/tiled/skrell/blue,
@@ -497,8 +496,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/simulated/floor/tiled/skrell/blue,
@@ -851,8 +849,7 @@
 /obj/structure/cable,
 /obj/machinery/power/apc/critical{
 	name = "south bump";
-	pixel_y = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = -24
 	},
 /obj/machinery/light_switch{
 	pixel_x = -22;
@@ -1309,8 +1306,7 @@
 /obj/item/reagent_containers/food/drinks/bottle/thoom,
 /obj/machinery/power/apc/critical{
 	name = "south bump";
-	pixel_y = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = -24
 	},
 /obj/structure/cable,
 /turf/simulated/floor/tiled/skrell/white,

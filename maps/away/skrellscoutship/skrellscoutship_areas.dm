@@ -3,6 +3,7 @@
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED
 	base_turf = /turf/space
 	req_access = list(access_skrellscoutship)
+	apc_req_access = list(access_skrellscoutship)
 
 /area/ship/skrellscoutship/solars
 	name = "\improper Solar Area"
@@ -52,6 +53,7 @@
 	base_turf = /turf/simulated/floor/plating
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED
 	req_access = list(access_skrellscoutship)
+	apc_req_access = list(access_skrellscoutship)
 
 //New Ship Areas
 

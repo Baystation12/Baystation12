@@ -1,6 +1,7 @@
 
 /area/voxship
 	icon = 'maps/away/voxship/voxship.dmi'
+	apc_req_access = list()
 
 /area/voxship/scavship
 	name = "Vox Scavenger Ship"
@@ -26,3 +27,4 @@
 	name = "Vox Shuttle"
 	icon_state = "shuttle"
 	req_access = list(access_voxship)
+	apc_req_access = list(access_voxship)

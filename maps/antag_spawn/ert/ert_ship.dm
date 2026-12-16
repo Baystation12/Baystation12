@@ -99,9 +99,6 @@
 
 // Machinery
 
-/obj/machinery/power/apc/hyper/ert
-	req_access = list(access_cent_specops)
-
 /obj/machinery/alarm/ert
 	req_access = list(access_cent_specops)
 

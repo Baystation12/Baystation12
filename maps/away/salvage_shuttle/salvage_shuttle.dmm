@@ -262,8 +262,7 @@
 /obj/structure/bed,
 /obj/item/bedsheet/rd,
 /obj/machinery/power/apc{
-	dir = 4;
-	req_access = list()
+	dir = 4
 	},
 /obj/structure/cable/green{
 	d2 = 2;
@@ -1721,8 +1720,7 @@
 	},
 /obj/structure/cable/green,
 /obj/machinery/power/apc/near_empty{
-	dir = 4;
-	req_access = list()
+	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
 /area/derelict_cargo_ship/medbay)
@@ -1770,8 +1768,7 @@
 	},
 /obj/machinery/power/apc/near_empty{
 	dir = 1;
-	initial_health_percent = 80;
-	req_access = list()
+	initial_health_percent = 80
 	},
 /turf/simulated/floor/plating,
 /area/derelict_cargo_ship/cockpit)
@@ -1833,8 +1830,7 @@
 	},
 /obj/structure/cable/green,
 /obj/machinery/power/apc{
-	dir = 4;
-	req_access = list()
+	dir = 4
 	},
 /obj/structure/cable/cyan{
 	d1 = 4;
@@ -1883,8 +1879,7 @@
 	icon_state = "0-8"
 	},
 /obj/machinery/power/apc{
-	dir = 4;
-	req_access = list()
+	dir = 4
 	},
 /turf/simulated/floor/tiled/monotile,
 /area/salvage_shuttle/airlock)
@@ -2395,9 +2390,7 @@
 	dir = 8
 	},
 /obj/structure/cable/green,
-/obj/machinery/power/apc{
-	req_access = list()
-	},
+/obj/machinery/power/apc,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/salvage_shuttle/cargo)
 "Gy" = (
@@ -2995,8 +2988,7 @@
 	},
 /obj/machinery/power/apc/near_empty{
 	dir = 8;
-	initial_health_percent = 80;
-	req_access = list()
+	initial_health_percent = 80
 	},
 /turf/simulated/floor/tiled/dark/monotile,
 /area/derelict_cargo_ship/quarters)
@@ -3086,8 +3078,7 @@
 	icon_state = "0-4"
 	},
 /obj/machinery/power/apc{
-	dir = 1;
-	req_access = list()
+	dir = 1
 	},
 /obj/machinery/firealarm{
 	pixel_x = -14;
@@ -3362,8 +3353,7 @@
 	dir = 5
 	},
 /obj/machinery/power/apc/near_empty{
-	initial_health_percent = 60;
-	req_access = list()
+	initial_health_percent = 60
 	},
 /turf/simulated/floor/plating,
 /area/derelict_cargo_ship/maintenance)
@@ -3484,8 +3474,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/power/apc/near_empty{
 	dir = 8;
-	initial_health_percent = 80;
-	req_access = list()
+	initial_health_percent = 80
 	},
 /turf/simulated/floor/plating,
 /area/derelict_cargo_ship/cargo)

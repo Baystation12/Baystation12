@@ -3475,7 +3475,7 @@
 	dir = 8
 	},
 /obj/structure/table/steel_reinforced,
-/obj/machinery/power/apc/shuttle/aquila{
+/obj/machinery/power/apc{
 	dir = 4;
 	name = "east bump";
 	pixel_x = 24
@@ -3848,7 +3848,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/aquila/crew)
 "hO" = (
-/obj/machinery/power/apc/shuttle/aquila{
+/obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -4316,7 +4316,7 @@
 /area/crew_quarters/heads/cobed)
 "je" = (
 /obj/machinery/suit_storage_unit/standard_unit,
-/obj/machinery/power/apc/shuttle/aquila{
+/obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -6195,7 +6195,7 @@
 /turf/simulated/floor/tiled/steel_ridged,
 /area/aquila/power)
 "pd" = (
-/obj/machinery/power/apc/shuttle/aquila{
+/obj/machinery/power/apc{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -6290,7 +6290,7 @@
 	name = "plastic table frame"
 	},
 /obj/random/single/cola,
-/obj/machinery/power/apc/hyper/shuttle/aquila{
+/obj/machinery/power/apc/hyper{
 	dir = 1;
 	pixel_y = 19
 	},
@@ -7395,7 +7395,7 @@
 /obj/item/reagent_containers/syringe/antiviral,
 /obj/item/stack/medical/advanced/bruise_pack,
 /obj/item/reagent_containers/spray/cleaner,
-/obj/machinery/power/apc/hyper/shuttle/aquila{
+/obj/machinery/power/apc/hyper{
 	dir = 8;
 	pixel_x = -26
 	},
@@ -7660,7 +7660,7 @@
 /obj/floor_decal/industrial/warning/corner{
 	dir = 4
 	},
-/obj/machinery/power/apc/shuttle/aquila{
+/obj/machinery/power/apc{
 	dir = 8;
 	name = "west bump";
 	pixel_x = -24
@@ -12272,8 +12272,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list(list("ACCESS_ENGINE_EQUIP","ACCESS_ATMOS"))
+	pixel_y = 24
 	},
 /obj/machinery/light/small{
 	dir = 4;
@@ -14247,7 +14246,7 @@
 /turf/simulated/floor/plating,
 /area/crew_quarters/heads/office/co)
 "Sb" = (
-/obj/machinery/power/apc/hyper/shuttle/aquila{
+/obj/machinery/power/apc/hyper{
 	dir = 4;
 	pixel_x = 28
 	},
@@ -15503,8 +15502,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list(list("ACCESS_ENGINE_EQUIP","ACCESS_ATMOS"))
+	pixel_y = 24
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/bridge/foreport)

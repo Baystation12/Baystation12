@@ -19,6 +19,7 @@
 /area/map_template/transshipment/old_snz
 	name = "\improper SNZ-210 Personnel Carrier"
 	icon_state = "shuttlegrn"
+	apc_req_access = list()
 
 /area/map_template/transshipment/smes_crate
 	name = "\improper Transshipment point Backup Generator"

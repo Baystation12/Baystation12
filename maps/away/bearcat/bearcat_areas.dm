@@ -179,3 +179,4 @@
 	name = "\improper FTV Cubkitten"
 	icon_state = "shuttle3"
 	area_flags = AREA_FLAG_RAD_SHIELDED
+	apc_req_access = list()

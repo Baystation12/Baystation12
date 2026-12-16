@@ -2627,8 +2627,7 @@
 	dir = 8;
 	locked = 0;
 	name = "west bump";
-	pixel_x = -24;
-	req_access = list()
+	pixel_x = -24
 	},
 /turf/simulated/floor/tiled,
 /area/lar_maria/hallway)

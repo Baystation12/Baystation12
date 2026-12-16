@@ -14,6 +14,7 @@
 /area/map_template/crashed_shuttle/graysontug
 	name = "\improper GM Tug"
 	icon_state = "shuttlegrn"
+	apc_req_access = list(access_skrellscoutship)
 
 /area/map_template/crashed_shuttle/crash
 	name = "\improper Crash zone"

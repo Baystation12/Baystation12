@@ -762,9 +762,7 @@
 /area/map_template/vox_raider)
 "GJ" = (
 /obj/structure/cable/green,
-/obj/machinery/power/apc/hyper{
-	req_access = list("ACCESS_SYNDICATE")
-	},
+/obj/machinery/power/apc/hyper,
 /turf/simulated/floor/tiled/dark/vox,
 /area/map_template/vox_raider)
 "HJ" = (
