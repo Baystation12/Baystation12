@@ -41,3 +41,24 @@
 	cosmic_cult_shockwave_vfx(src)
 	cosmic_cult_generic_vfx(src)
 	qdel(src)
+
+/obj/cosmic_cult/rift/attack_hand(mob/living/user)
+	set waitfor = FALSE
+
+	if (!is_cosmic_cultist(user))
+		to_chat(user, SPAN_CLASS("malign", "You reach out to [src]. You feel like you lost something."))
+		return
+
+	var/datum/cosmic_cultist/cultist = user.mind.cosmic_cultist
+	if (cultist.has_been_empowered)
+		to_chat(user, SPAN_CLASS("malign", "You've already sought empowerment."))
+		return
+
+	to_chat(user, SPAN_CLASS("malign", "You reach out to \the [src]..."))
+	if (!do_after(user, 20 SECONDS, src, DO_PUBLIC_UNIQUE))
+		return
+
+	to_chat(user, SPAN_CLASS("malign", "Entropy flows through your body."))
+	cosmic_cult_generic_vfx(user)
+	cultist.empower()
+	qdel(src)

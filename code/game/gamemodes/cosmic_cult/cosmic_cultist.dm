@@ -8,6 +8,9 @@
 	var/notified_of_next_influence = FALSE
 	var/granting_influence = null
 
+	var/empowered = FALSE
+	var/has_been_empowered = FALSE
+
 /datum/cosmic_cultist/New(datum/mind/player, is_full_cultist = TRUE)
 	player.cosmic_cultist = src
 	owning_mind = player
@@ -66,3 +69,7 @@ var/global/list/cosmic_cult_powers = subtypesof(/datum/power/cosmic_cult)
 
 	to_chat(owning_mind.current, SPAN_CLASS("malign", FONT_HUGE("<b>[power.name]</b>")))
 	to_chat(owning_mind.current, SPAN_CLASS("malign", FONT_LARGE(power.desc)))
+
+/datum/cosmic_cultist/proc/empower()
+	empowered = TRUE
+	has_been_empowered = TRUE
