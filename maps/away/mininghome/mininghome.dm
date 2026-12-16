@@ -92,6 +92,7 @@
 /area/map_template/mininghome_solars
 	name = "\improper Solars"
 	icon_state = "eva"
+	apc_req_access = list()
 
 /area/map_template/mininghome_processing
 	name = "\improper Ore Processing"
@@ -100,6 +101,7 @@
 /area/map_template/mininghome_eva
 	name = "\improper Airlock"
 	icon_state = "mining_eva"
+	apc_req_access = list()
 
 // Torch only items off torch
 

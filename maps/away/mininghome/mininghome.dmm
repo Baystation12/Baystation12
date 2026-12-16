@@ -3623,8 +3623,7 @@
 /obj/machinery/power/apc/hyper{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list()
+	pixel_x = 24
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/map_template/mininghome_eva)
@@ -4875,8 +4874,7 @@
 /obj/machinery/power/apc/hyper{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list()
+	pixel_x = 24
 	},
 /obj/structure/cable/yellow{
 	d2 = 8;

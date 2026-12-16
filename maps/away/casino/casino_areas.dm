@@ -52,6 +52,7 @@
 /area/casino/casino_crew_bathroom
 	name = "\improper Casino Crew Bathroom"
 	icon_state = "crew_bathroom"
+	apc_req_access = list()
 
 /area/casino/casino_patron_bathroom
 	name = "\improper Casino Patrons Bathroom"
@@ -72,3 +73,4 @@
 /area/casino/casino_cutter
 	name = "\improper Casino Cutter"
 	icon_state = "shuttle"
+	apc_req_access = list()

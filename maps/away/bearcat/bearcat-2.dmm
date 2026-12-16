@@ -5693,8 +5693,7 @@
 /obj/machinery/power/apc{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list()
+	pixel_x = 24
 	},
 /obj/structure/cable{
 	d2 = 8;

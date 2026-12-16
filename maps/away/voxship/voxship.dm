@@ -105,7 +105,6 @@
 //shuttle APC terminal kept being deleted by z level changes
 /obj/machinery/power/apc/debug/vox
 	cell_type = /obj/item/cell/infinite
-	req_access = list(access_voxship)
 
 /obj/submap_landmark/joinable_submap/voxship/scavship/New()
 	var/datum/language/vox/pidgin = all_languages[LANGUAGE_VOX]

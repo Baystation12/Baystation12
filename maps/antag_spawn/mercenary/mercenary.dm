@@ -79,12 +79,14 @@
 	name = "\improper Hidden Base"
 	icon_state = "syndie-ship"
 	req_access = list(access_syndicate)
+	apc_req_access = list(access_syndicate)
 
 /area/map_template/merc_shuttle
 	name = "\improper Cyclopes"
 	icon_state = "yellow"
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED
 	req_access = list(access_syndicate)
+	apc_req_access = list(access_syndicate)
 
 
 //Flavorful reminders

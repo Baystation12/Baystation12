@@ -98,6 +98,7 @@
 
 /area/scavver
 	icon = 'maps/away/scavver/scavver_gantry_sprites.dmi'
+	apc_req_access = list()
 
 /area/scavver/gantry/up1
 	name = "\improper Upper Salvage Gantry Arm"

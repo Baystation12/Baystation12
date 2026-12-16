@@ -1090,7 +1090,7 @@
 /area/map_template/ert/shuttle/medbay)
 "hp" = (
 /obj/floor_decal/techfloor,
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	pixel_y = -24
 	},
 /obj/structure/cable,
@@ -2056,7 +2056,7 @@
 	d2 = 8;
 	icon_state = "1-8"
 	},
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	pixel_y = -24
 	},
 /obj/structure/cable,
@@ -2272,7 +2272,7 @@
 /obj/floor_decal/corner/paleblue/half{
 	dir = 8
 	},
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	dir = 4;
 	pixel_x = 24
 	},
@@ -3428,7 +3428,7 @@
 	d2 = 2;
 	icon_state = "1-2"
 	},
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	dir = 8;
 	pixel_x = -24
 	},
@@ -6228,7 +6228,7 @@
 /area/map_template/ert/ship/armory)
 "MY" = (
 /obj/structure/cable,
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	pixel_y = -24
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -6914,7 +6914,7 @@
 /area/map_template/ert/ship/prepwing)
 "Rd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	pixel_y = -24
 	},
 /obj/structure/cable{
@@ -7706,7 +7706,7 @@
 	dir = 6
 	},
 /obj/structure/cable,
-/obj/machinery/power/apc/hyper/ert{
+/obj/machinery/power/apc/hyper{
 	dir = 4;
 	pixel_x = 24
 	},

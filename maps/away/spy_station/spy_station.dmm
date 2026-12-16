@@ -2210,8 +2210,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/structure/cable{
 	d2 = 2;
@@ -2758,8 +2757,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/structure/cable{
 	d2 = 2;
@@ -3575,8 +3573,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/spy_station/engin)

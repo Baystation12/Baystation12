@@ -255,8 +255,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 1
@@ -496,8 +495,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 1
@@ -730,8 +728,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 1
@@ -1240,8 +1237,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 1
@@ -1749,8 +1745,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 4
@@ -1913,8 +1908,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 8;
 	name = "west bump";
-	pixel_x = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = -24
 	},
 /obj/machinery/power/terminal{
 	dir = 8
@@ -2013,8 +2007,7 @@
 "gt" = (
 /obj/machinery/power/apc/critical{
 	name = "south bump";
-	pixel_y = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = -24
 	},
 /obj/machinery/power/terminal,
 /obj/structure/cable{
@@ -2549,8 +2542,7 @@
 "hT" = (
 /obj/machinery/power/apc/critical{
 	name = "south bump";
-	pixel_y = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = -24
 	},
 /obj/machinery/power/terminal,
 /obj/structure/cable{
@@ -2573,8 +2565,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 4
@@ -3212,8 +3203,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/structure/cable{
 	d2 = 8;
@@ -3623,8 +3613,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 1
@@ -4962,8 +4951,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 4
@@ -5284,8 +5272,7 @@
 "IS" = (
 /obj/machinery/power/apc/critical{
 	name = "south bump";
-	pixel_y = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_y = -24
 	},
 /obj/machinery/power/terminal,
 /obj/structure/cable,
@@ -5765,8 +5752,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 8;
 	name = "west bump";
-	pixel_x = -24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = -24
 	},
 /obj/machinery/power/terminal{
 	dir = 8
@@ -6013,8 +5999,7 @@
 /obj/machinery/power/apc/critical{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list("ACCESS_SKRELLSCOUT")
+	pixel_x = 24
 	},
 /obj/machinery/power/terminal{
 	dir = 4

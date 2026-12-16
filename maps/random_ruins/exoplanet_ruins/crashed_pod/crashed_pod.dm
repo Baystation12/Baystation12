@@ -14,6 +14,7 @@ GLOBAL_LIST_EMPTY(crashed_pod_areas)
 /area/map_template/crashed_pod
 	name = "\improper Crashed Survival Pod"
 	icon_state = "blue"
+	apc_req_access = list()
 
 /singleton/submap_archetype/crashed_pod
 	descriptor = "crashed survival pod"

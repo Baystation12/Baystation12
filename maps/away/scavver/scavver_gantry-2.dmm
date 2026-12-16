@@ -371,8 +371,7 @@
 /obj/machinery/power/apc{
 	dir = 4;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = list()
+	pixel_x = 24
 	},
 /obj/structure/cable{
 	d2 = 8;
@@ -421,8 +420,7 @@
 	dir = 8;
 	locked = 0;
 	name = "west bump";
-	pixel_x = -24;
-	req_access = list()
+	pixel_x = -24
 	},
 /obj/floor_decal/corner_steel_grid{
 	dir = 5
@@ -759,8 +757,7 @@
 /obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
-	pixel_y = -28;
-	req_access = list()
+	pixel_y = -28
 	},
 /obj/floor_decal/corner/lightgrey/mono,
 /obj/machinery/suit_storage_unit/engineering/salvage/gantry,
@@ -2346,8 +2343,7 @@
 	dir = 8;
 	locked = 0;
 	name = "south bump";
-	pixel_x = -24;
-	req_access = list()
+	pixel_x = -24
 	},
 /obj/overmap/visitable/ship/landable/scavver_gantry,
 /obj/decal/cleanable/dirt,
@@ -4140,8 +4136,7 @@
 /obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
-	pixel_y = -28;
-	req_access = list()
+	pixel_y = -28
 	},
 /obj/structure/cable,
 /turf/simulated/floor,
@@ -5411,8 +5406,7 @@
 	dir = 4;
 	locked = 0;
 	name = "west bump";
-	pixel_x = 24;
-	req_access = list()
+	pixel_x = 24
 	},
 /obj/structure/cable{
 	d2 = 8;
@@ -5613,8 +5607,7 @@
 	dir = 1;
 	locked = 0;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list()
+	pixel_y = 24
 	},
 /turf/simulated/floor,
 /area/scavver/yachtup)

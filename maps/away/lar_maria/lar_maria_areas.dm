@@ -25,6 +25,7 @@
 /area/lar_maria/hallway
 	name = "Lar Maria Hallway"
 	icon_state = "hallway"
+	apc_req_access = list()
 
 /area/lar_maria/office
 	name = "Lar Maria Office and Infirmary"

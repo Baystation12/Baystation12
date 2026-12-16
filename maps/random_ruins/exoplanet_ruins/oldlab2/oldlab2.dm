@@ -24,6 +24,7 @@
 /area/map_template/oldlab2/recandlockers
 	name = "\improper Recreational Hall"
 	icon_state = "processing"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/map_template/oldlab2/chem
 	name = "\improper Chemistry"
@@ -80,6 +81,7 @@
 /area/map_template/oldlab2/bathroom
 	name = "\improper Bathroom"
 	icon_state = "surgery"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/map_template/oldlab2/server
 	name = "\improper Archives"
@@ -104,6 +106,7 @@
 /area/map_template/oldlab2/engineerhall
 	name = "\improper Engineering Hall"
 	icon_state = "surgery"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/map_template/oldlab2/lab
 	name = "\improper Materials Lab"

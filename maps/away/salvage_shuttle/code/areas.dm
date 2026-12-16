@@ -2,6 +2,7 @@
 /area/salvage_shuttle
 	name = "\improper ISV Crab"
 	icon_state = "shuttlegrn"
+	apc_req_access = list()
 
 /area/salvage_shuttle/cockpit
 	name = "\improper ISV Crab - Cockpit"
@@ -30,6 +31,7 @@
 /area/derelict_cargo_ship
 	name = "\improper CCV Mayfly"
 	icon_state = "away"
+	apc_req_access = list()
 
 /area/derelict_cargo_ship/cockpit
 	name = "\improper CCV Mayfly - Cockpit"

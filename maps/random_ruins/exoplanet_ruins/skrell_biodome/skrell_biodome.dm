@@ -11,15 +11,19 @@
 /area/map_template/biodome/living
 	name = "\improper Life support area"
 	icon_state = "bridge"
+	apc_req_access = list(access_skrellscoutship)
 
 /area/map_template/biodome/medbay
 	name = "\improper Medical Bay"
 	icon_state = "medbay"
+	apc_req_access = list(access_skrellscoutship)
 
 /area/map_template/biodome/engineering
 	name = "\improper Power supply area"
 	icon_state = "engineering_supply"
+	apc_req_access = list(access_skrellscoutship)
 
 /area/map_template/biodome/atmos
 	name = "\improper Gas compartment"
 	icon_state = "atmos"
+	apc_req_access = list(access_skrellscoutship)

@@ -681,8 +681,7 @@
 	},
 /obj/machinery/power/apc/hyper{
 	dir = 1;
-	pixel_y = 18;
-	req_access = list("ACCESS_SYNDICATE")
+	pixel_y = 18
 	},
 /obj/structure/cable/green{
 	d2 = 2;
@@ -3151,8 +3150,7 @@
 "YX" = (
 /obj/machinery/power/apc/hyper{
 	dir = 1;
-	pixel_y = 18;
-	req_access = list("ACCESS_SYNDICATE")
+	pixel_y = 18
 	},
 /obj/structure/cable{
 	d2 = 4;

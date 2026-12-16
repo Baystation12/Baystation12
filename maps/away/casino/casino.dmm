@@ -989,8 +989,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /turf/simulated/floor/tiled/white,
 /area/casino/casino_crew_bathroom)
@@ -5593,8 +5592,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/casino/casino_cutter)

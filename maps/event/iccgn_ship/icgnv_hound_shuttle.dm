@@ -51,7 +51,6 @@
 
 /obj/machinery/power/apc/debug/iccgn
 	cell_type = /obj/item/cell/infinite
-	req_access = list(access_syndicate)
 
 /obj/machinery/telecomms/allinone/iccgn
 	listening_freqs = list(ICCGN_FREQ)

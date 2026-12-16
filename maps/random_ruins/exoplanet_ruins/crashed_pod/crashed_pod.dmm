@@ -691,8 +691,7 @@
 /obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
-	pixel_y = -28;
-	req_access = list()
+	pixel_y = -28
 	},
 /obj/structure/cable{
 	d2 = 4;

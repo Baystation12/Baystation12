@@ -42,6 +42,7 @@
 // Areas //
 /area/map_template/colony2
 	icon = 'maps/random_ruins/exoplanet_ruins/playablecolony2/colony2.dmi'
+	apc_req_access = list()
 
 /area/map_template/colony2/Hallway
 	name = "\improper Colony Hallway"
@@ -70,6 +71,7 @@
 /area/map_template/colony2/ship
 	name = "\improper ICV Halifax Proffer"
 	icon_state = "B"
+	apc_req_access = null
 
 /area/map_template/colony2/tcomms
 	name = "\improper Colony Telecommunications"

@@ -1962,8 +1962,7 @@
 /obj/machinery/power/apc/hyper{
 	dir = 8;
 	name = "SFV Rook APC";
-	pixel_x = -24;
-	req_access = list()
+	pixel_x = -24
 	},
 /obj/structure/cable/cyan{
 	d2 = 4;
