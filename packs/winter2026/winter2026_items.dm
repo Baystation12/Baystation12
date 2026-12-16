@@ -33,20 +33,20 @@
     opacity = TRUE
 
 // FOOD
-/obj/item/reagent_containers/food/snacks/platter/fingersandwiches
+/obj/item/reagent_containers/food/snacks/platter/finger_sandwiches
 	name = "a plate of finger sandwiches"
 	desc = "A plate stacked high with little finger sandwiches."
 	icon = 'packs/winter2026/icons.dmi'
-	icon_state = "sandwichplatter"
+	icon_state = "finger_sandwiches"
 	nutriment_desc = list("creamy chicken salad" = 1)
-	vendingobject = /obj/item/reagent_containers/food/snacks/fingersand
+	vendingobject = /obj/item/reagent_containers/food/snacks/platter/finger_sandwiches
 	unitname = "finger sandwich"
 
-/obj/item/reagent_containers/food/snacks/gingerbreadcookie
+/obj/item/reagent_containers/food/snacks/gingercookie
 	name = "gingerbread cookie"
 	desc = "A soft gingerbread cookie"
 	icon = 'packs/winter2026/icons.dmi'
-	icon_state = "gbcookie"
+	icon_state = "gingercookie"
 
 /obj/item/reagent_containers/food/snacks/fruitcake
 	name = "fruitcake"
@@ -77,37 +77,37 @@
 // FOOD RECIPES
 
 
-/singleton/cooking_recipe/fingersandwiches
+/singleton/cooking_recipe/finger_sandwiches
 	required_items = list(
 		/obj/item/reagent_containers/food/snacks/sliceable/bread,
 		/obj/item/reagent_containers/food/snacks/meat/chicken,
 		/obj/item/reagent_containers/food/snacks/meat/chicken
 	)
 	required_reagents = list(
-		/datum/reagent/mayo = 5
+		/datum/reagent/nutriment/mayo = 5w
 	)
 	required_produce = list(
 		"onion" = 1,
 		"apple" = 1,
 	)
-	result_path = /obj/item/reagent_containers/food/snacks/platter/fingersandwiches
+	result_path = /obj/item/reagent_containers/food/snacks/platter/finger_sandwiches
 
-/singleton/cooking_recipe/gingerbreadcookie
+/singleton/cooking_recipe/gingercookie
 	appliance = COOKING_APPLIANCE_OVEN
 	required_items = list(
-		/obj/item/reagent_containers/food/snacks/sliceable/dough
+		/obj/item/reagent_containers/food/snacks/dough
 	)
 	required_reagents = list(
 		/datum/reagent/cinnamon = 2,
 		/datum/reagent/sugar = 2
 	)
-	result_path = /obj/item/reagent_containers/food/snacks/gingerbreadcookie
+	result_path = /obj/item/reagent_containers/food/snacks/gingercookie
 	cooked_scent = /datum/extension/scent/food/sugar
 
 /singleton/cooking_recipe/fruitcake
 	appliance = COOKING_APPLIANCE_OVEN
 	required_items = list(
-		/obj/item/reagent_containers/food/snacks/sliceable/dough
+		/obj/item/reagent_containers/food/snacks/dough
 	)
 	required_reagents = list(
 		/datum/reagent/cinnamon = 2,
@@ -126,7 +126,7 @@
 	appliance = COOKING_APPLIANCE_OVEN
 	required_reagents = list(
 		/datum/reagent/cinnamon = 2,
-		/datum/reagent/honey = 2
+		/datum/reagent/sugar = 2
 	)
 	required_produce = list(
 		"carrot" = 1
@@ -141,7 +141,7 @@
 		/obj/item/reagent_containers/food/snacks/meat
 	)
 	required_reagents = list(
-		/datum/reagent/garlicsauce = 2,
+		/datum/reagent/nutriment/garlicsauce = 2,
 		/datum/reagent/blackpepper = 1,
 		/datum/reagent/sodiumchloride = 1
 	)
@@ -171,85 +171,74 @@
 /singleton/reaction/mayo
 	name = "Mayo"
 	result = /datum/reagent/nutriment/mayo
-	required_reagents = list(/datum/reagent/nutriment/protein/egg = 3, /datum/reagent/cornoil = 3, /datum/reagent/drink/juice/lemon = 3)
+	required_reagents = list(/datum/reagent/nutriment/protein/egg = 3, /datum/reagent/nutriment/cornoil = 3, /datum/reagent/drink/juice/lemon = 3)
 	result_amount = 9
 	mix_message = "The solution thickens into a savory white sauce."
 
 // FOOD OBJECT SNACKY THING
 
-/obj/item/reagent_containers/food/snacks/tortilla
-	name = "tortilla"
-	desc = "A soft tortilla."
-	icon = 'packs/halloween2026/icons.dmi'
-	icon_state = "tortilla"
+/obj/item/reagent_containers/food/snacks/glazedcarrots
+	name = "glazed carrots"
+	desc = "A bowl of honey glazed carrots."
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "glazedcarrots"
 	center_of_mass = "x=17;y=18"
 	nutriment_amt = 2
-	nutriment_desc = list("warm and soft flatbread" = 1)
+	nutriment_desc = list("honey" = 1)
 	w_class = ITEM_SIZE_TINY
 	bitesize = 2
 
-/obj/item/reagent_containers/food/snacks/dipchip
-	name = "tortilla chip"
-	desc = "A small bowl of tortilla chips"
-	icon = 'packs/halloween2026/icons.dmi'
-	icon_state = "dipchip"
+/obj/item/reagent_containers/food/snacks/fruitcake
+	name = "fruitcake"
+	desc = "A dense, nutty cake soaked in Lunar brandy."
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "fruitcake"
 	center_of_mass = "x=17;y=18"
-	nutriment_amt = 1
-	nutriment_desc = list("cruncy salty chip" = 1)
+	nutriment_amt = 2
+	nutriment_desc = list("boozy cake" = 1)
 	w_class = ITEM_SIZE_TINY
-	bitesize = 1
-	var/datum/reagents/dipped_reagents
-	/// Descriptive string for currently loaded food object
-	var/loaded
+	bitesize = 2
 
-	var/loaded_icon = "chipdip"
-
-/obj/item/reagent_containers/food/snacks/dip
-	name = "dip"
-	desc = "A bowl of savory dip for chips."
-	icon = 'packs/halloween2026/icons.dmi'
-	icon_state = "dip"
+/obj/item/reagent_containers/food/snacks/gingercookie
+	name = "gingerbread cookie"
+	desc = "A little man shaped ginger flavored cookie. Look at his little bowtie!"
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "gingercookie"
 	center_of_mass = "x=17;y=18"
-	nutriment_amt = 1
-	nutriment_desc = list("savory and creamy dip" = 1)
+	nutriment_amt = 2
+	nutriment_desc = list("gingersnaps" = 1)
 	w_class = ITEM_SIZE_TINY
-	bitesize = 1
+	bitesize = 2
 
-/obj/item/reagent_containers/food/snacks/dip/use_tool(obj/item/W, mob/living/user, list/click_params)
-	if(!is_open_container())
-		to_chat(user, SPAN_WARNING("\The [src] isn't open!"))
-		return TRUE
-	// Eating with forks
-	if(istype(W,/obj/item/reagent_containers/food/snacks/dipchip))
-		var/obj/item/reagent_containers/food/snacks/dipchip/U = W
-		if(!U.dipped_reagents)
-			U.dipped_reagents = new/datum/reagents(5, GLOB.temp_reagents_holder)
+/obj/item/reagent_containers/food/snacks/platter/finger_sandwiches
+	name = "finger sandwiches"
+	desc = "A platter of tiny little sandwiches. Tea, anyone?"
+	icon_state = "finger_sandwiches"
+	bitesize = 4
+	nutriment_amt = 24
+	vendingobject = /obj/item/reagent_containers/food/snacks/platter/finger_sandwiches
+	unitname = "finger sandwich"
 
-		if (U.dipped_reagents.total_volume > 0)
-			to_chat(user, SPAN_WARNING("You already have something on \the [U]."))
-			return TRUE
+/obj/item/reagent_containers/food/fingersandwich
+	name = "finger sandwich"
+	desc = "A little chicken salad finger sandwich."
+	icon_state = "finger_sandwich"
 
-		to_chat(user, SPAN_NOTICE("You scoop up some \the [src] with \the [U]!"))
+/obj/item/reagent_containers/food/snacks/sliceable/captains_roast
+	name = "/improper Captains Roast"
+	desc = "A savory beef roast with small potatoes. A feast fit for a Captain?"
+	icon_state = "captains_roast"
+	filling_color = "#9b5e2c"
+	slice_path = /obj/item/reagent_containers/food/snacks/captains_roast_plate
+	slices_num = 6
+	trash = /obj/item/trash/plate
+	nutriment_amt = 12
+	nutriment_desc = list("beef" = 6, "potatoes" = 3, "herbs" = 3)
+	bitesize = 3
 
-		bitecount++
-		U.ClearOverlays()
-		U.loaded = "[src]"
-		var/image/I = new(icon, U.loaded_icon)
-		I.color = src.filling_color
-		U.AddOverlays(I)
-		U.nutriment_desc += list(src.nutriment_desc)
-
-		if(!reagents)
-			crash_with("A snack [type] failed to have a reagent holder when attacked with a [W.type]. It was [QDELETED(src) ? "" : "not"] being deleted.")
-		else
-			reagents.trans_to_obj(U, min(reagents.total_volume,5))
-			if (reagents.total_volume <= 0)
-				if (loc && trash)
-					if (ispath(trash))
-						trash = new trash
-					trash.dropInto(loc)
-					trash = null
-				qdel(src)
-		return TRUE
-	return ..()
-
+/obj/item/reagent_containers/food/snacks/captains_roast_plate
+	name = "plate of beef roast"
+	desc = "A plate of beef roast with a side of small potatoes."
+	icon_state = "captains_roast_plate"
+	filling_color = "#9b5e2c"
+	trash = /obj/item/trash/plate
