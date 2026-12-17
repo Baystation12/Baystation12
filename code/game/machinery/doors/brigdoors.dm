@@ -122,6 +122,7 @@
 	for(var/obj/machinery/door/window/brigdoor/door in targets)
 		if(!door.density)	continue
 		spawn(0)
+			door.autoclose_manually_opened = TRUE
 			door.open()
 
 	for(var/obj/structure/closet/secure_closet/brig/C in targets)

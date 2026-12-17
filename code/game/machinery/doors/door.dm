@@ -27,6 +27,10 @@
 	var/operating = DOOR_OPERATING_NO
 	/// Boolean. Whether or not the door will automatically close.
 	var/autoclose = FALSE
+	/// Boolean. Whether the door will automatically close if manually opened.
+	var/autoclose_suppress_on_manual_open = FALSE
+	/// Boolean. Whether the door has been manually opened.
+	var/autoclose_manually_opened = FALSE
 	/// Boolean. Whether or not the door is considered a glass door.
 	var/glass = FALSE
 	/// Boolean. Whether or not the door waits before closing. Generally tied to the timing wire.
@@ -47,6 +51,10 @@
 	var/list/blend_objects = list(/obj/structure/wall_frame, /obj/structure/window, /obj/structure/grille)
 	/// Boolean. Determines whether the door will automatically set its access from the areas surrounding it during init. Can be used for mapping.
 	var/autoset_access = TRUE
+	/// Duration. How long the door takes to close when at normalspeed
+	var/normal_speed_duration = 15 SECONDS
+	/// Duration. How long the door takes to close when not at normalspeed
+	var/abnormal_speed_duration = 0.5 SECONDS
 
 	/// Integer. Width of the door in tiles.
 	var/width = 1
@@ -177,6 +185,7 @@
 	if (!operating)
 		if (allowed(user) && operable())
 			if(density)
+				autoclose_manually_opened = TRUE
 				open()
 			else
 				close()
@@ -250,6 +259,7 @@
 	if (!operating)
 		if (allowed(user) && operable())
 			if(density)
+				autoclose_manually_opened = TRUE
 				open()
 			else
 				close()
@@ -351,7 +361,7 @@
 		set_fillers_opacity(0)
 	operating = DOOR_OPERATING_NO
 
-	if(autoclose)
+	if(autoclose && !(autoclose_suppress_on_manual_open && autoclose_manually_opened))
 		close_door_at = next_close_time()
 
 	return 1
@@ -360,7 +370,7 @@
 	do_animate("deny")
 
 /obj/machinery/door/proc/next_close_time()
-	return world.time + (normalspeed ? 150 : 5)
+	return world.time + (normalspeed ? normal_speed_duration : abnormal_speed_duration)
 
 /obj/machinery/door/proc/close(forced = 0)
 	set waitfor = FALSE
@@ -383,6 +393,7 @@
 		if(width > 1)
 			set_fillers_opacity(1)
 	operating = DOOR_OPERATING_NO
+	autoclose_manually_opened = FALSE
 
 	//I shall not add a check every x ticks if a door has closed over some fire.
 	var/obj/hotspot/fire = locate() in loc
