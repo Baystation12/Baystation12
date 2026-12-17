@@ -27,6 +27,10 @@
 	var/operating = DOOR_OPERATING_NO
 	/// Boolean. Whether or not the door will automatically close.
 	var/autoclose = FALSE
+	/// Boolean. Whether the door will automatically close if manually opened.
+	var/autoclose_suppress_on_manual_open = FALSE
+	/// Boolean. Whether the door has been manually opened.
+	var/autoclose_manually_opened = FALSE
 	/// Boolean. Whether or not the door is considered a glass door.
 	var/glass = FALSE
 	/// Boolean. Whether or not the door waits before closing. Generally tied to the timing wire.
@@ -177,6 +181,7 @@
 	if (!operating)
 		if (allowed(user) && operable())
 			if(density)
+				autoclose_manually_opened = TRUE
 				open()
 			else
 				close()
@@ -250,6 +255,7 @@
 	if (!operating)
 		if (allowed(user) && operable())
 			if(density)
+				autoclose_manually_opened = TRUE
 				open()
 			else
 				close()
@@ -351,7 +357,7 @@
 		set_fillers_opacity(0)
 	operating = DOOR_OPERATING_NO
 
-	if(autoclose)
+	if(autoclose && !(autoclose_suppress_on_manual_open && autoclose_manually_opened))
 		close_door_at = next_close_time()
 
 	return 1
@@ -383,6 +389,7 @@
 		if(width > 1)
 			set_fillers_opacity(1)
 	operating = DOOR_OPERATING_NO
+	autoclose_manually_opened = FALSE
 
 	//I shall not add a check every x ticks if a door has closed over some fire.
 	var/obj/hotspot/fire = locate() in loc
