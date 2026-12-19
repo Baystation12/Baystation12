@@ -352,7 +352,7 @@
 "Re" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/space)
 "Rf" = (/turf/simulated/floor/carpet/green,/area/space)
 "Ri" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/space)
-"Rk" = (/obj/machinery/door/unpowered/simple/wood{name = 'Galley"},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white,/area/space)
+"Rk" = (/obj/machinery/door/unpowered/simple/wood{name = "Galley"},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white,/area/space)
 "Rp" = (/obj/item/a_gift,/obj/item/a_gift,/obj/item/a_gift,/turf/simulated/floor/carpet/red,/area/space)
 "Rq" = (/obj/structure/wreath{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/space)
 "Ru" = (/obj/structure/bed/chair/armchair/green,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/space)
