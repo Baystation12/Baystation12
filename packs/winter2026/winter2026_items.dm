@@ -13,23 +13,96 @@
 	. = ..()
 	set_light(7, 7, "#e09d37")
 
-/obj/structure/
-	name = "l"
+/obj/structure/central_lamp_post
+	name = "lamp post"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "centerlamppost"
+	anchored = TRUE
+	light_color = "#e58775"
+	light_range = 2
+	light_power = 3
+
+/obj/structure/central_lamp_post/Initialize()
+	. = ..()
+	set_light(7, 7, "#e09d37")
+
+/obj/structure/left_lamp_post
+	name = "lamp post"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "leftlamppost"
+	anchored = TRUE
+	light_color = "#e58775"
+	light_range = 2
+	light_power = 3
+
+/obj/structure/left_lamp_post/Initialize()
+	. = ..()
+	set_light(7, 7, "#e09d37")
+
+/obj/structure/right_lamp_post
+	name = "lamp post"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "rightlamppost"
+	anchored = TRUE
+	light_color = "#e58775"
+	light_range = 2
+	light_power = 3
+
+/obj/structure/right_lamp_post/Initialize()
+	. = ..()
+	set_light(7, 7, "#e09d37")
+
+/obj/structure/fireplace1
+	name = "fireplace"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "fireplace1"
+	anchored = TRUE
+	light_color = "#e58775"
+	light_range = 2
+	light_power = 3
+
+/obj/structure/fireplace1/Initialize()
+	. = ..()
+	set_light(7, 7, "#e09d37")
+
+/obj/structure/fireplace2
+	name = "fireplace"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "fireplace2"
+	anchored = TRUE
+	light_color = "#e58775"
+	light_range = 2
+	light_power = 3
+
+/obj/structure/fireplace2/Initialize()
+	. = ..()
+	set_light(7, 7, "#e09d37")
+
+/obj/structure/gbhouse
+	name = "gingerbread house"
 	icon = 'packs/winter2026/icons.dmi'
-	icon_state = ""
+	icon_state = "gbhouse"
+	anchored = FALSE
+	layer = ABOVE_HUMAN_LAYER
+	density = FALSE
+
+/obj/structure/wreath
+	name = "wreath"
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "wreath"
 	anchored = TRUE
 	layer = ABOVE_HUMAN_LAYER
 	density = FALSE
 
-/turf/simulated/floor/greycobble
-	name = "gray cobblestone floor"
+/turf/simulated/floor/snowbrick
+	name = "snowy brick path"
 	icon = 'packs/winter2026/icons.dmi'
-	icon_state = "graycobblestone"
+	icon_state = "snowbrick"
 
 /obj/structure/girder/snowyhedge
     name = "snowy hedge"
     icon = 'packs/winter2026/icons.dmi'
-    icon_state = "hedge"
+    icon_state = "snowyhedge"
     opacity = TRUE
 
 
