@@ -135,13 +135,26 @@
     desc = "You have a sudden urge to throw this at your superior."
     icon = 'packs/winter2026/icons.dmi'
     icon_state = "snowball"
+    item_icons = list(
+        slot_l_hand_str = 'packs/winter2026/icons.dmi',
+        slot_r_hand_str = 'packs/winter2026/icons.dmi',
+    )
+    item_state_slots = list(
+        slot_l_hand_str = "snow_lefthand",
+        slot_r_hand_str = "snow_righthand",
+    )
 
 /obj/item/toy/snowball/throw_impact(atom/hit_atom)
     src.visible_message(SPAN_WARNING("\The [src] hits \the [hit_atom]!"), "You hear a soft impact.")
-C
+    var/obj/item/snow_splatter/snow = new(loc)
+    var/mob/living/carbon/human/human = hit_atom
+    playsound(hit_atom, 'packs/winter2026/snowballhit.ogg', 90, TRUE)
+    if (istype(human) && prob(2))
+        to_chat(human, SPAN_WARNING("That snowball hurt more than it should..."))
+        human.apply_damage(5, DAMAGE_BRUTE)
     qdel(src)
 
-/obj/snow_splatter
+/obj/item/snow_splatter
     name = "pile of snow"
     desc = "This used to be a snowball."
     icon = 'packs/winter2026/icons.dmi'

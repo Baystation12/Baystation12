@@ -27,7 +27,7 @@
 "cG" = (/obj/structure/table/woodentable/maple,/turf/simulated/floor/wood/yew,/area/cabin)
 "cM" = (/obj/structure/bed/chair/pew,/turf/simulated/floor/wood/yew,/area/cabin)
 "cU" = (/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
-"cZ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_coffee/full,/turf/simulated/floor/carpet/red,/area/cabin)
+"cZ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_coffee/full{light_range = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "de" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "df" = (/obj/machinery/light/small{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "dj" = (/obj/structure/festivelights{pixel_y = -30},/obj/floor_decal/carpet/green,/turf/simulated/floor/carpet/green,/area/cabin)
@@ -60,7 +60,7 @@
 "fw" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "fB" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "fF" = (/obj/structure/table/woodentable/maple,/obj/machinery/light{dir = 1},/obj/item/flame/candle/scented,/turf/simulated/floor/wood/yew,/area/cabin)
-"fN" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_alc/full,/turf/simulated/floor/carpet/red,/area/cabin)
+"fN" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_alc/full{light_range = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "fP" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "fV" = (/obj/machinery/appliance/cooker/oven,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "gf" = (/obj/structure/bed/chair/wood/maple{dir = 4},/turf/simulated/floor/carpet/green,/area/cabin)
@@ -68,6 +68,7 @@
 "gr" = (/obj/structure/hygiene/sink/kitchen{pixel_y = 25},/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "gy" = (/obj/floor_decal/corner/blue/border{dir = 1},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "gX" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/obj/item/a_gift,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/carpet/red,/area/cabin)
+"hd" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "he" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "hm" = (/obj/item/stool/wood,/obj/item/stool/wood,/turf/simulated/floor/wood/yew,/area/cabin)
 "hp" = (/obj/structure/festivelights{dir = 1; pixel_y = -15},/turf/simulated/floor/wood/yew,/area/cabin)
@@ -75,11 +76,12 @@
 "hE" = (/obj/structure/flora/tree/pine/xmas,/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "hM" = (/obj/machinery/door/unpowered/simple/wood{name = "sauna"},/turf/simulated/floor/wood/yew,/area/cabin)
 "hN" = (/obj/item/stool/wood,/obj/machinery/atmospherics/pipe/simple/hidden{dir = 9},/turf/simulated/floor/wood/yew,/area/cabin)
-"hQ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full,/obj/machinery/light/small{layer = 2.1; pixel_y = 15},/turf/simulated/floor/carpet/red,/area/cabin)
+"hQ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full{light_range = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "hU" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "hX" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "im" = (/obj/item/clothing/shoes/jackboots/medievalboots,/turf/simulated/floor/wood/yew,/area/cabin)
 "iy" = (/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
+"iK" = (/obj/structure/bed/chair/pew/left,/obj/machinery/light{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
 "iO" = (/obj/structure/closet/secure_closet/medical_wall{name = "IV Blood Cabinet"; pixel_y = null; pixel_x = 30},/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/unathi/oneg,/obj/item/reagent_containers/ivbag/blood/unathi/oneg,/obj/item/reagent_containers/ivbag/blood/skrell/oneg,/obj/item/reagent_containers/ivbag/blood/skrell/oneg,/obj/item/reagent_containers/ivbag/nanoblood,/obj/item/reagent_containers/ivbag/nanoblood,/obj/item/reagent_containers/ivbag/nanoblood,/obj/floor_decal/corner/blue/border{dir = 5},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "iQ" = (/obj/structure/hygiene/toilet{dir = 8},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "jf" = (/obj/structure/roller_bed,/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/obj/machinery/light{icon_state = "tube1"; dir = 1},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
@@ -113,7 +115,7 @@
 "mb" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
 "mg" = (/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/wood/yew,/area/cabin)
 "ml" = (/obj/machinery/space_heater{set_temperature = 348.15},/obj/machinery/atmospherics/unary/vent_pump/on{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
-"mt" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/turf/simulated/floor/carpet/green,/area/cabin)
+"mt" = (/obj/structure/table/woodentable/maple{light_range = 1},/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/turf/simulated/floor/carpet/green,/area/cabin)
 "mv" = (/obj/machinery/light{dir = 4},/obj/item/stool/padded,/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "mx" = (/obj/item/stool/wood,/obj/machinery/atmospherics/pipe/simple/hidden{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
 "mD" = (/obj/item/storage/firstaid/trauma,/obj/item/storage/firstaid/toxin,/obj/item/storage/firstaid/regular,/obj/structure/table/glass,/obj/item/auto_cpr,/obj/floor_decal/corner/blue/border{dir = 4},/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
@@ -131,6 +133,7 @@
 "nO" = (/obj/machinery/light{dir = 4},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "nX" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "nY" = (/obj/structure/bookcase/manuals/medical,/obj/floor_decal/carpet/green{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
+"nZ" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "oi" = (/obj/structure/bed/chair/wood/maple{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "os" = (/obj/structure/sign/directions/medical{dir = 1; pixel_y = 30},/obj/structure/table/woodentable,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "oC" = (/obj/structure/bookcase/manuals/engineering,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
@@ -150,6 +153,7 @@
 "qm" = (/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "qv" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/item/reagent_containers/food/condiment/spacespice,/obj/item/reagent_containers/food/condiment/choconutspread,/obj/item/reagent_containers/food/condiment/peanutbutter,/obj/item/reagent_containers/food/condiment/mayo,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "qy" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"qH" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "qJ" = (/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "qP" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "qQ" = (/obj/structure/bed/chair/armchair/green{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
@@ -181,6 +185,7 @@
 "tP" = (/obj/structure/table/woodentable/maple,/obj/item/material/ashtray/bronze,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "tS" = (/obj/structure/closet/crate/trashcart,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "tU" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
+"tW" = (/obj/structure/wreath{pixel_y = 30},/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "tZ" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "uk" = (/obj/structure/girder/snowyhedge{dir = 4},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "ul" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
@@ -207,7 +212,7 @@
 "wS" = (/obj/machinery/appliance/cooker/stove,/obj/floor_decal/borderfloorwhite{dir = 6},/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "xd" = (/obj/structure/snowman,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "xg" = (/obj/machinery/door/window,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
-"xl" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/machinery/light/small{layer = 2.1; pixel_y = 15},/turf/simulated/floor/carpet/green,/area/cabin)
+"xl" = (/obj/structure/table/woodentable/maple{light_range = 1},/obj/item/toy/xmas_cracker,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/turf/simulated/floor/carpet/green,/area/cabin)
 "xo" = (/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "xp" = (/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/obj/machinery/door/unpowered/simple/wood{name = "library"},/turf/simulated/floor/carpet/red,/area/cabin)
 "xs" = (/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/green,/area/cabin)
@@ -249,6 +254,7 @@
 "BG" = (/obj/structure/festivelights{pixel_y = 30},/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full,/turf/simulated/floor/wood/yew,/area/cabin)
 "BI" = (/obj/structure/girder/snowyhedge_corner{dir = 8},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "BJ" = (/obj/structure/hygiene/sink{pixel_z = -14},/obj/machinery/vending/medical/torch,/obj/floor_decal/corner/blue/border{dir = 10},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
+"BM" = (/obj/item/toy/snowball,/turf/simulated/floor/wood/walnut,/area/snowfield)
 "BN" = (/obj/floor_decal/corner/white/mono,/obj/machinery/light,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "BU" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/saltshaker,/obj/item/reagent_containers/food/condiment/small/peppermill,/obj/floor_decal/carpet/green/corners{dir = 5},/obj/item/flame/candle,/turf/simulated/floor/carpet/green,/area/cabin)
 "BZ" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/wood/walnut,/area/snowfield)
@@ -365,6 +371,7 @@
 "Ow" = (/obj/machinery/vending/cigarette,/turf/simulated/floor/wood/yew,/area/cabin)
 "OC" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle/scented,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "OE" = (/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/obj/machinery/light{dir = 8},/obj/item/ore/coal,/turf/simulated/floor/carpet/red,/area/cabin)
+"OF" = (/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "OL" = (/obj/structure/closet/secure_closet/personal/empty,/turf/simulated/floor/wood/yew,/area/cabin)
 "OT" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/turf/simulated/floor/carpet/green,/area/cabin)
 "Pa" = (/obj/structure/flora/tree/dead,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
@@ -406,6 +413,7 @@
 "RI" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "RQ" = (/obj/machinery/vending/weeb,/obj/floor_decal/carpet/red{dir = 4},/turf/simulated/floor/carpet/red,/area/cabin)
 "RV" = (/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
+"Sd" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Se" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 5},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/red,/area/cabin)
 "Sk" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Sm" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red{dir = 5},/obj/structure/festivelights{dir = 4; pixel_x = -15},/turf/simulated/floor/carpet/red,/area/cabin)
@@ -420,6 +428,7 @@
 "SL" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/turf/simulated/floor/carpet/green,/area/cabin)
 "SO" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "SS" = (/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/turf/simulated/floor/carpet/green,/area/cabin)
+"SU" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "SW" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Te" = (/obj/structure/bed/chair/pew,/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Tg" = (/obj/structure/festivelights,/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
@@ -433,6 +442,7 @@
 "TM" = (/obj/structure/wreath{pixel_x = 30},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
 "TQ" = (/obj/structure/table/reinforced,/obj/item/material/knife/kitchen/cleaver,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Uf" = (/obj/item/reagent_containers/glass/bucket/wood,/turf/simulated/floor/wood/yew,/area/cabin)
+"Ui" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Ul" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Uw" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/structure/festivelights{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "UA" = (/obj/structure/wreath{pixel_x = -30},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
@@ -446,6 +456,7 @@
 "VB" = (/obj/machinery/door/unpowered/simple/wood,/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/wood/yew,/area/cabin)
 "VE" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "VH" = (/mob/living/simple_animal/passive/corgi/puppy,/turf/simulated/floor/carpet/red,/area/cabin)
+"VJ" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "VS" = (/obj/machinery/space_heater,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "VV" = (/obj/floor_decal/carpet/red/corners{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "VX" = (/obj/structure/hygiene/sink{dir = 4; pixel_x = 15},/obj/item/storage/mirror{pixel_x = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
@@ -469,6 +480,7 @@
 "XU" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Yg" = (/obj/structure/table/reinforced,/obj/item/reagent_containers/food/drinks/bottle/premiumwine,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Yu" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"YO" = (/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/obj/item/toy/snowball,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "YQ" = (/obj/machinery/light{dir = 1},/obj/structure/wreath{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "YZ" = (/obj/structure/closet/kitchen,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/obj/item/reagent_containers/food/condiment/flour,/obj/item/reagent_containers/food/condiment/flour,/obj/item/reagent_containers/food/condiment/flour,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Zh" = (/obj/structure/girder/snowyhedge,/obj/structure/festivelights,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
@@ -488,70 +500,70 @@ XNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNtrZhZhZhZhZhZhZhZhZhZhZhjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNtrCtasLgLgLgLgasLgLgLgLgasCtjVXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXN
 XNXNXNXNXNpFwIasznELJuJuQKCwELJuJuQKJnaswIjVXNXNXNdOXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNukasznELQnQnQnrKCwheQnQnQnQKJnasFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukasznELQnQnQnrKCwheQnQnQnQKJnasFAXNXNXNXNXNXNUiXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNyZukbMELQnQnQnQnQlCwAnQnQnQnQnQKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNukbMheQnQnQnQlqyascUAnQnQnQnrKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNukbMAnLALAQloEasasasrZAnLALAQlUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukbMheQnQnQnQlqyascUAnQnQnQnrKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNXNXNXNXNXNPaXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukbMAnLALAQloEasasasrZAnLALAQlUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNSUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNukkqBZBZBZBZasasOsasasBZBZBZBZkqFAXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNZcbGecbcbcbcbjVXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNukbMELJuJuQKLRasasasznELJuJuQKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNBIcbcbCtbJnmnmnmnmUBjOCtcbjVXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNyZXNXNXN
 XNXNXNXNXNukbMAnQnQnQnQKLgasznELQnQnQnQlUlFAXNXNXNXNpFcbcbcbcbcbGejVXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNBIcbcbsIfsnmDRKNcbcbcbcbJXvRUBapCtGecbjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNukascUAnQnQnQnQKUlELQnQnQnQlqyasFAXNyZpFcbsIfsUBUBUBUBUBapyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNBIcbCtfsUBUMSKcbcbcbXNXNXNXNcbImJXEOnmUBjOCtcbcbcbGecbcbjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNascUAnLALAQlUlAnLALAQlqyasXNyZXNpFCtZtUBeyvRvRvRvReyYuwvZhnHZhZhZhZhZhZhZhZhjVXNXNyZXNXNXNBIcbcbGeCtfsUMEOKNcbcbSAqJqJyZXNXNyZXNqJcbcbcbJXvRUMUMDRDRnmnmtwFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNyZXNXNyZyZqJaschchchchaschchchchasXNyZpFcbCtfseyEOKNXNXNXNXNJXvRUBUBUBUBUBHuUBUBUBUBjOsIjVXNXNpFcbcbCtZtUMUMUMvRcbcbcbXNXNXNXNXNXNXNXNXNXNyZXNrHNXNXNXQGXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNyZcbcbcbcbjVeytrcbcbcbcbyZyZukfsUBeySKXNXNXNXNXNXNXNXNpMvRvRvRvRvREOEOvRvReyjOFAXNBIBAJUnmnmvRcbcbcbcbXNXNXNyZXNXNXNXNdOXNXNPaXNXNrHQnQnQnQnQnQGXNXNyZXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNRmdOXNPaXNXNpMjOXNXNXNXNyZXNukOjeySKXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNOjlfFABIwIbJvRcbcbcbyZXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNrHQnQnQnQnQnQnqhXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNyZyZXNXNXN
-XNXNXNXNXNXNXNXNdOXNXNXNXNXNpMjOPaXNXNXNXNukOjsUXNXNwswswswswswswsXNXNPaXNXNXNXNXNdOXNXNOjsUCtCtJUlfyZXNXNXNXNXNXNXNXNdOXNXNXNXNXNHyHywswswsXNjXQnQnQnadadqhXNXNXNXNXNeIFAXNyZXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNyZXNXNXNXNXNXNXNeypMjOMgdOXNXNukOjsUMgXNwsvZsJtSTCbwwsXNXNXNXNXNXNPaXNXNXNXNOjeyCvFzsUXNXNXNXNXNXNXNXNPaXNXNXNPaXNqJHyHyeYwsexwsXNjXQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNSujoXNXNXNukOjeySOXNwsTCTCTCTCwxwsHyHywsXNXNXNXNXNXNXNXNQyasasasjqXNXNXNdOXNyZXNXNXNXNXNXNXNXNwsHyqmqmIfqmwsXNfPQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNdOXNXNXNXNXNXNxdXNXNXNXNXNkLFAXNXNXNukOjYuXNXNwsTCTCTCwswswsYZXgwsXNyZXNXNdOXNyZMgzSQyasasjqzSMgXNXNXNXNXNXNwsHyHyHyHyHywsWMqmMbwsTywsXNXNfPadqhXNdOyZXNXNXNXNXNLGFAXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
-XNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNukOjsUXNyZwslWTCTCwsrEvIbzDPwswsqJqJXNXNqJXNTerTasasasasIbxuXNxdXNXNdOXNwsBtWkjfEHfnwswswsnOwswswsXNXNXNXNXNdOXNXNXNPaXNXNXNSujOXNXNXNXNXNXNXNXNXNXNXNXNyZXNXN
-XNXNXNXNXNyZXNXNXNXNXNPaXNXNXNXNNvFAXNXNyZukOjsUXNXNwsKPTCTCwsRVZWRVbzgrwswswsXNXNXNdOCHasasasasasasaDXNXNXNXNXNXNwsuqgygygyiOwsFnIfqmIfiQwsXNdOXNXNXNXNXNXNXNXNXNXNXNOjsjXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNNvFAXNdOXNukOjsUdOXNwsBeTCTCllbzqvtDEUbzFxfVHyXNXNXNXNQyasasBaasasasjqXNXNyZXNXNXNwsZTqYypqYmDwswswsqmwswswsXNXNXNdOXNXNXNXNXNXNXNXNXNOjSKXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNXNukOjsUXNXNwsBeTCDiwsRVnIRVZWRVbzDPHyXNXNXNHyHyZnZnHyHyZnZnHyHyXNXNXNPaXNwsBJxBxBxBkJwsFnIfqmIfiQwsXNXNXNdOXNXNXNXNXNXNXNdOXNNvFAXNXNXNXNyZyZXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNdOXNXNXNXNXNXNXNMgeIFAXNXNXNukOjsUWaXNwswswswswsfwTQbzRVZWRVjLwsXNyZHyHyimbHbHZorebHbHimHyHyXNdOwswswswswswsAeAewswswsnOwswswsyZXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNdOXNXNXNXNXNXNXNXNXNXN
+XNXNyZXNXNyZyZqJaschchchchaschchchchasXNyZpFcbCtfseyEOKNXNSdXNXNJXvRUBUBUBUBUBHuUBUBUBUBjOsIjVXNXNpFcbcbCtZtUMUMUMvRcbcbcbXNXNXNXNXNXNXNXNXNXNyZXNrHNXNXNXQGXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNyZcbcbcbcbjVeytrcbcbcbcbyZyZukfsUBeySKXNXNXNXNXNXNXNXNpMvRvRvRvRvREOEOvRvReyjOFAXNBIBAJUnmnmvRcbcbcbcbXNXNXNyZXNXNXNXNdOSUXNPaXNXNrHQnQnQnQnQnQGXNXNyZXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNRmdOXNPaXNUipMjOXNXNXNXNyZXNukOjeySKXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNOjlfFABIwIbJvRcbcbcbyZXNXNXNyZXNXNXNXNyZXNXNXNOFXNXNXNrHQnQnQnQnQnQnqhXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNyZyZXNXNXN
+XNXNXNXNXNXNXNXNdOXNXNXNXNXNpMjOPaXNXNhdXNukOjsUXNXNwswswswswswswsXNXNPaXNXNXNXNXNdOXNXNOjsUCtCtJUlfyZXNXNXNXNXNXNXNXNdOXNXNXNXNXNHyHywswswsXNjXQnQnQnadadqhXNXNXNXNXNeIFAXNyZXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNyZXNXNXNXNXNXNXNeypMjOMgdOqHXNukOjsUMgXNwsvZsJtSTCbwwsXNXNXNXNXNXNPaXNXNXNXNOjeyCvFzsUXNXNXNXNXNXNXNXNPaXNXNXNPaXNqJHyHyeYwsexwsXNjXQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNSujoXNXNXNukOjeySOXNwsTCTCTCTCwxwsHyHywsXNXNXNXNUiXNXNXNQyasasasjqUiXNXNdOXNyZXNXNXNXNXNXNXNXNwsHyqmqmIfqmwsXNfPQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNdOXNXNXNXNXNXNxdXNXNXNXNXNkLFAXNXNXNukOjYuXNXNwsTCTCTCwswswsYZXgwsXNyZXNXNdOXNyZMgzSQyasasjqzSMgXNXNXNXNUiXNwsHyHyHyHyHywsWMqmMbwsTywsXNXNfPadqhXNdOyZXNXNXNXNXNLGFAXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
+XNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNukOjsUUiyZwslWTCTCwsrEvIbzDPwswsqJqJXNXNqJXNTerTasasasasIbxuXNxdXNXNdOXNwsBtWkjfEHfnwswswsnOwswswsXNXNXNXNXNdOXNXNXNPaXNXNXNSujOXNXNXNXNXNXNXNXNXNXNXNXNyZXNXN
+XNXNXNXNXNyZXNXNXNXNXNPaXNXNXNUiNvFAXNXNyZukOjsUXNXNwsKPTCTCwsRVZWRVbzgrwswswsXNXNXNdOCHasasasasasasaDXNXNXNXNXNXNwsuqgygygyiOwsFnIfqmIfiQwsXNdOXNXNVJXNXNXNXNXNXNXNXNOjsjXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNNvFAXNdOXNukOjsUdOXNwsBeTCTCllbzqvtDEUbzFxfVHyXNXNXNSdQyasasBaBMasasjqXNXNyZXNXNXNwsZTqYypqYmDwswswsqmwswswsXNXNXNdOSUOFXNXNXNXNXNXNXNOjSKXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNXNukOjsUXNXNwsBeTCDiwsRVnIRVZWRVbzDPHyXNXNXNHyHyZnZnHyHyZnZnHyHyXNXNXNPaXNwsBJxBxBxBkJwsFnIfqmIfiQwsXNXNXNdOOFXNXNXNXNXNXNdOXNNvFAXNXNXNXNyZyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNdOXNXNXNXNXNXNXNMgeIFAXNXNXNukOjsUWaXNwswswswswsfwTQbzRVZWRVjLwsXNyZHyHyimbHbHZoiKbHbHimHyHyXNdOwswswswswswsAeAewswswsnOwswswsyZXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNdOXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNyZXNXNXNfsMkFAXNXNPaukSueytwXNXNXNXNHyyimEKBXKRIbzZWXGwsXNXNwsTBbHbHbHbHbHbHbHbHOwwsXNXNHybHdqbHbHJHGYtFwsFnIfqmIfiQwsXNXNXNXNXNyZXNXNXNXNXNXNXNNvFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNdOXNXNXNeICtXNXNXNXNukOjYuXNXNXNXNXNHyRibzRVVEmELnWpwSwscbcbwsClClbHbHbHbHbHbHClLrwscbcbHyOLOLOLOLwsLDtEwswswsqmwswswsXNXNXNXNXNXNXNXNXNyZXNXNZtSKFAXNXNXNXNXNXNXNXNXNyZXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNdOXNXNfsQoXNyZXNXNXNukOjsUXNPaXNyZXNHydMFqbzRVLowsHyHywswswswswswsbHbHbHbHbHbHbawswswswswswswswswswsCPtEwsxMUDqmMfVXwsXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNXNXNXNXNXNXNXNdOdOXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNfsYuXNXNXNXNXNXNukOjsUXNXNXNXNXNwswsGrFqbzRVHyqPQCfckwybyeIVdqhphrwyoPhpbHdqbHiybHSeGDxREnbHZNwsLDtEwswswsdKwswswsXNXNXNXNXNXNxdXNXNXNXNXNNvFAyZXNXNXNXNXNXNXNdOXNXNXNdOXNXNXN
-XNXNXNyZXNXNXNXNXNXNXNXNXNOjsUPaXNXNXNXNXNXNOjsUXNXNXNXNPaXNwsyabzFqbzHyhERpQaQabZtEbHEZzVxYtUxYtPxgTGQxbHbHKzeHeHJKDcwswsLDyzoslgaieHeHMVHyXNXNPaXNXNXNXNXNPaXNXNMgNvFAXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNfsvRpbXNrHNXhXXNyZXNOjsUGecbjVXNXNXNwsYgRVbzFqwsOEeAVVJNULdebHQAJRmbeHeHeHKUnDSmbHbHLDQQQQtEbHbHyDWIQaQaQaQaQaQaRQHyXNXNXNdOXNXNXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNdOXNyZXNXNXNeIFAXNXNjXQnQnNXhXXNJXeyUBtwFAXNXNXNwsDPbzBNbzCebHbHewJWbHbHbHFcacLDfNhQcZtEnDjRbHbHlBjDjDZXbHbHfiOrjDjDjDjDOrjDlDHyXNXNdOdOXNXNXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNLGFAXNXNjXQnQnQnQnhXXNRelfsUCtpKcbXNwsRkwswswswsTibHbHbKbKqbbHtcnDlBjDjDjDdeJRtgbHbKqbbHbHbKvCwswswswshMhMwswswswswsXNXNXNXNXNyZXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNLGFAXNyZjXQnQnQnQnpSXNXNReeyUBUBtwMgwsAxBGmGLpwswsbxPiwswswsbHEZusxYtPeKxYxYBBQxbHwswsxpuOwswswsHSNDwsAxuBwstftftfwsXNXNXNXNXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXN
+XNXNUiXNXNXNXNXNXNXNXNdOXNXNXNeICtXNXNXNXNukOjYuXNXNXNXNXNHyRibzRVVEmELnWpwSwscbcbwsClClbHbHbHbHbHbHClLrwscbcbHyOLOLOLOLwsLDtEwswswsqmwswswsXNXNXNXNXNXNXNXNXNyZXNXNZtSKFAXNXNXNXNXNXNXNXNXNyZXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNdOXNXNfsQoXNyZXNSUXNukOjsUXNPaXNyZXNHydMFqbzRVLowsHyHywswswswswswsbHbHbHbHbHbHbawswswswswswswswswswsCPtEwsxMUDqmMfVXwsXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNXNXNXNXNXNXNXNdOdOXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNfsYuXNXNXNXNXNXNukOjsUXNXNXNXNXNwswsGrFqbzRVHyqPQCfckwybyeIVdqhphrwyoPhpbHdqbHiybHSeGDxREnbHZNwsLDtEwswswsdKwswswsXNXNXNXNXNXNxdXNXNXNUiXNNvFAyZXNXNXNXNXNXNXNdOXNXNXNdOXNXNXN
+XNXNXNyZXNXNXNXNXNXNXNXNXNOjsUPaXNXNXNXNXNXNOjsUXNUiXNXNPaXNwsyabzFqbzHyhERpQaQabZtEbHEZzVxYtUxYtPxgTGQxbHbHKzeHeHJKDcwswsLDyzoslgaieHeHMVHyXNXNPaXNXNXNXNXNPaXNXNMgNvFAXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNfsvRpbXNrHNXhXXNyZXNOjsUGecbjVXNXNXNwsYgRVbzFqwsOEeAVVJNULdebHQAJRmbeHeHeHKUnDSmbHbHLDQQQQtEbHbHyDWIQaQaQaQaQaQaRQHyXNXNXNdOXNXNXNXNXNXNXNXNeIFAXNXNXNSUXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNdOXNyZXNXNXNeIFAXNXNjXQnQnNXhXXNJXeyUBtwFAXNXNXNwsDPbzBNbzCebHbHewJWbHbHbHFcacLDfNhQcZtEnDjRbHbHlBjDjDZXbHbHfiOrjDjDjDjDOrjDlDHyXNXNdOdOXNXNXNXNXNqHXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNUiLGFAXNXNjXQnQnQnQnhXXNRelfsUCtpKcbXNwsRkwswswswsTibHbHbKbKqbbHtcnDlBjDjDjDdeJRtgbHbKqbbHbHbKvCwswswswshMhMwswswswswsXNXNXNXNXNyZXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNLGFAXNyZjXQnQnQnQnpSXNXNReeyUBUBtwMgwsAxBGmGLpwswsbxPiwswswsbHEZusxYtPeKxYxYBBQxbHwswsxpuOwswswsHSNDwsAxuBwstftftfwsXNXNUiXNXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNeIFAXNIYQnQnQnQnadhUXNXNqJRevReyeytwHybHbHbHbHcGYQeUOqRqAUgngnbHmgvBHMHMHMaamgbHgngnlOWItEfckwwsbHpuwsbHpuwsqmqmmvwsXNXNXNXNXNXNXNXNXNXNXNMgeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNfPadadadXNXNXNyZXNXNXNOjeysUgnbHcGcGbHcGOoNARfgfeRcwgngnSxbHbHbHbHbHSxgngnRuWIQayzAPtNwsSBbHJvbHbHpBqmjEMZwsXNXNXNXNXNXNXNXNXNXNXNXUsUFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNyZXNXNXNXNXNXNMgOjtwXNXNXNXNXNpFnHZhZhZhZhZhZhOjeyYuwsTzbHbHbHcGOoOTPDRfoiOqyBgngnbIbHbHbHbIgngnlOAkjDjDjDjDItwswswswshMhMwswswswswsXNXNyZXNXNXNXNXNXNXNXNXNeIFAyZXNXNXNXNXNyZyZXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNfPadadadXNXNXNyZXNXNUiOjeysUgnbHcGcGbHcGOoNARfgfeRcwgngnSxbHbHbHbHbHSxgngnRuWIQayzAPtNwsSBbHJvbHbHpBqmjEMZwsXNXNXNXNXNXNXNXNXNXNXNXUsUFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNyZXNXNXNXNXNXNMgOjtwXNXNXNXNXNpFnHZhZhZhZhZhZhOjeyYuwsTzbHbHbHcGOoOTPDRfoiOqyBgngnbIbHbHbHbIgngnlOAkjDjDjDjDItwswswswshMhMwswswswswsXNXNyZXNXNXNXNXNXNXNXNXNeIFAyZXNXNSUOFXNyZyZXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNdOXNXNfseysUcbcbGecbcbCtbJHuUBUBUBUBUBeyeyKNwsjrcGcGcGcGOooiRfNARfgfBUcwwswsTzRxbHwswsRuWItEsTOkRDOkFZwswsbvrebHbHcMMexJmlwsXNXNXNXNXNPaXNXNXNXNXNXNLGFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNblvRvRUBUBUBUBUBUMvRvRvReyeyeyvRvRKNXNHyGYnhnhQsFjOoRfgfxlPDRfoiOqDIwsAxbHuBwslOWIQatEVzRfHwRfNFwswsbHbHsSsSsSkPbHwswsXNXNXNXNPaXNXNXNXNyZXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNblvRvRvRSKXNXNXNWdOjeyKNXNXNXNXNHyLDQaQaQatEOoNARfoiRfRfRfRfOqWFbHbHbHDsWISLaEtEOoRfRfRfKawswsmYsSbHbHbHmxdfwsXNXNXNXNXNXNXNXNXNXNXNXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNSUXNXNXNXNXNXNXNXNblvRvRUBUBUBUBUBUMvRvRvReyeyeyvRvRKNXNHyGYnhnhQsFjOoRfgfxlPDRfoiOqDIwsAxbHuBwslOWIQatEVzRfHwRfNFwswsbHbHsSsSsSkPbHwswsXNXNXNXNPaXNXNXNXNyZXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNUiblvRvRvRSKXNXNXNWdOjeyKNXNXNXNXNHyLDQaQaQatEOoNARfoiRfRfRfRfOqWFbHbHbHDsWISLaEtEOoRfRfRfKawswsmYsSbHbHbHmxdfwsXNXNXNXNXNXNXNXNXNXNXNXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNOjsUXNPaXNXNXNwsHJVVQaVftECUmtPDRfHZRfRfGaGyePbHbHbHPTVVDqegtEVzRfLJRfnYwswsbHsSUfyYeuhNbHwsXNXNXNXNXNXNXNXNXNXNXNXNMgeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNOjsUXNXNXNyZXNwsHylBsyQqvrNORadjdjQzviRdGyxswsAxGLuBwsdlVVJNIwoCmUkWmUyOwswsQkbHsSsShmbHbHwsXNXNXNXNXNXNXNXNXNXNXNXNJUsUFAXNXNrlXNXNXNXNXNyZyZXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNOjsUMgXNXNXNXNXNHyHylBGiwswswswswswswsJENBwswsVBHyVBwswsRwXxwsdTwsdTwsdTwswswsvHbHbHbHvHwswsXNXNXNPaXNXNXNXNXNXNBIcbLGXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNdOXNXNXNOjlfSWXNXNXNXNXNXNHyHyHywsGGIiMCWVUwSybHbHfFwsSIDxXswsatbHbHITgXMCWVOCaXwsXNwswsxLwsxLwswsqJXNXNXNXNXNXNXNyZXNXNukJUsUXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNXNXNXNXNXNXNXNXNXNHybHbHKROkeUPUbHbHnlwsSIQIXswsDpbHbHlUyzeHRFbHbHHyXNfBkqasBaaskqJAqJXNXNXNXNXNXNXNXNXNtrCtOjSKXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNdOXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNOjsUXNXNXNyZXNwsHylBsyQqvrNORadjdjQzviRdGyxswsAxGLuBwsdlVVJNIwoCmUkWmUyOwswsQkbHsSsShmbHbHwsXNXNXNXNXNqHXNXNXNXNXNXNJUsUFAXNXNrlXNXNXNXNXNyZyZXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNOjsUMgXNXNXNXNXNHyHylBGiwswswswswswswsJENBwswsVBHyVBwswsRwXxwsdTwsdTwsdTwswswsvHbHbHbHvHwswsXNXNXNPaXNSdXNXNXNXNBIcbLGXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNdOXNXNXNOjlfSWXNXNnZXNXNXNHyHyHywsGGIiMCWVUwSybHbHfFwsSIDxXswsatbHbHITgXMCWVOCaXwsXNwswsxLwsxLwswsqJXNXNXNXNXNXNXNyZXNXNukJUsUXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNXNXNXNXNXNXNXNXNXNHybHbHKROkeUPUbHbHnlwsSIQIXswsDpbHbHlUyzeHRFbHbHHyXNfBkqasBaaskqJAqJXNXNXNXNXNXNXNXNXNtrCtOjSKXNXNSUXNXNXNXNXNXNdOXNXNXNXNXNdOXNXN
 XNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUXNXNdOXNXNXNXNXNPaXNHyzGbHOoRfkYPUbHbHHywsUADxTMwsHybIbHLDQaVHtEbHbIHyXNXNVyasasastZXNXNXNdOXNXNXNXNXNXNtrCtbJsUXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNdOXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNdOXNXNXNMgOjsUXNXNXNXNXNXNXNXNXNXNHyHyXkAWRfRflAnlHyHyXuOjeysUpQHyHyXkNqQaQavznlHyHyXNXNXNVyXytZXNXNXNXNXNXNXNqJvacbcbCtJUeyKNXNXNXNXNXNXNyZXNXNXNXNXNXNrlXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNPNlfsUXNXNXNXNyZXNXNXNXNXNXNHyHynLRdGyTHHyHyXNOjlflfeysUXNHyHyqQVVJNZkHyHyXNXNXNXNXNXNXNXNXNXNXNXNXNtrcbCtJUUBUBvRSKMgXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNdOXNXNXNMgOjsUUiXNXNXNXNXNXNXNXNXNHyHyXkAWRfRflAnlHyHyXuOjeysUpQHyHyXkNqQaQavznlHyHyXNXNUiVyXytZXNXNXNXNXNXNXNqJvacbcbCtJUeyKNXNXNXNXNXNXNyZXNXNXNXNXNXNrlXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNyZXNSUXNXNXNXNXNXNXNXNXNXNPNlfsUXNXNXNXNyZXNXNVJXNXNXNHyHynLRdGyTHHyHyXNOjlflfeysUYOHyHyqQVVJNZkHyHyXNXNXNXNXNXNXNXNXNXNXNXNXNtrcbCtJUUBUBvRSKMgXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUXNXNXNXNXNXNXNXNXNXNXNXNHyHyeQSSHyHvxoXNOjbNeySwsUXNxoHyHyVSZXHyHyXNXNXNXNXNXNXNPaXNXNyZtrcbcbCtJUUBvRvRSKXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNyZdOXNXNXNXNXNXNXNXNXNXNwsHyHywsXNXNXNNvQneIQneIXNXNXNwsHyHywsXNXNXNXNPaXNXNdOXNXNXNXNukbJHuHuvRKNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNOjsUXNXNdOXNXNXNXNXNyZXNXNXNXNlHXNXNlHXNXNXNNvQneIQnLGXNXNXNlHXNXNlHXNXNXNXNXNXNXNXNxdXNXNtrsIOjvRSKMgXNXNXNXNIWNXNXhXXNXNXNXNXNXNyZXNXNXNyZyZXNXNXNXNXNXN
-XNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUekjVXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNMgNvQneIQnLGMgXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNtrCtJUSKXNXNXNXNIWNXNXQnQnQnpSXNyZXNXNXNdOXNXNXNXNyZXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNyZdOXNXNXNXNXNXNXNXNXNXNwsHyHywsSdXNXNNvQneIQneIXNXNXNwsHyHywsXNXNXNXNPaXNXNdOXNXNXNXNukbJHuHuvRKNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNVJXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNOjsUXNXNdOXNXNXNXNXNyZXNXNXNXNlHXNXNlHXNXNXNNvQneIQnLGXNXNXNtWXNXNlHXNXNUiXNXNXNXNXNxdSUXNtrsIOjvRSKMgXNXNXNXNIWNXNXhXXNXNXNXNXNXNyZXNXNXNyZyZXNXNXNXNXNXN
+XNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUekjVXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNMgNvQneIQnLGMgXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNtrCtJUSKXNXNXNXNIWNXNXQnQnQnpSXNyZXNXNXNdOXNXNXNXNyZXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNOjeyzOFAXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNXNyZXNOjUMfqUMsUXNXNXNXNdOXNyZXNXNXNXNXNXNXNXNXNvawIJUsUXNXNXNXNXNjXQnQnQnQnQnpSXNXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNxdXNXNXNXNJXeyYuFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNvQneIQneIXNXNPaXNXNXNXNXNdOdOXNXNyZXNXNtrwIJUeySKXNXNXNXNXNqeadQnQnQnQnQnhXXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNOjsUCtjVXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNXNNvQneIQnLGXNXNXNdOXNXNXNXNXNXNXNXNXNtrImwMSkeySKXNXNXNXNXNXNXNXNjXQnQnQnQnQnhXXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNpMeytwwIjVXNXNXNXNyZXNXNXNXNXNyZXNdOXNPaXNNvQneIQneIXNXNXNXNXNXNXNdOXNXNXNtrcbCttnHulfMkXNXNXNXNPaXNXNXNyZjXQnQnQnQnQnpSXNyZIWhXXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNqJqJqJqJqJqJSAqJqJqJqJpMeyzOcbcbcbjVXNXNXNXNXNyZXNXNXNXNXNXNMgSuUMeyUMsUMgXNXNXNXNXNXNXNtrcbcbCtJUUBvRvRMkXNXNXNXNXNXNXNdOXNXNjXQnadadQnQnQnhXXNjXpSXNXNyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNxdXNXNXNXNJXeyYuFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNvQneIQneIXNXNPaXNXNXNXNXNdOdOXNXNyZXNXNtrwIJUeySKXNXNXNXNXNqeadQnQnQnQnQnhXXNXNXNXNXNXNUiXNXNXNXNXNdOXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNOjsUCtjVXNXNXNdOXNXNXNnZXNXNXNXNUiXNXNXNXNNvQneIQnLGXNUiXNdOXNXNXNXNXNXNXNXNXNtrImwMSkeySKXNXNXNXNXNXNXNXNjXQnQnQnQnQnhXXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNUipMeytwwIjVXNXNXNXNyZXNXNXNXNXNyZXNdOXNPaXNNvQneIQneIXNXNXNXNXNXNXNdOXNXNXNtrcbCttnHulfMkXNXNXNXNPaXNXNXNyZjXQnQnQnQnQnpSXNyZIWhXXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNqJqJqJqJqJqJSAqJqJqJqJpMeyzOcbcbcbjVXNXNXNXNXNyZXNXNXNXNXNXNMgSuUMeyUMsUMgXNXNXNnZXNXNXNtrcbcbCtJUUBvRvRMkXNXNXNXNXNXNXNdOXNXNjXQnadadQnQnQnhXXNjXpSXNXNyZXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNMgpMEOUBUBtwTgZhZhZhZhZhZhZhZhZhZhZhZhZhNvQneIQneIZhZhZhZhZhZhZhZhTgJUHuHuvRMkXNMgXNXNXNXNXNXNXNXNdOXNXNjXhUXNXNqeQnQnQnNXQnQnhXXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNbleyeyUBUBHuUBUBUBUBUBUBUBUBHuUBUBsUQnLGQnOjUBUBUBHuUBeyUBUBnmvRvRMkXNXNXNXNXNXNXNXNXNXNIWNXhXXNIWhUXNXNXNXNqeQnQnQnQnQnpSXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNyZXNXNXNXNblvRvRvRvREOeyeyeyeyvRvREOvRvRvRsUQneIQnOjvREOvRvREOUBeysUXNXNXNXNXNdOXNXNXNXNXNXNXNXNqeQnQnulhUXNXNXNXNXNXNjXQnQnQnQnpSXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNMgXNpMEOnXMkXNXNXNXNXNMgJXUMEOUMSKMgXNXNyZXNJXEOSKXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNfPhUXNXNXNXNyZXNXNXNjXQnQnadadhUXNXNXNXNXNyZXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNZhZhZhZhZhXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNIWQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNXNXNXNXNXNXNXNXNXNdOXNZhZhZhZhZhXNXNXNXNXNXNXNXNUiXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNIWQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNXNXNXQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNIWNXQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNdOXNXNXNrHQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNIWNXQnQnQnhUXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnQnpSXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNjXQnQnQnpSXNyZXNXNXNXNXNXNyZyZXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNSdXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNdOXNXNXNrHQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNIWNXQnQnQnhUXNXNyZXNSUXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSUXNXNXNXNXNjXQnQnQnQnpSXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNSUXNXNjXQnQnQnpSXNyZXNXNXNXNXNXNyZyZXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNyZyZXNXNXNXNXNXNXNXNfPQnQnQnQnQnQGXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnpSXNyZXNdOXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNjXQnQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
-XNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnQnQnpSXNXNXNXNXNPaPaXNXNXNXNXNXNdOXNyZyZXNXNXNqeadadXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNjXQnQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNSUXNXNXNXNXNXNXNXNjXQnQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNUiXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnQnQnpSXNXNXNXNXNPaPaXNXNXNXNXNXNdOXNyZyZXNXNXNqeadadXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNfPadadQnQnQnqhXNXNXNXNXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNfPadqhXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNyZXNXNXNXNXNXNyZXNXNXNyZXNXNXNyZXNXNXNXNXN
 XNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNxdXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
