@@ -418,10 +418,12 @@ GLOBAL_TYPED_NEW(maploader, /dmm_suite)
 			atoms_to_initialise += T
 
 	if (clear_contents && is_not_noop)
-		for (var/type_to_delete in types_to_delete())
-			for (var/atom/pre_existing in crds)
-				if (istype(pre_existing, type_to_delete))
-					atoms_to_delete |= pre_existing
+		var/list/types = types_to_delete()
+		for (var/atom/movable/pre_existing in crds)
+			if (pre_existing.loc != crds)
+				continue
+			if (is_type_in_list(pre_existing, types))
+				atoms_to_delete |= pre_existing
 
 	//finally instance all remainings objects/mobs
 	for(index in 1 to first_turf_index-1)
