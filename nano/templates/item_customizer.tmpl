@@ -1,0 +1,25 @@
+{{if data.loaded}}
+	<form action='?src={{:data.src}}' method='get'>
+		<input type='hidden' name='src' value='{{:data.src}}'>
+		<input type='hidden' name='action' value='apply'>
+		<div class="item">
+			<div class="itemLabel">Name:</div>
+			<div class="itemContent"><input type="text" name="newname" size="40" value="{{>data.name}}"></div>
+		</div>
+		<div class="item">
+			<div class="itemLabel">Description:</div>
+			<div class="itemContent"><textarea name="newdesc" rows="5" cols="40">{{>data.desc}}</textarea></div>
+		</div>
+		<div class="item">
+			<input type='submit' value='Apply'>
+		</div>
+	</form>
+	<div class="item">
+		{{:helper.link('Eject', 'eject', {"action": "eject"})}}
+	</div>
+{{else}}
+	<div class="item">Insert an item, or spawn one.</div>
+	<div class="item">
+		{{:helper.link('Spawn Item', 'plus', {"action": "spawn"})}}
+	</div>
+{{/if}}
