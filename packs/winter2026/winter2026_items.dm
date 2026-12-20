@@ -163,12 +163,23 @@
 
 // FOOD RECIPES
 
+/singleton/cooking_recipe/bakedchicken
+	appliance = COOKING_APPLIANCE_OVEN
+	required_items = list(
+		/obj/item/reagent_containers/food/snacks/meat/chicken
+	)
+	required_reagents = list(
+		/datum/reagent/blackpepper = 1,
+		/datum/reagent/sodiumchloride = 1
+	)
+	result_path = /obj/item/reagent_containers/food/snacks/bakedchicken
+	cooked_scent = /datum/extension/scent/food/meat
 
 /singleton/cooking_recipe/finger_sandwiches
 	required_items = list(
 		/obj/item/reagent_containers/food/snacks/sliceable/bread,
-		/obj/item/reagent_containers/food/snacks/meat/chicken,
-		/obj/item/reagent_containers/food/snacks/meat/chicken
+		/obj/item/reagent_containers/food/snacks/bakedchicken,
+		/obj/item/reagent_containers/food/snacks/bakedchicken
 	)
 	required_reagents = list(
 		/datum/reagent/nutriment/mayo = 5
@@ -240,6 +251,14 @@
 
 // FOOD OBJECT SNACKY THING
 
+/obj/item/reagent_containers/food/snacks/bakedchicken
+	name = "baked chicken"
+	desc = "A simply seasoned baked chicken fillet."
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "bakedchick"
+	center_of_mass = "x=17;y=18"
+	nutriment_amt = 2
+	w_class = ITEM_SIZE_TINY
 
 /obj/item/reagent_containers/food/snacks/glazedcarrots
 	name = "glazed carrots"
@@ -278,14 +297,15 @@
 	icon_state = "finger_sandwiches"
 	nutriment_desc = list("creamy chicken salad" = 1)
 	nutriment_amt = 24
-	vendingobject = /obj/item/reagent_containers/food/fingersandwich
+	vendingobject = /obj/item/reagent_containers/food/snacks/fingersandwich
 	unitname = "finger sandwich"
 
-/obj/item/reagent_containers/food/fingersandwich
+/obj/item/reagent_containers/food/snacks/fingersandwich
 	name = "finger sandwich"
 	desc = "A little chicken salad finger sandwich."
 	icon = 'packs/winter2026/icons.dmi'
 	icon_state = "finger_sandwich"
+	bitesize = 2
 
 /obj/item/reagent_containers/food/snacks/sliceable/captains_roast
 	name = "Captains Roast"
@@ -306,4 +326,3 @@
 	icon_state = "captains_roast_plate"
 	filling_color = "#9b5e2c"
 	trash = /obj/item/trash/plate
-w
