@@ -10,6 +10,7 @@
 	#include "../../packs/factions/scga/_pack.dm"
 	#include "../../packs/factions/scgec/_pack.dm"
 	#include "../../packs/factions/scgf/_pack.dm"
+	#include "../../packs/winter2026/_pack.dm"
 
 	#include "torch_announcements.dm"
 	#include "torch_antagonism.dm"
