@@ -102,7 +102,7 @@
 		/obj/item/storage/box/freezer/blood/serpentid = 1
 	)
 	cost = 25
-	containername = "unathi blood crate"
+	containername = "serpentid blood crate"
 
 /singleton/hierarchy/supply_pack/medical/skrell_oneg
 	name = "Refills - Skrell O- Blood"
