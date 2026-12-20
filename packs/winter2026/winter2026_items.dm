@@ -101,16 +101,6 @@
 	anchored = TRUE
 	density = FALSE
 
-/turf/simulated/floor/snowbrick
-	name = "snowy brick path"
-	icon = 'packs/winter2026/icons.dmi'
-	icon_state = "snowbrick"
-
-/turf/simulated/floor/slatepath
-	name = "snowy slate path"
-	icon = 'packs/winter2026/icons.dmi'
-	icon_state = "slatepath"
-
 /obj/structure/girder/snowyhedge
     name = "snowy hedge"
     icon = 'packs/winter2026/icons.dmi'
@@ -123,6 +113,40 @@
     icon_state = "snowyhedgecorner"
     opacity = TRUE
 
+// TURFS
+
+
+/turf/simulated/floor/snowbrick
+	name = "snowy brick path"
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "snowbrick"
+
+/turf/simulated/floor/slatepath
+	name = "snowy slate path"
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "slatepath"
+
+
+// SNOWBALLS
+
+
+/obj/item/toy/snowball
+    name = "snowball"
+    desc = "You have a sudden urge to throw this at your superior."
+    icon = 'packs/winter2026/icons.dmi'
+    icon_state = "snowball"
+
+/obj/item/toy/snowball/throw_impact(atom/hit_atom)
+    src.visible_message(SPAN_WARNING("\The [src] hits \the [hit_atom]!"), "You hear a soft impact.")
+C
+    qdel(src)
+
+/obj/snow_splatter
+    name = "pile of snow"
+    desc = "This used to be a snowball."
+    icon = 'packs/winter2026/icons.dmi'
+    icon_state = "splatsnowball"
+    anchored = TRUE
 
 // FOOD RECIPES
 
