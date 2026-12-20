@@ -146,7 +146,7 @@
 
 /obj/item/toy/snowball/throw_impact(atom/hit_atom)
     src.visible_message(SPAN_WARNING("\The [src] hits \the [hit_atom]!"), "You hear a soft impact.")
-    var/obj/item/snow_splatter/snow = new(loc)
+    new /obj/item/snow_splatter(loc)
     var/mob/living/carbon/human/human = hit_atom
     playsound(hit_atom, 'packs/winter2026/snowballhit.ogg', 90, TRUE)
     if (istype(human) && prob(2))

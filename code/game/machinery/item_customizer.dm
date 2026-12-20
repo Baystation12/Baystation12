@@ -1,6 +1,6 @@
 /obj/machinery/item_customizer
 	name = "item customizer"
-	desc = "Renames and redescribes whatever is placed inside. Can also dispense blank stock to work on."
+	desc = "Renames and redescribes whatever is placed inside."
 	icon = 'icons/obj/machines/biogenerator.dmi'
 	icon_state = "biogen"
 	anchored = TRUE

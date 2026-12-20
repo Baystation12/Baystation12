@@ -22,7 +22,7 @@
 	requires_power = FALSE
 	lighting_tone = AREA_LIGHTING_WARM
 	forced_ambience = list('sound/ambience/maintambience.ogg')
-	req_access = FALSE
+	req_access = list()
 	dynamic_lighting = 1
 
 /area/snowfield
@@ -31,5 +31,5 @@
 	requires_power = FALSE
 	lighting_tone = AREA_LIGHTING_WARM
 	forced_ambience = list('sound/ambience/maintambience.ogg')
-	req_access = FALSE
+	req_access = list()
 	dynamic_lighting = 1

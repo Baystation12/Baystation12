@@ -4,7 +4,7 @@
 	requires_power = FALSE
 	lighting_tone = AREA_LIGHTING_COOL
 	forced_ambience = list('sound/ambience/ambiatm1.ogg')
-	req_access = FALSE
+	req_access = list()
 
 /area/snowfield
 	name = "snow field"
@@ -12,7 +12,7 @@
 	requires_power = FALSE
 	lighting_tone = AREA_LIGHTING_COOL
 	forced_ambience = list('sound/ambience/ambiatm1.ogg')
-	req_access = FALSE
+	req_access = list()
 	area_flags = AREA_FLAG_EXTERNAL
 
 
