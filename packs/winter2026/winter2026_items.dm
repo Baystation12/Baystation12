@@ -5,78 +5,78 @@
 	icon = 'packs/winter2026/icons.dmi'
 	icon_state = "festivelights"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
-	light_power = 3
+	light_power = 1
 
 /obj/structure/string_light/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(4, 4, "#fff2cc")
 
 /obj/structure/central_lamp_post
 	name = "lamp post"
 	icon = 'packs/winter2026/lamppost.dmi'
 	icon_state = "centerlamppost"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
-	light_power = 3
+	light_power = 1
 
 /obj/structure/central_lamp_post/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(4, 4, "#fff2cc")
 
 /obj/structure/left_lamp_post
 	name = "lamp post"
 	icon = 'packs/winter2026/lamppost.dmi'
 	icon_state = "leftlamppost"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
 	light_power = 3
 
 /obj/structure/left_lamp_post/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(7, 7, "#fff2cc")
 
 /obj/structure/right_lamp_post
 	name = "lamp post"
 	icon = 'packs/winter2026/lamppost.dmi'
 	icon_state = "rightlamppost"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
 	light_power = 3
 
 /obj/structure/right_lamp_post/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(7, 7, "#fff2cc")
 
 /obj/structure/fireplace1
 	name = "fireplace"
 	icon = 'packs/winter2026/lamppost.dmi'
 	icon_state = "fireplace1"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
-	light_power = 3
+	light_power = 2
 
 /obj/structure/fireplace1/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(2, 2,"#fff2cc")
 
 /obj/structure/fireplace2
 	name = "fireplace"
 	icon = 'packs/winter2026/lamppost.dmi'
 	icon_state = "fireplace2"
 	anchored = TRUE
-	light_color = "#e58775"
+	light_color = "#fff2cc"
 	light_range = 2
-	light_power = 3
+	light_power = 2
 
 /obj/structure/fireplace2/Initialize()
 	. = ..()
-	set_light(7, 7, "#e09d37")
+	set_light(2, 2,"#fff2cc")
 
 /obj/structure/gbhouse
 	name = "gingerbread house"
@@ -86,12 +86,19 @@
 	layer = ABOVE_HUMAN_LAYER
 	density = FALSE
 
+/obj/structure/snowman
+	name = "snowman"
+	icon = 'packs/winter2026/lamppost.dmi'
+	icon_state = "snowman"
+	anchored = FALSE
+	layer = ABOVE_HUMAN_LAYER
+	density = FALSE
+
 /obj/structure/wreath
 	name = "wreath"
 	icon = 'packs/winter2026/icons.dmi'
 	icon_state = "wreath"
 	anchored = TRUE
-	layer = ABOVE_HUMAN_LAYER
 	density = FALSE
 
 /turf/simulated/floor/snowbrick
@@ -99,10 +106,21 @@
 	icon = 'packs/winter2026/icons.dmi'
 	icon_state = "snowbrick"
 
+/turf/simulated/floor/slatepath
+	name = "snowy slate path"
+	icon = 'packs/winter2026/icons.dmi'
+	icon_state = "slatepath"
+
 /obj/structure/girder/snowyhedge
     name = "snowy hedge"
     icon = 'packs/winter2026/icons.dmi'
     icon_state = "snowyhedge"
+    opacity = TRUE
+
+/obj/structure/girder/snowyhedge_corner
+    name = "snowy hedge"
+    icon = 'packs/winter2026/icons.dmi'
+    icon_state = "snowyhedgecorner"
     opacity = TRUE
 
 
@@ -142,12 +160,10 @@
 		/obj/item/reagent_containers/food/snacks/dough
 	)
 	required_reagents = list(
-		/datum/reagent/sugar = 5,
-		/datum/reagent/ethanol/lunabrandy = 5
+		/datum/reagent/sugar = 5
 	)
 	required_produce = list(
 		"apple" = 1,
-		"berry" = 1,
 		"cherries" = 1
 	)
 	result_path = /obj/item/reagent_containers/food/snacks/fruitcake
@@ -253,3 +269,4 @@
 	icon_state = "captains_roast_plate"
 	filling_color = "#9b5e2c"
 	trash = /obj/item/trash/plate
+w

@@ -8,7 +8,7 @@
 	map_generators = list(/datum/random_map/noise/exoplanet/snow, /datum/random_map/noise/ore/poor)
 	surface_color = "#e8faff"
 	water_color = "#b5dfeb"
-	habitability_weight = HABITABILITY_BAD
+	habitability_weight = HABITABILITY_LOCKED
 	fauna_types = list(
 		/mob/living/simple_animal/hostile/retaliate/beast/samak,
 		/mob/living/simple_animal/hostile/retaliate/beast/diyaab,
@@ -18,12 +18,10 @@
 	banned_weather_conditions = list(/singleton/state/weather/rain)
 
 /obj/overmap/visitable/sector/exoplanet/snow/generate_atmosphere()
-	..()
-	var/singleton/species/H = GLOB.species_by_name[SPECIES_HUMAN]
-	var/generator/new_temp = generator("num", H.cold_level_1 - 50, H.cold_level_3, NORMAL_RAND)
-	exterior_atmosphere.temperature = new_temp.Rand()
-	exterior_atmosphere.update_values()
-	exterior_atmosphere.check_tile_graphic()
+    ..()
+    exterior_atmosphere.temperature = 283
+    exterior_atmosphere.update_values()
+    exterior_atmosphere.check_tile_graphic()
 
 /datum/random_map/noise/exoplanet/snow
 	descriptor = "snow exoplanet"

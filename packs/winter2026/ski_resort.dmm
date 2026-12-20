@@ -1,47 +1,51 @@
 "aa" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/floor_decal/carpet/red{dir = 5},/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/carpet/red,/area/cabin)
 "ac" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
-"ad" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/ice,/area/snowfield)
-"ai" = (/obj/structure/table/woodentable,/obj/structure/gbhouse,/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
-"ap" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"ad" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"ai" = (/obj/structure/table/woodentable,/obj/structure/gbhouse,/obj/floor_decal/carpet/red{dir = 1},/obj/machinery/light{icon_state = "tube1"; dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
+"ap" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"as" = (/turf/simulated/floor/wood/walnut,/area/snowfield)
 "at" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle/scented,/turf/simulated/floor/wood/yew,/area/cabin)
+"aD" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "aE" = (/obj/structure/table/woodentable/maple,/obj/item/book/manual/detective,/turf/simulated/floor/carpet/green,/area/cabin)
 "aX" = (/obj/structure/bed/chair/armchair/green,/obj/structure/wreath{pixel_x = 30},/obj/structure/festivelights{pixel_y = 30},/obj/machinery/light{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "ba" = (/turf/simulated/wall/wood,/area/cabin)
-"bl" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"bl" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "bv" = (/obj/structure/bed/chair/pew,/obj/machinery/light/small{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
+"bw" = (/obj/machinery/light{dir = 4},/turf/simulated/floor/tiled/freezer,/area/cabin)
 "bx" = (/obj/machinery/door/unpowered/simple/wood{name = "Dining Hall"},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "bz" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "bH" = (/turf/simulated/floor/wood/yew,/area/cabin)
 "bI" = (/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/wood/yew,/area/cabin)
-"bJ" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"bJ" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "bK" = (/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"bM" = (/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"bN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/snowbrick,/area/snowfield)
+"bM" = (/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"bN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/structure/girder/snowyhedge,/obj/structure/festivelights,/turf/simulated/floor/snowbrick,/area/snowfield)
 "bZ" = (/obj/structure/bed/chair/armchair/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
-"cb" = (/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow3"},/area/snowfield)
-"ch" = (/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"cb" = (/obj/structure/girder/snowyhedge,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"ch" = (/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "cw" = (/obj/structure/bed/chair/wood/maple{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
 "cG" = (/obj/structure/table/woodentable/maple,/turf/simulated/floor/wood/yew,/area/cabin)
 "cM" = (/obj/structure/bed/chair/pew,/turf/simulated/floor/wood/yew,/area/cabin)
-"cU" = (/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"cU" = (/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "cZ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_coffee/full,/turf/simulated/floor/carpet/red,/area/cabin)
 "de" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "df" = (/obj/machinery/light/small{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "dj" = (/obj/structure/festivelights{pixel_y = -30},/obj/floor_decal/carpet/green,/turf/simulated/floor/carpet/green,/area/cabin)
 "dl" = (/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "dq" = (/obj/machinery/light{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
-"dD" = (/turf/simulated/floor/ice{icon_state = "snow2"},/area/snowfield)
 "dK" = (/obj/machinery/door/unpowered/simple/wood{name = "restroom"},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "dM" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/machinery/appliance/cooker/grill,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"dT" = (/obj/structure/festivelights{pixel_y = 30},/turf/simulated/wall/wood,/area/cabin)
+"dO" = (/obj/structure/flora/grass/brown,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"dT" = (/obj/structure/festivelights{pixel_y = 30},/turf/simulated/wall/walnut,/area/cabin)
 "eg" = (/obj/structure/table/woodentable/maple,/turf/simulated/floor/carpet/green,/area/cabin)
 "ek" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"eu" = (/obj/item/pipe{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
+"eu" = (/obj/machinery/atmospherics/pipe/simple/hidden{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "ew" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "ex" = (/obj/structure/hygiene/toilet,/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
+"ey" = (/turf/simulated/floor/slatepath,/area/snowfield)
 "eA" = (/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/red,/turf/simulated/floor/carpet/red,/area/cabin)
 "eH" = (/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
-"eI" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"eI" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/slatepath,/area/snowfield)
 "eK" = (/obj/structure/table/woodentable/maple,/obj/item/reagent_containers/food/drinks/shaker,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "eP" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Library"},/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/turf/simulated/floor/carpet/green,/area/cabin)
 "eQ" = (/obj/machinery/space_heater,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
@@ -51,133 +55,140 @@
 "fc" = (/obj/structure/fireplace1,/turf/simulated/floor/lino,/area/cabin)
 "fi" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "East Wing"},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "fn" = (/obj/structure/roller_bed,/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/obj/item/defibrillator/loaded,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
-"fs" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"fq" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/structure/snowman,/turf/simulated/floor/slatepath,/area/snowfield)
+"fs" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
 "fw" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"fB" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"fB" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "fF" = (/obj/structure/table/woodentable/maple,/obj/machinery/light{dir = 1},/obj/item/flame/candle/scented,/turf/simulated/floor/wood/yew,/area/cabin)
 "fN" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_alc/full,/turf/simulated/floor/carpet/red,/area/cabin)
-"fP" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/ice,/area/snowfield)
+"fP" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "fV" = (/obj/machinery/appliance/cooker/oven,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "gf" = (/obj/structure/bed/chair/wood/maple{dir = 4},/turf/simulated/floor/carpet/green,/area/cabin)
 "gn" = (/obj/structure/window/basic/full,/turf/simulated/floor/wood/walnut,/area/cabin)
 "gr" = (/obj/structure/hygiene/sink/kitchen{pixel_y = 25},/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "gy" = (/obj/floor_decal/corner/blue/border{dir = 1},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "gX" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/obj/item/a_gift,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/carpet/red,/area/cabin)
-"he" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/turf/simulated/floor/ice,/area/snowfield)
+"he" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "hm" = (/obj/item/stool/wood,/obj/item/stool/wood,/turf/simulated/floor/wood/yew,/area/cabin)
 "hp" = (/obj/structure/festivelights{dir = 1; pixel_y = -15},/turf/simulated/floor/wood/yew,/area/cabin)
 "hr" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/obj/structure/festivelights{dir = 1; pixel_y = -15},/turf/simulated/floor/carpet/red,/area/cabin)
 "hE" = (/obj/structure/flora/tree/pine/xmas,/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "hM" = (/obj/machinery/door/unpowered/simple/wood{name = "sauna"},/turf/simulated/floor/wood/yew,/area/cabin)
-"hN" = (/obj/item/stool/wood,/obj/item/pipe{dir = 9},/turf/simulated/floor/wood/yew,/area/cabin)
-"hQ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full,/turf/simulated/floor/carpet/red,/area/cabin)
-"hU" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/ice,/area/snowfield)
-"hX" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/ice,/area/snowfield)
+"hN" = (/obj/item/stool/wood,/obj/machinery/atmospherics/pipe/simple/hidden{dir = 9},/turf/simulated/floor/wood/yew,/area/cabin)
+"hQ" = (/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full,/obj/machinery/light/small{layer = 2.1; pixel_y = 15},/turf/simulated/floor/carpet/red,/area/cabin)
+"hU" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"hX" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "im" = (/obj/item/clothing/shoes/jackboots/medievalboots,/turf/simulated/floor/wood/yew,/area/cabin)
 "iy" = (/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "iO" = (/obj/structure/closet/secure_closet/medical_wall{name = "IV Blood Cabinet"; pixel_y = null; pixel_x = 30},/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/human/oneg,/obj/item/reagent_containers/ivbag/blood/unathi/oneg,/obj/item/reagent_containers/ivbag/blood/unathi/oneg,/obj/item/reagent_containers/ivbag/blood/skrell/oneg,/obj/item/reagent_containers/ivbag/blood/skrell/oneg,/obj/item/reagent_containers/ivbag/nanoblood,/obj/item/reagent_containers/ivbag/nanoblood,/obj/item/reagent_containers/ivbag/nanoblood,/obj/floor_decal/corner/blue/border{dir = 5},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "iQ" = (/obj/structure/hygiene/toilet{dir = 8},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "jf" = (/obj/structure/roller_bed,/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/obj/machinery/light{icon_state = "tube1"; dir = 1},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
-"jo" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"jo" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"jq" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "jr" = (/obj/machinery/door/window,/turf/simulated/floor/wood/yew,/area/cabin)
 "jD" = (/obj/floor_decal/carpet/red,/turf/simulated/floor/carpet/red,/area/cabin)
 "jE" = (/obj/structure/curtain/open/shower,/obj/structure/curtain/open/shower,/obj/structure/hygiene/shower{dir = 1},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "jL" = (/obj/structure/table/reinforced,/obj/item/material/knife/kitchen,/obj/floor_decal/borderfloorwhite{dir = 4},/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/machinery/light{dir = 4},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"jO" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"jO" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/slatepath,/area/snowfield)
 "jR" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 8},/obj/structure/festivelights{dir = 4; pixel_x = -15},/turf/simulated/floor/carpet/red,/area/cabin)
-"jX" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/ice,/area/snowfield)
-"kh" = (/obj/structure/central_lamp_post,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"kq" = (/obj/structure/central_lamp_post,/turf/simulated/floor/snowbrick,/area/snowfield)
+"jV" = (/obj/structure/girder/snowyhedge_corner{dir = 4},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"jX" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"kq" = (/obj/structure/central_lamp_post,/turf/simulated/floor/wood/walnut,/area/snowfield)
 "kw" = (/obj/structure/fireplace2,/turf/simulated/floor/lino,/area/cabin)
 "kJ" = (/obj/floor_decal/corner/blue/border{dir = 6},/obj/machinery/light{dir = 4},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
-"kL" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"kP" = (/obj/item/pipe,/turf/simulated/floor/wood/yew,/area/cabin)
+"kL" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"kP" = (/obj/machinery/atmospherics/pipe/simple/hidden{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
 "kW" = (/obj/structure/bookcase/manuals/medical,/obj/floor_decal/carpet/green,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
 "kY" = (/mob/living/simple_animal/passive/corgi/Lisa,/turf/simulated/floor/carpet/green,/area/cabin)
-"lf" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"lf" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "lg" = (/obj/structure/wreath{pixel_y = 30},/obj/structure/table/woodentable,/obj/item/flora/pottedplantsmall/fern,/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "ll" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Galley"},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white,/area/cabin)
 "lA" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/green{dir = 4},/obj/structure/gbhouse,/turf/simulated/floor/carpet/green,/area/cabin)
 "lB" = (/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "lD" = (/obj/machinery/vending/soda,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
-"lH" = (/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"lH" = (/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "lO" = (/obj/structure/bed/chair/armchair/red{dir = 4},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/obj/machinery/light{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "lU" = (/obj/floor_decal/carpet/red{dir = 8},/mob/living/simple_animal/passive/corgi/puppy,/turf/simulated/floor/carpet/red,/area/cabin)
-"lW" = (/obj/structure/bed/chair/wood/maple{dir = 1},/obj/item/flame/candle,/turf/simulated/floor/carpet/green,/area/cabin)
+"lW" = (/obj/structure/closet/fridge/meat,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/freezer,/area/cabin)
 "mb" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
 "mg" = (/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/wood/yew,/area/cabin)
 "ml" = (/obj/machinery/space_heater{set_temperature = 348.15},/obj/machinery/atmospherics/unary/vent_pump/on{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
 "mt" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/turf/simulated/floor/carpet/green,/area/cabin)
 "mv" = (/obj/machinery/light{dir = 4},/obj/item/stool/padded,/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"mx" = (/obj/item/stool/wood,/obj/item/pipe,/turf/simulated/floor/wood/yew,/area/cabin)
+"mx" = (/obj/item/stool/wood,/obj/machinery/atmospherics/pipe/simple/hidden{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
 "mD" = (/obj/item/storage/firstaid/trauma,/obj/item/storage/firstaid/toxin,/obj/item/storage/firstaid/regular,/obj/structure/table/glass,/obj/item/auto_cpr,/obj/floor_decal/corner/blue/border{dir = 4},/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "mE" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "mG" = (/obj/structure/festivelights{pixel_y = 30},/obj/machinery/light{dir = 1},/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_coffee/full,/turf/simulated/floor/wood/yew,/area/cabin)
-"mR" = (/obj/structure/girder/snowyhedge,/turf/simulated/floor/snow,/area/snowfield)
 "mU" = (/obj/floor_decal/carpet/green,/obj/machinery/light/small,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/carpet/green,/area/cabin)
 "mY" = (/obj/machinery/light/small{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
 "nh" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "nl" = (/obj/structure/bed/chair/armchair/green{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
-"nm" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"np" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow4"},/area/snowfield)
+"nm" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/slatepath,/area/snowfield)
 "nD" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
-"nH" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"nH" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge,/obj/structure/festivelights,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "nI" = (/obj/structure/table/reinforced,/obj/item/reagent_containers/cooking_container/board/cheese,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "nL" = (/obj/structure/bed/chair/armchair/green{dir = 1},/obj/machinery/light,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
 "nO" = (/obj/machinery/light{dir = 4},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"nX" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"nX" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "nY" = (/obj/structure/bookcase/manuals/medical,/obj/floor_decal/carpet/green{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "oi" = (/obj/structure/bed/chair/wood/maple{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "os" = (/obj/structure/sign/directions/medical{dir = 1; pixel_y = 30},/obj/structure/table/woodentable,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "oC" = (/obj/structure/bookcase/manuals/engineering,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"oE" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"oE" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "oP" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/structure/festivelights{dir = 1; pixel_y = -15},/turf/simulated/floor/carpet/red,/area/cabin)
-"pb" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"pb" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/slatepath,/area/snowfield)
 "pu" = (/obj/machinery/light{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "pB" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "shower"},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"pK" = (/obj/structure/flora/tree/pine,/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"pM" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"pQ" = (/obj/structure/flora/pottedplant/stoutbush,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"pS" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/ice,/area/snowfield)
+"pF" = (/obj/structure/girder/snowyhedge_corner,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"pK" = (/obj/structure/flora/tree/pine,/obj/structure/girder/snowyhedge,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"pM" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/slatepath,/area/snowfield)
+"pQ" = (/obj/structure/flora/pottedplant/stoutbush,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"pS" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "qb" = (/obj/machinery/light,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"qe" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/ice,/area/snowfield)
-"qh" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/ice,/area/snowfield)
+"qe" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"qh" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "qm" = (/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"qv" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/item/reagent_containers/food/condiment/spacespice,/obj/item/reagent_containers/food/condiment/choconutspread,/obj/item/reagent_containers/food/condiment/peanutbutter,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"qy" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"qv" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/item/reagent_containers/food/condiment/spacespice,/obj/item/reagent_containers/food/condiment/choconutspread,/obj/item/reagent_containers/food/condiment/peanutbutter,/obj/item/reagent_containers/food/condiment/mayo,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
+"qy" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "qJ" = (/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "qP" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "qQ" = (/obj/structure/bed/chair/armchair/green{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "qY" = (/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "re" = (/obj/structure/bed/chair/pew/left,/turf/simulated/floor/wood/yew,/area/cabin)
-"rl" = (/obj/structure/flora/tree/pine,/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"rl" = (/obj/structure/flora/tree/pine,/obj/structure/flora/tree/pine,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "rE" = (/obj/structure/table/reinforced,/obj/item/storage/box/silverware,/obj/item/storage/box/silverware,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"rH" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/ice,/area/snowfield)
-"rK" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/turf/simulated/floor/ice,/area/snowfield)
-"rT" = (/obj/structure/bed/chair/pew/left,/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"rZ" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"rH" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"rK" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"rT" = (/obj/structure/bed/chair/pew/left,/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"rZ" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowwall_s"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"sj" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/structure/central_lamp_post,/turf/simulated/floor/slatepath,/area/snowfield)
 "sy" = (/obj/structure/bed/chair/wood/maple{dir = 4},/obj/floor_decal/carpet/red/corners{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
-"sJ" = (/obj/structure/window/basic/full,/turf/simulated/floor/holofloor/tiled/dark{icon_state = "monotiledark"},/area/space)
+"sI" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"sJ" = (/obj/structure/closet/fridge/extra,/obj/item/reagent_containers/food/snacks/grown/cinnamon,/obj/item/reagent_containers/food/snacks/grown/cinnamon,/obj/item/reagent_containers/food/snacks/grown/cinnamon,/obj/item/reagent_containers/food/snacks/grown/garlic,/obj/item/reagent_containers/food/snacks/grown/garlic,/obj/item/reagent_containers/food/snacks/grown/garlic,/obj/item/reagent_containers/food/snacks/grown/cherries,/obj/item/reagent_containers/food/snacks/grown/cherries,/obj/item/reagent_containers/food/snacks/grown/cherries,/obj/item/reagent_containers/food/snacks/grown/berry,/obj/item/reagent_containers/food/snacks/grown/berry,/obj/item/reagent_containers/food/snacks/grown/berry,/obj/item/reagent_containers/food/snacks/grown/chili,/obj/item/reagent_containers/food/snacks/grown/chili,/obj/item/reagent_containers/food/snacks/grown/chili,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "sS" = (/obj/item/stool/wood,/turf/simulated/floor/wood/yew,/area/cabin)
 "sT" = (/obj/structure/bookcase/manuals/engineering,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
+"sU" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/slatepath,/area/snowfield)
 "tc" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/obj/floor_decal/carpet/red{dir = 6},/obj/structure/festivelights{dir = 8; pixel_x = 15},/turf/simulated/floor/carpet/red,/area/cabin)
 "tf" = (/obj/structure/curtain/open/shower,/obj/structure/hygiene/shower,/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "tg" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/obj/floor_decal/carpet/red{dir = 6},/obj/structure/festivelights{dir = 4; pixel_x = -15},/turf/simulated/floor/carpet/red,/area/cabin)
-"tn" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"tw" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"tD" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/obj/item/reagent_containers/food/condiment/enzyme,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
+"tn" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/slatepath,/area/snowfield)
+"tr" = (/obj/structure/girder/snowyhedge_corner{dir = 1},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"tw" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
+"tD" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/obj/item/reagent_containers/food/condiment/enzyme,/obj/item/reagent_containers/food/condiment/cornoil,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "tE" = (/obj/floor_decal/carpet/red{dir = 4},/turf/simulated/floor/carpet/red,/area/cabin)
 "tF" = (/obj/structure/sign/directions/med{pixel_x = 30},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/turf/simulated/floor/carpet/red,/area/cabin)
-"tN" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/turf/simulated/floor/carpet/red,/area/cabin)
+"tN" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/obj/machinery/light{dir = 4},/turf/simulated/floor/carpet/red,/area/cabin)
 "tP" = (/obj/structure/table/woodentable/maple,/obj/item/material/ashtray/bronze,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "tS" = (/obj/structure/closet/crate/trashcart,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "tU" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
-"uk" = (/obj/structure/girder/snowyhedge{dir = 4},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"ul" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/ice,/area/snowfield)
+"tZ" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"uk" = (/obj/structure/girder/snowyhedge{dir = 4},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"ul" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "uq" = (/obj/machinery/vending/wallmed2{pixel_x = -30},/obj/floor_decal/corner/blue/border{dir = 9},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "us" = (/obj/structure/table/woodentable/maple,/obj/item/storage/fancy/smokable/cigar,/obj/item/flame/lighter/zippo/bronze,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 10},/obj/floor_decal/carpet/green/corners{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
 "uB" = (/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "uO" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/obj/machinery/door/unpowered/simple/wood{name = "library"},/turf/simulated/floor/carpet/red,/area/cabin)
+"va" = (/obj/structure/girder/snowyhedge_corner{dir = 1},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "vi" = (/obj/structure/festivelights{pixel_y = -30},/obj/structure/flora/tree/pine/xmas,/obj/item/a_gift,/obj/floor_decal/carpet/green,/turf/simulated/floor/carpet/green,/area/cabin)
 "vr" = (/obj/structure/bed/chair/wood/maple{dir = 8},/obj/structure/festivelights{pixel_y = -30},/obj/machinery/light,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "vz" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/red{dir = 4},/obj/item/device/flashlight/lamp/green,/turf/simulated/floor/carpet/red,/area/cabin)
@@ -185,23 +196,25 @@
 "vC" = (/obj/machinery/space_heater,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
 "vH" = (/obj/machinery/light/small,/turf/simulated/floor/wood/yew,/area/cabin)
 "vI" = (/obj/structure/wreath{pixel_y = 30},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"vR" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"vZ" = (/obj/structure/closet/fridge/extra,/turf/simulated/floor/tiled/freezer,/area/cabin)
+"vR" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/slatepath,/area/snowfield)
+"vZ" = (/obj/structure/closet/fridge/extra,/obj/item/reagent_containers/food/snacks/grown/apple,/obj/item/reagent_containers/food/snacks/grown/apple,/obj/item/reagent_containers/food/snacks/grown/apple,/obj/item/reagent_containers/food/snacks/grown/onion,/obj/item/reagent_containers/food/snacks/grown/onion,/obj/item/reagent_containers/food/snacks/grown/onion,/obj/item/reagent_containers/food/snacks/grown/potato,/obj/item/reagent_containers/food/snacks/grown/potato,/obj/item/reagent_containers/food/snacks/grown/potato,/obj/item/reagent_containers/food/snacks/grown/carrots,/obj/item/reagent_containers/food/snacks/grown/carrots,/obj/item/reagent_containers/food/snacks/grown/carrots,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "ws" = (/turf/simulated/wall/walnut,/area/cabin)
+"wv" = (/obj/structure/festivelights,/obj/structure/girder/snowyhedge_corner,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "wx" = (/obj/structure/kitchenspike,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "wy" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red,/obj/structure/festivelights{dir = 1; pixel_y = -15},/turf/simulated/floor/carpet/red,/area/cabin)
-"wM" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/ice{icon_state = "snow1"},/area/snowfield)
+"wI" = (/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"wM" = (/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/ice{icon_state = "snow1"},/area/snowfield)
 "wS" = (/obj/machinery/appliance/cooker/stove,/obj/floor_decal/borderfloorwhite{dir = 6},/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
+"xd" = (/obj/structure/snowman,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "xg" = (/obj/machinery/door/window,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
-"xl" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/turf/simulated/floor/carpet/green,/area/cabin)
-"xo" = (/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"xl" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/item/reagent_containers/food/condiment/small/packet/cocoa,/obj/machinery/light/small{layer = 2.1; pixel_y = 15},/turf/simulated/floor/carpet/green,/area/cabin)
+"xo" = (/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "xp" = (/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/obj/machinery/door/unpowered/simple/wood{name = "library"},/turf/simulated/floor/carpet/red,/area/cabin)
 "xs" = (/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/green,/area/cabin)
-"xu" = (/obj/structure/bed/chair/pew/left,/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"xu" = (/obj/structure/bed/chair/pew/left,/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "xB" = (/obj/floor_decal/corner/blue/border,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
-"xI" = (/obj/structure/table/woodentable/maple,/obj/machinery/door/blast/shutters{id_tag = "serve"; dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "xJ" = (/obj/machinery/atmospherics/binary/pump{dir = 8},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
-"xL" = (/obj/machinery/door/unpowered/simple/wood{name = "sauna"},/turf/simulated/floor/snowbrick,/area/cabin)
+"xL" = (/obj/machinery/door/unpowered/simple/wood{name = "sauna"},/turf/simulated/floor/wood/walnut,/area/cabin)
 "xM" = (/obj/structure/hygiene/sink{dir = 8; pixel_x = -15},/obj/item/storage/mirror{pixel_x = -30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "xR" = (/obj/structure/fireplace2,/turf/simulated/floor/tiled/stone{icon_state = "stone"},/area/cabin)
 "xY" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
@@ -215,37 +228,39 @@
 "yD" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Locker room"},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
 "yO" = (/obj/structure/bookcase/manuals/medical,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green,/obj/machinery/light{dir = 4},/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
 "yY" = (/obj/machinery/portable_atmospherics/reagent_sublimator/sauna{anchored = 1},/obj/machinery/atmospherics/portables_connector{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
-"yZ" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow9"},/area/snowfield)
-"zn" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"yZ" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"zn" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/floor_decal/snow{icon_state = "snowwall_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "zG" = (/obj/structure/flora/pottedplant/shoot,/turf/simulated/floor/wood/yew,/area/cabin)
-"zO" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"zO" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"zS" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "zV" = (/obj/structure/table/woodentable/maple,/obj/structure/gbhouse,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 9},/obj/floor_decal/carpet/green/corners{dir = 6},/turf/simulated/floor/carpet/green,/area/cabin)
 "Ae" = (/obj/machinery/door/airlock/glass/medical,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "Ak" = (/obj/floor_decal/carpet/red/corners{dir = 6},/obj/floor_decal/carpet/red/corners{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
-"An" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/obj/structure/railing/mapped,/turf/simulated/floor/ice,/area/snowfield)
+"An" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/obj/structure/railing/mapped,/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "Ax" = (/obj/structure/wreath{pixel_x = -30},/turf/simulated/floor/wood/yew,/area/cabin)
 "AP" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "AU" = (/obj/structure/bed/chair/wood/maple,/obj/machinery/light{dir = 1},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
 "AW" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle/scented,/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
-"AZ" = (/obj/structure/bed/chair/armchair/green{dir = 8},/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/wood/yew,/area/cabin)
-"Ba" = (/obj/machinery/space_heater,/turf/simulated/floor/snowbrick,/area/snowfield)
+"Ba" = (/obj/machinery/space_heater,/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Be" = (/obj/structure/closet/fridge,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "Bt" = (/obj/machinery/vending/wallmed1{pixel_x = -30},/obj/structure/roller_bed,/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/obj/structure/curtain/open/privacy,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
+"BA" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "BB" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/obj/floor_decal/carpet/green/corners{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "BG" = (/obj/structure/festivelights{pixel_y = 30},/obj/structure/table/woodentable/maple,/obj/machinery/chemical_dispenser/bar_soft/full,/turf/simulated/floor/wood/yew,/area/cabin)
+"BI" = (/obj/structure/girder/snowyhedge_corner{dir = 8},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "BJ" = (/obj/structure/hygiene/sink{pixel_z = -14},/obj/machinery/vending/medical/torch,/obj/floor_decal/corner/blue/border{dir = 10},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "BN" = (/obj/floor_decal/corner/white/mono,/obj/machinery/light,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"BU" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/saltshaker,/obj/item/reagent_containers/food/condiment/small/peppermill,/obj/floor_decal/carpet/green/corners{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
-"BZ" = (/obj/structure/table/woodentable/maple,/obj/machinery/door/blast/shutters{id_tag = "serve"},/obj/machinery/button/alternate{id_tag = "serve"},/turf/simulated/floor/wood/yew,/area/cabin)
+"BU" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/saltshaker,/obj/item/reagent_containers/food/condiment/small/peppermill,/obj/floor_decal/carpet/green/corners{dir = 5},/obj/item/flame/candle,/turf/simulated/floor/carpet/green,/area/cabin)
+"BZ" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Ce" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Galley"},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Cl" = (/obj/structure/festivelights{pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"Ct" = (/obj/structure/girder/snowyhedge{dir = 8},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"Cv" = (/obj/structure/fireplace1,/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Cw" = (/obj/floor_decal/snow{icon_state = "snowwall_w"},/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Ct" = (/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"Cv" = (/obj/structure/fireplace1,/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
+"Cw" = (/obj/floor_decal/snow{icon_state = "snowwall_w"},/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"CH" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "CP" = (/obj/machinery/light{icon_state = "tube1"; dir = 8},/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "CU" = (/obj/structure/bed/chair/wood/maple{dir = 4},/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
 "Dc" = (/obj/structure/sign/directions/medical{dir = 4; pixel_x = 30},/turf/simulated/floor/wood/yew,/area/cabin)
-"Df" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow11"},/area/snowfield)
 "Di" = (/obj/machinery/chem_master/condimaster,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "Dp" = (/obj/structure/bed/chair/armchair/red{dir = 4},/obj/machinery/light{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
 "Dq" = (/obj/structure/table/woodentable/maple,/obj/item/book/manual/rust_engine,/turf/simulated/floor/carpet/green,/area/cabin)
@@ -253,12 +268,11 @@
 "Dx" = (/turf/simulated/floor/snowbrick,/area/snowfield)
 "DI" = (/obj/machinery/space_heater,/obj/machinery/light{dir = 1},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
 "DP" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"DR" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"DX" = (/turf/simulated/floor/ice{icon_state = "snow5"},/area/snowfield)
+"DR" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "En" = (/obj/machinery/light{dir = 1},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 5},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/red,/area/cabin)
 "EH" = (/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/obj/structure/iv_stand,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
-"EL" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/turf/simulated/floor/ice,/area/snowfield)
-"EO" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"EL" = (/obj/structure/railing/mapped{dir = 8; icon_state = "railing0-1"},/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"EO" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "EU" = (/obj/structure/table/reinforced,/obj/item/reagent_containers/cooking_container/board/bowl,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "EZ" = (/obj/structure/festivelights{dir = 8; pixel_x = 15},/turf/simulated/floor/wood/yew,/area/cabin)
 "Fc" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 8},/obj/structure/festivelights{dir = 8; pixel_x = 15},/turf/simulated/floor/carpet/red,/area/cabin)
@@ -266,128 +280,122 @@
 "Fn" = (/obj/structure/hygiene/toilet{dir = 4},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "Fq" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Fx" = (/obj/machinery/appliance/cooker/oven,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"Fz" = (/obj/structure/fireplace2,/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"FA" = (/obj/structure/girder/snowyhedge{dir = 4},/obj/structure/girder/snowyhedge{dir = 4},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"FO" = (/turf/simulated/floor/ice{icon_state = "snow1"},/area/snowfield)
+"Fz" = (/obj/structure/fireplace2,/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
+"FA" = (/obj/structure/girder/snowyhedge{dir = 8},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "FZ" = (/obj/structure/bookcase/manuals/research_and_development,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/wood/yew,/area/cabin)
-"Ga" = (/obj/structure/flora/tree/pine/xmas,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"Ge" = (/turf/simulated/floor/ice{icon_state = "snow3"},/area/snowfield)
+"Ga" = (/obj/structure/table/woodentable/maple{luminosity = null},/turf/simulated/floor/carpet/green,/area/cabin)
+"Ge" = (/obj/structure/central_lamp_post,/obj/structure/girder/snowyhedge,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Gi" = (/obj/structure/bed/chair/wood/maple{dir = 1},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "Gr" = (/obj/machinery/vending/boozeomat,/obj/floor_decal/borderfloorwhite{dir = 8},/obj/floor_decal/borderfloorwhite{dir = 8},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white,/area/cabin)
 "Gy" = (/obj/floor_decal/carpet/green/corners{dir = 6},/turf/simulated/floor/carpet/green,/area/cabin)
 "GD" = (/obj/structure/fireplace1,/turf/simulated/floor/tiled/stone{icon_state = "stone"},/area/cabin)
 "GG" = (/obj/structure/bed/chair/armchair/red,/obj/machinery/light{dir = 1},/obj/structure/festivelights{pixel_y = 30},/obj/structure/wreath{pixel_x = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"GL" = (/obj/structure/table/woodentable/maple,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/turf/simulated/floor/wood/yew,/area/cabin)
+"GL" = (/obj/structure/table/woodentable/maple,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/item/clothing/head/helmet/space/santahat,/obj/machinery/light,/turf/simulated/floor/wood/yew,/area/cabin)
 "GY" = (/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
-"Hu" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Hv" = (/turf/simulated/floor/ice{icon_state = "snow11"},/area/snowfield)
+"Hu" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"Hv" = (/obj/structure/window/basic/full,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/cabin)
 "Hw" = (/obj/structure/bookcase/manuals/research_and_development,/turf/simulated/floor/wood/yew,/area/cabin)
 "Hy" = (/obj/structure/window/basic/full,/turf/simulated/floor/holofloor/tiled/dark{icon_state = "monotiledark"},/area/cabin)
 "HJ" = (/obj/machinery/light{dir = 8},/obj/structure/wreath{pixel_x = -30},/obj/machinery/smartfridge/foods,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "HM" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/carpet/red,/area/cabin)
 "HS" = (/obj/structure/closet/athletic_mixed,/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "HZ" = (/obj/item/a_gift,/turf/simulated/floor/carpet/green,/area/cabin)
-"Ib" = (/obj/structure/bed/chair/pew,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Ib" = (/obj/structure/bed/chair/pew,/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "If" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Galley"},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "Ii" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "Im" = (/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"It" = (/obj/structure/wreath{pixel_x = 30},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/machinery/light{dir = 4},/turf/simulated/floor/carpet/red,/area/cabin)
+"It" = (/obj/structure/wreath{pixel_x = 30},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "Iw" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/machinery/light,/obj/structure/festivelights{dir = 1; pixel_y = -30},/turf/simulated/floor/carpet/red,/area/cabin)
 "IT" = (/obj/structure/bed/chair/armchair/green,/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/structure/festivelights{pixel_y = 30},/obj/machinery/light{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "IV" = (/obj/structure/noticeboard{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
-"IW" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/ice,/area/snowfield)
-"IY" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/ice,/area/snowfield)
-"Jn" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Ju" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/turf/simulated/floor/ice,/area/snowfield)
+"IW" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"IY" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"Jn" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"Ju" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "Jv" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "changing room"},/turf/simulated/floor/wood/yew,/area/cabin)
-"JA" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"JA" = (/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "JE" = (/obj/machinery/door/unpowered/simple/wood{name = "Parlor"},/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
 "JH" = (/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "East Wing"},/turf/simulated/floor/wood/yew,/area/cabin)
 "JK" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red/corners{dir = 9},/obj/structure/bed/chair/armchair/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "JN" = (/obj/floor_decal/carpet/red/corners{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "JR" = (/obj/structure/table/woodentable/maple,/obj/item/material/ashtray/bronze,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
-"JU" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"JU" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/slatepath,/area/snowfield)
 "JW" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
-"JX" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"JX" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Ka" = (/obj/machinery/space_heater,/obj/structure/wreath{pixel_x = 30},/obj/floor_decal/carpet/green{dir = 4},/turf/simulated/floor/carpet/green,/area/cabin)
-"Kc" = (/turf/simulated/floor/ice{icon_state = "snow4"},/area/snowfield)
 "Kz" = (/obj/floor_decal/carpet/red/corners{dir = 5},/obj/structure/bed/chair/armchair/red{dir = 4},/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
 "KB" = (/obj/structure/table/reinforced,/obj/machinery/reagentgrinder/juicer,/obj/item/reagent_containers/glass/beaker/large,/obj/item/reagent_containers/glass/beaker/large,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"KN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"KN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "KP" = (/obj/structure/closet/fridge/meat,/turf/simulated/floor/tiled/freezer,/area/cabin)
 "KR" = (/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "KU" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 5},/turf/simulated/floor/carpet/red,/area/cabin)
-"Lg" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Lg" = (/obj/floor_decal/snow{icon_state = "snowwall_n"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Ln" = (/obj/structure/table/reinforced,/obj/item/reagent_containers/cooking_container/board,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Lo" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/obj/machinery/light{dir = 4},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Lp" = (/obj/machinery/vending/dinnerware,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "Lr" = (/obj/machinery/space_heater,/obj/structure/festivelights{pixel_y = -30},/turf/simulated/floor/wood/yew,/area/cabin)
-"LA" = (/obj/structure/railing/mapped,/turf/simulated/floor/ice,/area/snowfield)
+"LA" = (/obj/structure/railing/mapped,/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "LD" = (/obj/floor_decal/carpet/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
-"LG" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"LG" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "LJ" = (/obj/structure/bookcase/manuals/medical,/turf/simulated/floor/wood/yew,/area/cabin)
-"LR" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"LR" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/obj/floor_decal/snow{icon_state = "snowwall_n"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Mb" = (/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"Me" = (/obj/item/pipe{dir = 6},/obj/structure/bed/chair/pew/left,/turf/simulated/floor/wood/yew,/area/cabin)
+"Me" = (/obj/structure/bed/chair/pew/left,/obj/machinery/atmospherics/pipe/simple/hidden{dir = 6},/turf/simulated/floor/wood/yew,/area/cabin)
 "Mf" = (/obj/machinery/light,/obj/structure/wreath{pixel_y = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"Mg" = (/obj/structure/central_lamp_post,/turf/simulated/floor/ice{icon_state = "snow6"},/area/snowfield)
-"Mk" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Mg" = (/obj/structure/central_lamp_post,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"Mk" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/slatepath,/area/snowfield)
 "MC" = (/obj/structure/fireplace1,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/lino,/area/cabin)
-"ME" = (/obj/structure/wreath{pixel_x = -30},/obj/machinery/light{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
-"MM" = (/obj/structure/table/woodentable/maple,/obj/machinery/door/blast/shutters{id_tag = "serve"},/turf/simulated/floor/wood/yew,/area/cabin)
 "MV" = (/obj/machinery/vending/snix,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 5},/turf/simulated/floor/carpet/red,/area/cabin)
 "MZ" = (/obj/structure/curtain/open/shower,/obj/structure/hygiene/shower{dir = 1},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "Nq" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/floor_decal/carpet/red{dir = 8},/obj/structure/gbhouse,/turf/simulated/floor/carpet/red,/area/cabin)
-"Ns" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow3"},/area/snowfield)
-"Nv" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Nv" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/slatepath,/area/snowfield)
 "NA" = (/obj/structure/bed/chair/wood/maple,/turf/simulated/floor/carpet/green,/area/cabin)
 "NB" = (/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/obj/machinery/door/unpowered/simple/wood{name = "Parlor"},/turf/simulated/floor/carpet/green,/area/cabin)
 "ND" = (/obj/structure/curtain/black,/obj/item/stool/padded,/turf/simulated/floor/wood/yew,/area/cabin)
 "NF" = (/obj/structure/bookcase/manuals/research_and_development,/obj/floor_decal/carpet/green{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "NO" = (/obj/structure/festivelights{pixel_y = -30},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
-"NX" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/ice,/area/snowfield)
-"NZ" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
-"Oj" = (/obj/structure/central_lamp_post,/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"NX" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"NZ" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/structure/girder/snowyhedge,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"Oj" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Ok" = (/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
-"Ol" = (/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "Oo" = (/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
 "Oq" = (/obj/floor_decal/carpet/green/corners{dir = 5},/turf/simulated/floor/carpet/green,/area/cabin)
 "Or" = (/obj/machinery/light,/obj/floor_decal/carpet/red,/turf/simulated/floor/carpet/red,/area/cabin)
-"Os" = (/obj/structure/flora/tree/pine/xmas,/turf/simulated/floor/snowbrick,/area/snowfield)
+"Os" = (/obj/structure/flora/tree/pine/xmas,/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Ow" = (/obj/machinery/vending/cigarette,/turf/simulated/floor/wood/yew,/area/cabin)
 "OC" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle/scented,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "OE" = (/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/obj/machinery/light{dir = 8},/obj/item/ore/coal,/turf/simulated/floor/carpet/red,/area/cabin)
 "OL" = (/obj/structure/closet/secure_closet/personal/empty,/turf/simulated/floor/wood/yew,/area/cabin)
 "OT" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/turf/simulated/floor/carpet/green,/area/cabin)
-"OW" = (/obj/structure/wreath{pixel_x = 30},/obj/machinery/light{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
-"Pe" = (/obj/structure/girder/snowyhedge,/turf/simulated/floor/ice{icon_state = "snow1"},/area/snowfield)
+"Pa" = (/obj/structure/flora/tree/dead,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Pi" = (/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 5},/obj/floor_decal/carpet/green{dir = 5},/obj/machinery/door/unpowered/simple/wood{name = "Dining Hall"},/turf/simulated/floor/carpet/green,/area/cabin)
 "PD" = (/obj/structure/bed/chair/wood/maple{dir = 8},/turf/simulated/floor/carpet/green,/area/cabin)
-"PN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"PN" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "PT" = (/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 10},/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Dining Hall"},/turf/simulated/floor/carpet/red,/area/cabin)
 "PU" = (/obj/floor_decal/carpet/green{dir = 4},/turf/simulated/floor/carpet/green,/area/cabin)
 "Qa" = (/turf/simulated/floor/carpet/red,/area/cabin)
-"Qc" = (/turf/simulated/floor/ice{icon_state = "snow10"},/area/snowfield)
 "Qk" = (/obj/structure/hygiene/sink{pixel_z = -14},/turf/simulated/floor/wood/yew,/area/cabin)
-"Ql" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/obj/structure/railing/mapped,/turf/simulated/floor/ice,/area/snowfield)
-"Qn" = (/turf/simulated/floor/ice,/area/snowfield)
-"Qo" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Ql" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/obj/structure/railing/mapped,/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"Qn" = (/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"Qo" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Qq" = (/obj/structure/table/woodentable/maple,/obj/item/flame/candle,/obj/item/reagent_containers/food/condiment/small/saltshaker,/obj/item/reagent_containers/food/condiment/small/peppermill,/obj/floor_decal/carpet/red/corners{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 "Qs" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "Qx" = (/obj/structure/festivelights{dir = 4; pixel_x = -15},/turf/simulated/floor/wood/yew,/area/cabin)
+"Qy" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Qz" = (/obj/structure/festivelights{pixel_y = -30},/obj/machinery/light,/obj/item/a_gift,/obj/item/a_gift,/obj/floor_decal/carpet/green,/turf/simulated/floor/carpet/green,/area/cabin)
 "QA" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red{dir = 5},/obj/structure/festivelights{dir = 8; pixel_x = 15},/obj/structure/festivelights{dir = 8; pixel_x = 15},/turf/simulated/floor/carpet/red,/area/cabin)
 "QC" = (/obj/item/a_gift,/obj/floor_decal/carpet/red{dir = 1},/obj/item/ore/coal,/turf/simulated/floor/carpet/red,/area/cabin)
-"QG" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/ice,/area/snowfield)
-"QK" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/turf/simulated/floor/ice,/area/snowfield)
-"QO" = (/turf/simulated/floor/ice{icon_state = "snow6"},/area/snowfield)
+"QG" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
+"QI" = (/obj/structure/fountain,/turf/simulated/floor/snowbrick,/area/snowfield)
+"QK" = (/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 1},/obj/structure/railing/mapped{icon_state = "railing0-1"; dir = 4},/turf/simulated/floor/exoplanet/ice,/area/snowfield)
 "QQ" = (/obj/structure/bed/chair/armchair/red{dir = 1},/turf/simulated/floor/carpet/red,/area/cabin)
 "Ra" = (/obj/structure/bed/chair/wood/maple{dir = 1},/obj/structure/festivelights{pixel_y = -30},/obj/floor_decal/carpet/green,/turf/simulated/floor/carpet/green,/area/cabin)
 "Rd" = (/obj/floor_decal/carpet/green/corners{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
-"Re" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Re" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Rf" = (/turf/simulated/floor/carpet/green,/area/cabin)
 "Ri" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Rk" = (/obj/machinery/door/unpowered/simple/wood{name = "Galley"},/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white,/area/cabin)
+"Rm" = (/obj/structure/flora/tree/pine,/obj/structure/flora/grass/brown,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Rp" = (/obj/item/a_gift,/obj/item/a_gift,/obj/item/a_gift,/turf/simulated/floor/carpet/red,/area/cabin)
 "Rq" = (/obj/structure/wreath{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 1},/turf/simulated/floor/carpet/green,/area/cabin)
 "Ru" = (/obj/structure/bed/chair/armchair/green,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
@@ -399,24 +407,25 @@
 "RQ" = (/obj/machinery/vending/weeb,/obj/floor_decal/carpet/red{dir = 4},/turf/simulated/floor/carpet/red,/area/cabin)
 "RV" = (/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Se" = (/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 5},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/red,/area/cabin)
-"Sk" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Sk" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Sm" = (/obj/item/stool/padded,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 1},/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 9},/obj/floor_decal/carpet/red{dir = 5},/obj/structure/festivelights{dir = 4; pixel_x = -15},/turf/simulated/floor/carpet/red,/area/cabin)
-"Su" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Sw" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Su" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"Sw" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/obj/structure/girder/snowyhedge,/obj/structure/festivelights,/turf/simulated/floor/snowbrick,/area/snowfield)
 "Sx" = (/obj/machinery/light,/turf/simulated/floor/wood/yew,/area/cabin)
 "Sy" = (/obj/structure/festivelights{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 5},/obj/structure/flora/pottedplant/stoutbush,/turf/simulated/floor/carpet/green,/area/cabin)
 "SA" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "SB" = (/obj/structure/closet/wardrobe/pjs,/turf/simulated/floor/wood/yew,/area/cabin)
 "SI" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"SK" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"SK" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/slatepath,/area/snowfield)
 "SL" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/turf/simulated/floor/carpet/green,/area/cabin)
-"SO" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"SO" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "SS" = (/obj/floor_decal/carpet/green,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 6},/turf/simulated/floor/carpet/green,/area/cabin)
-"SW" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Te" = (/obj/structure/bed/chair/pew,/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"SW" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
+"Te" = (/obj/structure/bed/chair/pew,/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/wood/walnut,/area/snowfield)
+"Tg" = (/obj/structure/festivelights,/obj/structure/girder/snowyhedge{dir = 1},/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Ti" = (/obj/machinery/space_heater,/turf/simulated/floor/wood/yew,/area/cabin)
 "Ty" = (/obj/machinery/light/small,/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"Tz" = (/obj/machinery/light{dir = 8},/obj/machinery/button/alternate{id_tag = "serve"},/turf/simulated/floor/wood/yew,/area/cabin)
+"Tz" = (/obj/machinery/light{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
 "TB" = (/obj/machinery/vending/cigarette,/obj/structure/wreath{pixel_x = -30},/turf/simulated/floor/wood/yew,/area/cabin)
 "TC" = (/turf/simulated/floor/tiled/freezer,/area/cabin)
 "TG" = (/obj/structure/table/woodentable/maple,/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 5},/obj/floor_decal/carpet/green/corners{dir = 10},/turf/simulated/floor/carpet/green,/area/cabin)
@@ -424,14 +433,15 @@
 "TM" = (/obj/structure/wreath{pixel_x = 30},/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
 "TQ" = (/obj/structure/table/reinforced,/obj/item/material/knife/kitchen/cleaver,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Uf" = (/obj/item/reagent_containers/glass/bucket/wood,/turf/simulated/floor/wood/yew,/area/cabin)
-"Ul" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Ul" = (/obj/floor_decal/snow{icon_state = "snowwall_e"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Uw" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/structure/festivelights{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "UA" = (/obj/structure/wreath{pixel_x = -30},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"UB" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"UB" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
 "UD" = (/obj/machinery/light,/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "UL" = (/obj/floor_decal/carpet/red,/obj/structure/bed/chair/armchair/red{dir = 8},/turf/simulated/floor/carpet/red,/area/cabin)
-"UM" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"UM" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Vf" = (/obj/structure/bed/chair/wood/maple,/turf/simulated/floor/carpet/red,/area/cabin)
+"Vy" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "Vz" = (/obj/structure/bookcase/manuals/engineering,/obj/floor_decal/carpet/green{dir = 8},/turf/simulated/floor/wood/yew,/area/cabin)
 "VB" = (/obj/machinery/door/unpowered/simple/wood,/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/wood/yew,/area/cabin)
 "VE" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
@@ -439,113 +449,114 @@
 "VS" = (/obj/machinery/space_heater,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 8},/obj/floor_decal/carpet/red{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "VV" = (/obj/floor_decal/carpet/red/corners{dir = 10},/turf/simulated/floor/carpet/red,/area/cabin)
 "VX" = (/obj/structure/hygiene/sink{dir = 4; pixel_x = 15},/obj/item/storage/mirror{pixel_x = 30},/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
-"Wa" = (/obj/structure/central_lamp_post,/obj/structure/central_lamp_post,/obj/structure/central_lamp_post,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
+"Wa" = (/obj/structure/central_lamp_post,/obj/structure/central_lamp_post,/obj/structure/central_lamp_post,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"Wd" = (/obj/structure/flora/tree/dead,/turf/simulated/floor/ice{icon_state = "snow0"},/area/snowfield)
 "Wk" = (/obj/machinery/vitals_monitor,/obj/floor_decal/industrial/firstaid,/obj/floor_decal/industrial/firstaid/fulltile,/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "Wp" = (/obj/machinery/appliance/cooker/stove,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"Wu" = (/obj/structure/flora/tree/pine,/turf/simulated/floor/ice{icon_state = "snow1"},/area/snowfield)
 "WF" = (/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 4},/obj/floor_decal/carpet/green{dir = 5},/obj/machinery/door/unpowered/simple/wood{dir = 4; name = "Dining Hall"},/turf/simulated/floor/carpet/green,/area/cabin)
 "WI" = (/obj/floor_decal/carpet/red/corners{dir = 9},/turf/simulated/floor/carpet/red,/area/cabin)
 "WM" = (/obj/machinery/vending/lavatory,/turf/simulated/floor/holofloor/tiled/stone,/area/cabin)
 "WV" = (/obj/structure/fireplace2,/obj/structure/festivelights{pixel_y = 30},/turf/simulated/floor/lino,/area/cabin)
-"Xc" = (/turf/simulated/floor/ice{icon_state = "snow9"},/area/snowfield)
 "Xg" = (/obj/structure/closet/kitchen,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/machinery/light{dir = 4},/obj/item/reagent_containers/food/condiment/sugar,/obj/item/reagent_containers/food/condiment/sugar,/obj/item/reagent_containers/food/condiment/sugar,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "Xk" = (/obj/structure/bed/chair/armchair/red{dir = 4},/turf/simulated/floor/wood/yew,/area/cabin)
 "Xs" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/turf/simulated/floor/snowbrick,/area/snowfield)
-"Xu" = (/obj/structure/flora/pottedplant/stoutbush,/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Xu" = (/obj/structure/flora/pottedplant/stoutbush,/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Xx" = (/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/machinery/door/unpowered/simple/wood{name = "reading room"},/turf/simulated/floor/carpet/red,/area/cabin)
+"Xy" = (/obj/floor_decal/snow{icon_state = "snowfloor_n"},/turf/simulated/floor/wood/walnut,/area/snowfield)
 "XG" = (/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "XK" = (/obj/structure/table/reinforced,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/white/mono,/obj/item/reagent_containers/food/condiment/small/saltshaker,/obj/item/reagent_containers/food/condiment/small/peppermill,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"XU" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"XN" = (/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
+"XU" = (/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_n"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "Yg" = (/obj/structure/table/reinforced,/obj/item/reagent_containers/food/drinks/bottle/premiumwine,/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/machinery/light{dir = 8},/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"Yu" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Yu" = (/obj/floor_decal/snow{icon_state = "snowfloor_w"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "YQ" = (/obj/machinery/light{dir = 1},/obj/structure/wreath{pixel_y = 30},/obj/floor_decal/carpet/green{dir = 8},/obj/floor_decal/carpet/green{dir = 1},/obj/floor_decal/carpet/green{dir = 9},/turf/simulated/floor/carpet/green,/area/cabin)
 "YZ" = (/obj/structure/closet/kitchen,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/red/diagonal,/obj/item/reagent_containers/food/condiment/flour,/obj/item/reagent_containers/food/condiment/flour,/obj/item/reagent_containers/food/condiment/flour,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
-"Zh" = (/obj/structure/girder/snowyhedge,/obj/structure/festivelights{pixel_y = 15},/turf/simulated/floor/ice{icon_state = "snow6"},/area/snowfield)
+"Zh" = (/obj/structure/girder/snowyhedge,/obj/structure/festivelights,/turf/simulated/floor/exoplanet/snow{icon_state = "snow0"},/area/snowfield)
 "Zk" = (/obj/structure/bed/chair/armchair/red{dir = 1},/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 6},/obj/machinery/light,/turf/simulated/floor/carpet/red,/area/cabin)
 "Zn" = (/obj/machinery/door/unpowered/simple/wood,/turf/simulated/floor/wood/yew,/area/cabin)
 "Zo" = (/obj/structure/bed/chair/pew,/obj/item/clothing/accessory/scarf,/turf/simulated/floor/wood/yew,/area/cabin)
-"Zt" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/snowbrick,/area/snowfield)
+"Zt" = (/obj/floor_decal/snow{icon_state = "snowfloor_e"},/obj/floor_decal/snow{icon_state = "snowfloor_s"},/obj/floor_decal/snow{icon_state = "snowairlock"},/turf/simulated/floor/slatepath,/area/snowfield)
 "ZN" = (/obj/structure/table/woodentable/maple,/obj/item/toy/xmas_cracker,/obj/item/toy/xmas_cracker,/obj/structure/wreath{pixel_x = 30},/turf/simulated/floor/wood/yew,/area/cabin)
 "ZT" = (/obj/floor_decal/corner/blue/border{dir = 8},/obj/machinery/light{dir = 8; icon_state = "tube1"},/turf/simulated/floor/tiled/white{icon_state = "tiled_light"},/area/cabin)
 "ZW" = (/obj/floor_decal/corner/green/mono,/obj/floor_decal/corner/white/mono,/obj/floor_decal/corner/lime/diagonal,/turf/simulated/floor/tiled/white{icon_state = "tiled"},/area/cabin)
 "ZX" = (/obj/floor_decal/carpet/red,/obj/floor_decal/carpet/red{dir = 4},/obj/floor_decal/carpet/red{dir = 6},/turf/simulated/floor/carpet/red,/area/cabin)
 
 (1,1,1) = {"
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJGeqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJFOqJqJqJqJqJqJFOyZXcqJqJqJXcqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJ
-qJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOSAqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJImImImImImImImImImImImqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJFOqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJImDxLgLgLgLgkqLgLgLgLgDxImqJqJqJqJqJqJqJqJNsGeqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJSAqJqJqJqJqJSAqJqJqJqJqJ
-qJqJqJFOqJqJImDxznELJuJuQKCwELJuJuQKJnDxImqJqJqJqJqJqJqJGeGeqJqJqJqJqJNsqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJDxznELQnQnQnrKCwheQnQnQnQKJnDxqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJWuqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJ
-qJqJqJqJSAqJbMELQnQnQnQnQlCwAnQnQnQnQnQKUlqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJFOFOqJqJqJqJqJqJSAqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJbMheQnQnQnQlqyDxcUAnQnQnQnrKUlqJqJqJqJqJFOqJqJqJFOFOqJqJXcqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJFOFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJbMAnLALAQloEDxDxDxrZAnLALAQlUlqJqJqJqJqJFOqJqJGeqJqJqJqJqJqJqJqJqJqJqJGeqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJkqLgLgLgLgDxDxOsDxDxLgLgLgLgkqqJqJqJqJSAqJqJqJqJqJSAqJqJqJqJqJFOqJqJqJqJqJqJFOqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJNZImekImImImImqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJ
-qJqJqJFOqJqJbMELJuJuQKLRDxDxDxznELJuJuQKUlqJqJqJqJqJqJqJqJqJqJqJXcqJqJqJqJGeqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJImImImbJnmnmnmnmUBjOImImqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJSAqJqJqJSAqJqJqJ
-qJqJqJqJqJqJbMAnQnQnQnQKLgDxznELQnQnQnQlUlFOFOqJqJqJqJImImImImImekImqJqJqJqJqJSAqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJImImekfsnmDRKNImImImImJXvRUBapImekImqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJDxcUAnQnQnQnQKUlELQnQnQnQlqyDxqJqJSAqJImekfsUBUBUBUBUBapqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJImImfsUBUMSKImImcbqJqJqJqJImImJXEOnmUBjOImImImImekImImqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJImDxcUAnLALAQlUlAnLALAQlqyDxImqJqJqJImZtUBDxvRvRvRvRDxYuImImekImImImImcbImImImqJqJqJGeGeqJqJqJImImekImfsUMEOKNImImqJqJqJqJqJGeqJqJqJImImImJXvRUMUMDRDRnmnmtwukqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJSAqJqJqJqJImDxchchchchkqchchchchDxImFOqJImImfsDxEOKNqJqJqJqJJXvRUBUBUBUBUBHuUBUBUBUBjOekSAqJqJqJImImImZtUMUMUMvRImImImqJqJqJqJqJqJGeqJqJqJqJqJrHNXNXNXQGqJqJqJqJqJeIFAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJFOqJImPeImImImDxImImImImImqJqJqJfsUBDxSKqJqJqJqJqJqJqJqJpMvRvRvRvRvREOEOvRvRDxjOqJGeqJekJUnmnmvRImImImImqJqJGeqJqJqJFOqJqJqJqJqJSAqJrHQnQnQnQnQnQGqJqJSAqJeIukqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJpMjOqJqJqJqJSAqJqJSIDxSKqJqJqJFOqJSAqJqJFOqJImImImImImImmRmRImSIlfqJqJImbJvRImImImqJqJqJqJqJqJqJqJqJNsGeqJqJGeqJqJqJrHQnQnQnQnQnQnqhqJqJqJqJeIukqJqJqJqJqJqJqJqJFOqJSASAqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJXcqJqJpMjOqJqJFOSAqJqJSIXsqJqJwswswswswswswsqJqJqJqJqJqJqJqJqJGeqJSIXsImImJUlfqJqJqJqJqJqJqJqJqJqJFOFOqJqJqJHyHywswswsqJjXQnQnQnadadqhqJqJqJqJqJeIukqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJSAqJXcqJqJqJqJqJqJpMjOkhqJqJqJCtSIXskhqJwsvZvZtSTCTCwsqJqJqJqJqJGeGeqJqJqJqJSIDxCvFzXsGeqJSAqJGeqJGeFOqJqJqJqJqJGeqJsJHyeYwsexwsqJjXQnQnpSqJqJqJqJqJqJqJqJeIukqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJSujoqJqJqJCtSIDxSOqJwsTCTCTCTCwxwsHyHywsqJqJqJqJFOqJqJqJSIDxDxDxXsGeqJqJqJqJSAqJqJqJqJGeqJqJqJwssJqmqmIfqmwsqJfPQnQnpSqJqJqJqJqJqJqJqJeIukqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJkLukqJqJqJCtSIYuFOFOwsTCTCTCwswswsYZXgwsqJSAqJqJFOqJSAkhlfSIDxDxXslfkhGeqJqJqJqJqJwsHyHyHyHyHywsWMqmMbwsTywsqJqJfPadqhqJqJSAqJqJqJqJqJLGkhqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJNvukqJqJqJCtSIXsqJSAwsKPTCTCwsrEvIbzDPwswsqJqJGeqJqJqJTerTDxDxDxDxIbxuqJqJqJqJFOqJwsBtWkjfEHfnwswswsnOwswswsqJFOqJqJFOqJqJqJqJFOqJqJqJSujOqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJ
-qJqJqJqJqJSAqJqJqJFOqJqJqJqJqJqJNvukqJqJSACtSIXsqJqJwsKPTCTCwsRVZWRVbzgrwswswsqJqJFOqJfsDxDxDxDxDxDxtwFOqJqJqJqJqJwsuqgygygyiOwsFnIfqmIfiQwsqJqJGeqJqJqJqJqJqJqJqJqJqJSIYuqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJ
-qJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJNvukqJFOqJCtSIXsqJqJwsBeTCTCllbzqvtDEUbzFxfVHyqJqJqJGeSIDxDxBaDxDxDxXsqJqJSAqJGeqJwsZTqYypqYmDwswswsqmwswswsqJqJqJqJFOqJqJqJqJqJqJqJqJSISKqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJXcqJqJqJeIukqJqJqJqJSIXsqJqJwsBeTCDiwsRVnIRVZWRVbzDPHyqJqJqJHyHyZnZnHyHyZnZnHyHyqJGeqJqJqJwsBJxBxBxBkJwsFnIfqmIfiQwsqJqJqJqJqJqJqJqJqJqJqJqJqJNvukqJqJqJqJSASAqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJkheIukqJqJqJqJSIXsWaqJwswswswswsfwTQbzRVZWRVjLwsqJSAHyHyimbHbHZorebHbHimHyHyqJGewswswswswswsAeAewswswsnOwswswsSAGeGeqJGeqJqJqJqJqJqJqJqJNvukqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJFOqJqJqJqJXcqJqJSAqJqJqJfsMkukqJFOqJCtSuDxtwqJqJqJGeHyyimEKBXKRIbzZWXGwsqJqJwsTBbHbHbHbHbHbHbHbHOwwsqJqJHybHdqbHbHJHGYtFwsFnIfqmIfiQwsqJqJqJqJqJSAqJqJqJqJqJqJkhNvukqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJFOqJqJqJqJqJqJeIukqJqJqJqJCtSIYuqJXcqJqJGeHyRibzRVVEmELnWpwSwsImImwsClClbHbHbHbHbHbHClLrwsmRmRHyOLOLOLOLwsLDtEwswswsqmwswswsqJqJqJqJqJqJqJqJqJSAqJqJZtSKukqJqJqJqJFOqJqJqJqJSAqJqJqJqJqJ
-qJqJqJqJqJqJqJXcqJqJqJqJqJqJfsQoukqJqJqJqJCtSIXsqJqJqJSAqJHydMFqbzRVLobaHyHybawswswsbababHbHbHbHbHbHbabawswswswsbabababawsCPtEwsxMUDqmMfVXwsqJqJqJqJqJqJFOqJqJqJqJqJNvukqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJFOqJqJqJqJqJfsYuukqJKcqJFOFOCtSIXsqJqJFOqJqJwsbaGrFqbzRVHyqPQCfckwybyeIVdqhphrwyoPhpbHdqbHiybHSeGDxREnbHZNwsLDtEwswswsdKwswswsqJqJqJFOqJqJqJqJqJqJqJqJNvukqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJ
-qJqJqJSAqJqJqJqJqJqJqJqJqJSIXsukqJqJqJqJqJCtSIXsqJKcqJqJqJqJbayabzFqbzHyhERpQaQabZtEbHEZzVxYtUxYtPxgTGQxbHbHKzeHeHJKDcwswsLDyzoslgaieHeHMVHyqJGeqJqJqJqJqJqJqJqJqJqJNvukSAqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJfsvRpbukrHNXhXqJNsqJSIXsekImqJKcFOqJbaYgRVbzFqwsOEeAVVJNULdebHQAJRmbeHeHeHKUnDSmbHbHLDQQQQtEbHbHyDWIQaQaQaQaQaQaRQHyqJGeqJqJqJqJqJqJqJFOqJqJeIukqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJKcqJqJqJqJqJnpqJqJqJeIukqJqJjXQnQnNXhXqJJXDxUBtwqJqJqJqJbaDPbzBNbzCebHbHewJWbHbHbHFcacLDfNhQcZtEnDjRbHbHlBjDjDZXbHbHfiOrjDjDjDjDOrjDlDHyqJGeqJqJqJqJGeqJqJqJqJqJeIukqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJLGukqJqJjXQnQnQnQnhXqJRelfXsImpKImqJbaRkwswswswsTibHbHbKbKqbbHtcnDlBjDjDjDdeJRtgbHbKqbbHbHbKvCwsbababahMhMbababababaqJqJqJqJqJWuqJqJqJqJqJqJeIukqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJXcqJLGukqJSAjXQnQnQnQnpSqJqJReDxUBUBtwkhbaAxBGmGLpbawsbxPiwswswsbHEZusxYtPeKxYxYBBQxbHwswsxpuOwswswsHSNDbaAxuBbatftftfbaqJqJqJqJqJqJqJqJqJqJqJqJeIqJqJqJqJqJqJqJSAqJqJqJqJFOqJqJqJqJ
-qJqJqJqJqJQOqJqJqJKcqJqJeIukqJIYQnQnQnQnadhUqJqJqJRevRDxDxtwHybHbHbHbHxIYQeUOqRqAUgngnbHmgvBHMHMHMaamgbHgngnlOWItEfckwwsbHpubabHpubaqmqmmvbaqJqJqJqJqJqJqJqJqJqJqJkheIqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJeIukqJqJfPadadadqJFOKcSAGeqJqJSIDxXsgnbHcGcGbHxIOoNARfgfeRcwgngnSxbHbHbHbHbHSxgngnRuWIQayzAPtNwsSBbHJvbHbHpBqmjEMZbaqJqJqJqJqJqJqJqJqJqJqJXUXsqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJ
-qJqJqJqJSAFOqJqJqJqJqJkhSItwqJqJKcqJqJqJekImImImImcbImSIDxYuwsTzbHbHbHxIOoOTPDRfoiOqyBgngnbIbHbHbHbIgngnlOAkjDjDjDjDItwsbababahMhMbababababaGeGeSAqJFOqJqJqJqJFOqJqJeIukSAqJqJqJqJqJSASAqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJfsDxXsImImekImImImbJHuUBUBUBUBUBDxDxKNwsjrBZMMMMMMOooiRfNARfgfBUcwwswsbHRxbHwswsRuWItEsTOkRDOkFZwsbabvrebHbHcMMexJmlbaqJqJqJqJqJqJqJqJqJqJqJqJLGukqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJQOqJqJqJqJblvRvRUBUBUBUBUBUMvRvRvRDxDxDxvRvRKNGeHyGYnhnhQsFjOoRfgfxlPDRflWOqDIwsMEbHuBwslOWIQatEVzRfHwRfNFwsbabHbHsSsSsSkPbHbabaqJqJqJqJqJqJqJqJqJSAqJqJLGukqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJ
-qJqJKcqJqJqJqJqJqJqJqJqJqJqJblvRvRvRSKqJqJqJqJSIDxKNqJqJqJqJHyLDQaQaQatEOoNARfoiRfRfRfRfOqWFbHbHbHDsWISLaEtEOoRfRfRfKawsbamYsSbHbHbHmxdfbaqJqJqJqJqJqJqJqJqJqJqJqJqJLGukqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFO
-qJqJqJqJSAqJqJXcqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSIXsqJqJqJqJqJwsHJVVQaVftECUmtPDRfHZRfRfRfGyePbHbHbHPTVVDqegtEVzRfLJRfnYwsbabHsSUfyYeuhNbHbaqJqJqJqJqJqJqJqJqJqJqJqJkheIqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJQc
-qJqJqJqJqJqJqJqJqJqJqJqJKcqJqJqJqJFOFOWuqJGeqJSIXsqJqJqJSAqJwsHylBsyQqvrNORadjdjQzviRdGyxswsAxGLOWwsdlVVJNIwoCmUkWmUyOwsbaQkbHsSsShmbHbHbaFOqJqJqJqJqJqJqJqJqJqJqJJUXsqJqJqJrlqJqJqJqJqJSASAqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJSIXskhqJqJFOqJqJHyHylBGibababababababaJENBbawsVBHyVBwsbaRwXxbadTbadTbadTbababavHbHbHbHvHbabaqJqJFOqJqJFOqJqJqJqJqJImLGqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJQOqJqJqJSAqJqJqJKcKcqJqJqJSIlfSWqJqJqJGeqJqJHyHyHywsGGIiMCWVUwSybHbHfFwsSIDxXswsatbHbHITgXMCWVOCaXwsqJbabaxLbaxLbabaqJqJqJqJqJqJqJqJSAqJqJqJJUXsqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJFOGeqJqJqJqJqJqJFOqJSuXsqJqJHvqJqJqJqJqJqJGeHybHbHKROkeUPUbHbHAZwsSIDxXswsDpbHbHlUyzeHRFbHbHHyqJfBkqDxBaDxkqJAqJqJqJqJqJqJqJqJqJqJqJekSISKqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJFOqJqJqJqJqJFOqJqJqJqJqJqJGeqJqJqJqJSIXsqJqJKcqJqJqJqJHvqJGeHyzGbHOoRfkYPUbHbHHywsUAOsTMwsHybIbHLDQaVHtEbHbIHyFOqJpMDxDxDxSKqJqJGeqJFOqJqJqJqJqJqJImbJXsqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJGeqJqJqJqJqJkhSIXsukqJqJqJqJqJqJFOqJqJHyHyXkAWRfRflAnlHyHyXuSIDxXspQHyHyXkNqQaQavznlHyHyqJqJGepMvRSKFOqJqJqJqJqJqJqJqJImImImJUDxKNqJqJqJqJqJqJSAqJqJqJqJqJqJrlqJqJqJqJqJ
-qJqJqJqJqJqJQOqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJPNlfXsukqJqJqJSAHvqJqJqJqJqJHyHynLRdGyTHHyHykhSIlflfDxXskhHyHyqQVVJNZkHyHyqJqJHvqJqJqJqJqJqJGeqJqJqJqJImekJUUBUBvRSKqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJXcqJqJqJqJKcqJqJqJqJqJFOqJGeqJqJSIXsukqJqJqJqJqJXcqJqJqJqJqJHyHyeQSSHyHyxoqJSIbNDxSwXsqJxoHyHyVSZXHyHyqJqJqJDXqJqJqJqJqJqJSAqJImImImJUUBvRvRSKqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJGeqJQOqJqJqJqJqJqJSuXsqJSAqJFOKcKcqJqJqJqJqJqJqJwsHyHywsqJqJqJNvQneIQneIqJQOqJwsHyHywsqJGeqJqJqJqJqJGeqJqJFOqJqJbJHuHuvRKNqJqJqJqJqJqJqJFOFOqJqJqJqJSAFOqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJFOqJqJqJqJqJqJqJqJqJSAqJQOqJqJqJSAqJqJSIXsqJqJqJqJKcKcqJqJSAqJqJqJqJlHqJqJlHqJqJqJNvQneIQnLGqJqJqJlHqJqJlHqJqJqJqJqJqJqJFOqJqJqJqJekSIvRSKqJqJqJqJFOIWNXNXhXqJqJqJqJqJqJSAFOqJqJSASAqJqJqJFOqJqJ
-qJqJSAqJqJqJqJqJqJqJqJQOqJqJqJqJFOqJqJqJqJqJqJSIXsnHqJqJqJKcKcqJqJqJqJqJHvqJqJqJqJqJqJHvMgNvQneIQnLGkhqJqJqJqJGeqJqJqJFOqJqJqJqJqJGeqJqJImJUSKqJqJqJqJIWNXNXQnQnQnpSqJSAqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJKcqJqJqJSIDxzOqJqJqJqJSAqJqJFOqJqJSAqJqJqJQOqJqJSAqJSIUMlfUMXsqJqJGeqJqJqJSAqJHvqJqJqJGeqJqJqJqJImJUXsqJqJqJqJqJjXQnQnQnQnQnpSqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJKcqJqJqJJXDxYuqJqJFOHvqJqJqJqJqJqJqJqJqJqJFOqJqJqJdDNvQneIQneIqJqJqJHvqJFOqJqJqJqJqJqJSAqJqJFOImJUDxSKqJqJqJqJqJqeadQnQnQnQnQnhXqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSIXsOlqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJNvQneIQnLGqJqJqJqJqJFOqJqJFOqJqJHvqJqJOlwMSkDxSKqJqJqJqJqJqJqJqJjXQnQnQnQnQnhXqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJKcKcqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJpMDxtwnHqJqJqJqJqJSAqJqJHvqJqJSAqJqJqJqJqJNvQneIQneIqJqJqJqJqJqJqJqJqJqJqJqJOlOltnHulfMkqJqJqJqJqJqJqJqJSAjXQnQnQnQnQnpSqJSAIWhXqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJQOqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJpMDxzOOlOlOlqJqJqJqJqJqJSAqJQOqJqJFOqJkhSuUMDxUMXskhqJqJFOqJqJqJqJqJOlOlOlJUUBvRvRMkqJqJqJFOqJqJqJqJqJqJjXQnadadQnQnQnhXqJjXpSqJFOSAqJqJqJqJqJqJqJqJqJ
-qJqJqJQOQOQOqJqJqJqJqJSAqJqJFOqJqJqJqJqJqJqJqJqJqJqJpMEOUBUBtwOlOlnHOlOlOlOlOlZhOlOlOlOlZhNvQneIQneIOlZhOlOlOlOlOlOlOlJUHuHuvRMkqJqJqJqJqJqJqJqJqJqJqJqJqJjXhUqJqJqeQnQnQnNXQnQnhXqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJQOQOQOSAqJqJqJqJSAqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJblDxDxUBUBHuUBUBUBUBUBUBUBUBHuUBUBXsQnLGQnSIUBUBUBHuUBGaUBUBnmvRvRMkqJqJqJqJqJqJqJqJqJqJIWNXhXqJIWhUqJqJqJqJqeQnQnQnQnQnpSqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJKcqJqJFOqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJSAqJqJqJqJOjvRvRvRvREODxDxDxDxvRvREOvRvRvRXsQneIQnSIvREOvRvREOUBDxXsqJqJqJqJqJqJqJqJqJqJqJqJqJqJqeQnQnulhUqJqJqJqJqJqJjXQnQnQnQnpSqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJpMEOnXMkQOqJqJqJqJkhJXUMEOUMSKkhqJqJSAqJJXEOSKFOqJqJqJqJqJqJqJqJqJSAqJqJqJqJfPhUqJqJqJqJSAqJqJqJjXQnQnadadhUqJqJFOqJqJSAqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJOlOlOlOlZhqJqJqJqJqJqJqJqJqJqJDfqJdDqJqJqJqJqJqJHvqJqJqJqJqJqJqJqJqJqJqJqJIWQnQnhUqJqJqJqJqJqJqJqJqJFOqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJSAqJqJFOqJqJFOqJqJqJFOqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJNXNXNXQGqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJIWNXQnQnhUqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJFOSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJQOqJqJqJrHQnQnQnQnQGqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJIWNXQnQnQnhUqJqJWuqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJKcqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJjXQnQnQnQnpSqJqJqJqJqJqJqJqJqJSAqJqJqJFOqJSAqJqJqJqJqJjXQnQnQnpSqJSAqJFOqJqJqJqJSASAqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJHvqJqJqJqJFOqJqJqJqJqJSASAqJqJqJdDqJqJqJqJfPQnQnQnQnQnQGqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJjXQnQnQnpSqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJSAqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJdDqJqJqJqJqJqJqJqJSAqJjXQnQnQnQnQnQGqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJjXQnQnQnhUqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJHvqJqJqJqJqJqJqJqJqJqJHvHvqJqJqJqJqJqJqJqJqJqJqJqJqJjXQnQnQnQnQnpSqJqJqJHvqJqJqJqJqJqJqJqJqJqJqJSASAqJqJqJqeadadqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJfPadadQnQnQnqhqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJfPadqhqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJSAqJqJqJSAqJqJqJSAqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJHvqJqJqJqJFOqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJSASAqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJHvqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJSASAqJqJqJqJqJqJqJqJqJqJqJqJqJqJSAqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
-qJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJqJ
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNyZXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNtrZhZhZhZhZhZhZhZhZhZhZhjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNtrCtasLgLgLgLgasLgLgLgLgasCtjVXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXN
+XNXNXNXNXNpFwIasznELJuJuQKCwELJuJuQKJnaswIjVXNXNXNdOXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukasznELQnQnQnrKCwheQnQnQnQKJnasFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNyZukbMELQnQnQnQnQlCwAnQnQnQnQnQKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukbMheQnQnQnQlqyascUAnQnQnQnrKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukbMAnLALAQloEasasasrZAnLALAQlUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukkqBZBZBZBZasasOsasasBZBZBZBZkqFAXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNZcbGecbcbcbcbjVXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukbMELJuJuQKLRasasasznELJuJuQKUlFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNBIcbcbCtbJnmnmnmnmUBjOCtcbjVXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNyZXNXNXN
+XNXNXNXNXNukbMAnQnQnQnQKLgasznELQnQnQnQlUlFAXNXNXNXNpFcbcbcbcbcbGejVXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNBIcbcbsIfsnmDRKNcbcbcbcbJXvRUBapCtGecbjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNukascUAnQnQnQnQKUlELQnQnQnQlqyasFAXNyZpFcbsIfsUBUBUBUBUBapyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNBIcbCtfsUBUMSKcbcbcbXNXNXNXNcbImJXEOnmUBjOCtcbcbcbGecbcbjVXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNascUAnLALAQlUlAnLALAQlqyasXNyZXNpFCtZtUBeyvRvRvRvReyYuwvZhnHZhZhZhZhZhZhZhZhjVXNXNyZXNXNXNBIcbcbGeCtfsUMEOKNcbcbSAqJqJyZXNXNyZXNqJcbcbcbJXvRUMUMDRDRnmnmtwFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNyZXNXNyZyZqJaschchchchaschchchchasXNyZpFcbCtfseyEOKNXNXNXNXNJXvRUBUBUBUBUBHuUBUBUBUBjOsIjVXNXNpFcbcbCtZtUMUMUMvRcbcbcbXNXNXNXNXNXNXNXNXNXNyZXNrHNXNXNXQGXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNyZcbcbcbcbjVeytrcbcbcbcbyZyZukfsUBeySKXNXNXNXNXNXNXNXNpMvRvRvRvRvREOEOvRvReyjOFAXNBIBAJUnmnmvRcbcbcbcbXNXNXNyZXNXNXNXNdOXNXNPaXNXNrHQnQnQnQnQnQGXNXNyZXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNRmdOXNPaXNXNpMjOXNXNXNXNyZXNukOjeySKXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNOjlfFABIwIbJvRcbcbcbyZXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNrHQnQnQnQnQnQnqhXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNyZyZXNXNXN
+XNXNXNXNXNXNXNXNdOXNXNXNXNXNpMjOPaXNXNXNXNukOjsUXNXNwswswswswswswsXNXNPaXNXNXNXNXNdOXNXNOjsUCtCtJUlfyZXNXNXNXNXNXNXNXNdOXNXNXNXNXNHyHywswswsXNjXQnQnQnadadqhXNXNXNXNXNeIFAXNyZXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNyZXNXNXNXNXNXNXNeypMjOMgdOXNXNukOjsUMgXNwsvZsJtSTCbwwsXNXNXNXNXNXNPaXNXNXNXNOjeyCvFzsUXNXNXNXNXNXNXNXNPaXNXNXNPaXNqJHyHyeYwsexwsXNjXQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNSujoXNXNXNukOjeySOXNwsTCTCTCTCwxwsHyHywsXNXNXNXNXNXNXNXNQyasasasjqXNXNXNdOXNyZXNXNXNXNXNXNXNXNwsHyqmqmIfqmwsXNfPQnQnpSXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNdOXNXNXNXNXNXNxdXNXNXNXNXNkLFAXNXNXNukOjYuXNXNwsTCTCTCwswswsYZXgwsXNyZXNXNdOXNyZMgzSQyasasjqzSMgXNXNXNXNXNXNwsHyHyHyHyHywsWMqmMbwsTywsXNXNfPadqhXNdOyZXNXNXNXNXNLGFAXNXNXNXNyZXNXNXNXNXNXNXNXNXNXN
+XNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNukOjsUXNyZwslWTCTCwsrEvIbzDPwswsqJqJXNXNqJXNTerTasasasasIbxuXNxdXNXNdOXNwsBtWkjfEHfnwswswsnOwswswsXNXNXNXNXNdOXNXNXNPaXNXNXNSujOXNXNXNXNXNXNXNXNXNXNXNXNyZXNXN
+XNXNXNXNXNyZXNXNXNXNXNPaXNXNXNXNNvFAXNXNyZukOjsUXNXNwsKPTCTCwsRVZWRVbzgrwswswsXNXNXNdOCHasasasasasasaDXNXNXNXNXNXNwsuqgygygyiOwsFnIfqmIfiQwsXNdOXNXNXNXNXNXNXNXNXNXNXNOjsjXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNNvFAXNdOXNukOjsUdOXNwsBeTCTCllbzqvtDEUbzFxfVHyXNXNXNXNQyasasBaasasasjqXNXNyZXNXNXNwsZTqYypqYmDwswswsqmwswswsXNXNXNdOXNXNXNXNXNXNXNXNXNOjSKXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNXNukOjsUXNXNwsBeTCDiwsRVnIRVZWRVbzDPHyXNXNXNHyHyZnZnHyHyZnZnHyHyXNXNXNPaXNwsBJxBxBxBkJwsFnIfqmIfiQwsXNXNXNdOXNXNXNXNXNXNXNdOXNNvFAXNXNXNXNyZyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNdOXNXNXNXNXNXNXNMgeIFAXNXNXNukOjsUWaXNwswswswswsfwTQbzRVZWRVjLwsXNyZHyHyimbHbHZorebHbHimHyHyXNdOwswswswswswsAeAewswswsnOwswswsyZXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNdOXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNyZXNXNXNfsMkFAXNXNPaukSueytwXNXNXNXNHyyimEKBXKRIbzZWXGwsXNXNwsTBbHbHbHbHbHbHbHbHOwwsXNXNHybHdqbHbHJHGYtFwsFnIfqmIfiQwsXNXNXNXNXNyZXNXNXNXNXNXNXNNvFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNdOXNXNXNeICtXNXNXNXNukOjYuXNXNXNXNXNHyRibzRVVEmELnWpwSwscbcbwsClClbHbHbHbHbHbHClLrwscbcbHyOLOLOLOLwsLDtEwswswsqmwswswsXNXNXNXNXNXNXNXNXNyZXNXNZtSKFAXNXNXNXNXNXNXNXNXNyZXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNdOXNXNfsQoXNyZXNXNXNukOjsUXNPaXNyZXNHydMFqbzRVLowsHyHywswswswswswsbHbHbHbHbHbHbawswswswswswswswswswsCPtEwsxMUDqmMfVXwsXNXNXNXNXNXNXNXNXNXNXNXNNvFAXNXNXNXNXNXNXNXNXNXNXNdOdOXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNfsYuXNXNXNXNXNXNukOjsUXNXNXNXNXNwswsGrFqbzRVHyqPQCfckwybyeIVdqhphrwyoPhpbHdqbHiybHSeGDxREnbHZNwsLDtEwswswsdKwswswsXNXNXNXNXNXNxdXNXNXNXNXNNvFAyZXNXNXNXNXNXNXNdOXNXNXNdOXNXNXN
+XNXNXNyZXNXNXNXNXNXNXNXNXNOjsUPaXNXNXNXNXNXNOjsUXNXNXNXNPaXNwsyabzFqbzHyhERpQaQabZtEbHEZzVxYtUxYtPxgTGQxbHbHKzeHeHJKDcwswsLDyzoslgaieHeHMVHyXNXNPaXNXNXNXNXNPaXNXNMgNvFAXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNfsvRpbXNrHNXhXXNyZXNOjsUGecbjVXNXNXNwsYgRVbzFqwsOEeAVVJNULdebHQAJRmbeHeHeHKUnDSmbHbHLDQQQQtEbHbHyDWIQaQaQaQaQaQaRQHyXNXNXNdOXNXNXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNdOXNyZXNXNXNeIFAXNXNjXQnQnNXhXXNJXeyUBtwFAXNXNXNwsDPbzBNbzCebHbHewJWbHbHbHFcacLDfNhQcZtEnDjRbHbHlBjDjDZXbHbHfiOrjDjDjDjDOrjDlDHyXNXNdOdOXNXNXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNLGFAXNXNjXQnQnQnQnhXXNRelfsUCtpKcbXNwsRkwswswswsTibHbHbKbKqbbHtcnDlBjDjDjDdeJRtgbHbKqbbHbHbKvCwswswswshMhMwswswswswsXNXNXNXNXNyZXNXNXNXNXNXNeIFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNLGFAXNyZjXQnQnQnQnpSXNXNReeyUBUBtwMgwsAxBGmGLpwswsbxPiwswswsbHEZusxYtPeKxYxYBBQxbHwswsxpuOwswswsHSNDwsAxuBwstftftfwsXNXNXNXNXNXNXNXNdOXNXNXNeIFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNeIFAXNIYQnQnQnQnadhUXNXNqJRevReyeytwHybHbHbHbHcGYQeUOqRqAUgngnbHmgvBHMHMHMaamgbHgngnlOWItEfckwwsbHpuwsbHpuwsqmqmmvwsXNXNXNXNXNXNXNXNXNXNXNMgeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNeIFAXNXNfPadadadXNXNXNyZXNXNXNOjeysUgnbHcGcGbHcGOoNARfgfeRcwgngnSxbHbHbHbHbHSxgngnRuWIQayzAPtNwsSBbHJvbHbHpBqmjEMZwsXNXNXNXNXNXNXNXNXNXNXNXUsUFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNyZXNXNXNXNXNXNMgOjtwXNXNXNXNXNpFnHZhZhZhZhZhZhOjeyYuwsTzbHbHbHcGOoOTPDRfoiOqyBgngnbIbHbHbHbIgngnlOAkjDjDjDjDItwswswswshMhMwswswswswsXNXNyZXNXNXNXNXNXNXNXNXNeIFAyZXNXNXNXNXNyZyZXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNdOXNXNfseysUcbcbGecbcbCtbJHuUBUBUBUBUBeyeyKNwsjrcGcGcGcGOooiRfNARfgfBUcwwswsTzRxbHwswsRuWItEsTOkRDOkFZwswsbvrebHbHcMMexJmlwsXNXNXNXNXNPaXNXNXNXNXNXNLGFAXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNblvRvRUBUBUBUBUBUMvRvRvReyeyeyvRvRKNXNHyGYnhnhQsFjOoRfgfxlPDRfoiOqDIwsAxbHuBwslOWIQatEVzRfHwRfNFwswsbHbHsSsSsSkPbHwswsXNXNXNXNPaXNXNXNXNyZXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNblvRvRvRSKXNXNXNWdOjeyKNXNXNXNXNHyLDQaQaQatEOoNARfoiRfRfRfRfOqWFbHbHbHDsWISLaEtEOoRfRfRfKawswsmYsSbHbHbHmxdfwsXNXNXNXNXNXNXNXNXNXNXNXNXNLGFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNOjsUXNPaXNXNXNwsHJVVQaVftECUmtPDRfHZRfRfGaGyePbHbHbHPTVVDqegtEVzRfLJRfnYwswsbHsSUfyYeuhNbHwsXNXNXNXNXNXNXNXNXNXNXNXNMgeIFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNOjsUXNXNXNyZXNwsHylBsyQqvrNORadjdjQzviRdGyxswsAxGLuBwsdlVVJNIwoCmUkWmUyOwswsQkbHsSsShmbHbHwsXNXNXNXNXNXNXNXNXNXNXNXNJUsUFAXNXNrlXNXNXNXNXNyZyZXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNOjsUMgXNXNXNXNXNHyHylBGiwswswswswswswsJENBwswsVBHyVBwswsRwXxwsdTwsdTwsdTwswswsvHbHbHbHvHwswsXNXNXNPaXNXNXNXNXNXNBIcbLGXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNdOXNXNXNOjlfSWXNXNXNXNXNXNHyHyHywsGGIiMCWVUwSybHbHfFwsSIDxXswsatbHbHITgXMCWVOCaXwsXNwswsxLwsxLwswsqJXNXNXNXNXNXNXNyZXNXNukJUsUXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNXNXNXNXNXNXNXNXNXNHybHbHKROkeUPUbHbHnlwsSIQIXswsDpbHbHlUyzeHRFbHbHHyXNfBkqasBaaskqJAqJXNXNXNXNXNXNXNXNXNtrCtOjSKXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNdOXNXN
+XNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUXNXNdOXNXNXNXNXNPaXNHyzGbHOoRfkYPUbHbHHywsUADxTMwsHybIbHLDQaVHtEbHbIHyXNXNVyasasastZXNXNXNdOXNXNXNXNXNXNtrCtbJsUXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNdOXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNdOXNXNXNMgOjsUXNXNXNXNXNXNXNXNXNXNHyHyXkAWRfRflAnlHyHyXuOjeysUpQHyHyXkNqQaQavznlHyHyXNXNXNVyXytZXNXNXNXNXNXNXNqJvacbcbCtJUeyKNXNXNXNXNXNXNyZXNXNXNXNXNXNrlXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNPNlfsUXNXNXNXNyZXNXNXNXNXNXNHyHynLRdGyTHHyHyXNOjlflfeysUXNHyHyqQVVJNZkHyHyXNXNXNXNXNXNXNXNXNXNXNXNXNtrcbCtJUUBUBvRSKMgXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUXNXNXNXNXNXNXNXNXNXNXNXNHyHyeQSSHyHvxoXNOjbNeySwsUXNxoHyHyVSZXHyHyXNXNXNXNXNXNXNPaXNXNyZtrcbcbCtJUUBvRvRSKXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNSusUXNyZdOXNXNXNXNXNXNXNXNXNXNwsHyHywsXNXNXNNvQneIQneIXNXNXNwsHyHywsXNXNXNXNPaXNXNdOXNXNXNXNukbJHuHuvRKNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNOjsUXNXNdOXNXNXNXNXNyZXNXNXNXNlHXNXNlHXNXNXNNvQneIQnLGXNXNXNlHXNXNlHXNXNXNXNXNXNXNXNxdXNXNtrsIOjvRSKMgXNXNXNXNIWNXNXhXXNXNXNXNXNXNyZXNXNXNyZyZXNXNXNXNXNXN
+XNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNOjsUekjVXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNMgNvQneIQnLGMgXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNtrCtJUSKXNXNXNXNIWNXNXQnQnQnpSXNyZXNXNXNdOXNXNXNXNyZXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNOjeyzOFAXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNXNyZXNOjUMfqUMsUXNXNXNXNdOXNyZXNXNXNXNXNXNXNXNXNvawIJUsUXNXNXNXNXNjXQnQnQnQnQnpSXNXNXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNxdXNXNXNXNJXeyYuFAXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNvQneIQneIXNXNPaXNXNXNXNXNdOdOXNXNyZXNXNtrwIJUeySKXNXNXNXNXNqeadQnQnQnQnQnhXXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNOjsUCtjVXNXNXNdOXNXNXNXNXNXNXNXNXNXNXNXNXNNvQneIQnLGXNXNXNdOXNXNXNXNXNXNXNXNXNtrImwMSkeySKXNXNXNXNXNXNXNXNjXQnQnQnQnQnhXXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNpMeytwwIjVXNXNXNXNyZXNXNXNXNXNyZXNdOXNPaXNNvQneIQneIXNXNXNXNXNXNXNdOXNXNXNtrcbCttnHulfMkXNXNXNXNPaXNXNXNyZjXQnQnQnQnQnpSXNyZIWhXXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNqJqJqJqJqJqJSAqJqJqJqJpMeyzOcbcbcbjVXNXNXNXNXNyZXNXNXNXNXNXNMgSuUMeyUMsUMgXNXNXNXNXNXNXNtrcbcbCtJUUBvRvRMkXNXNXNXNXNXNXNdOXNXNjXQnadadQnQnQnhXXNjXpSXNXNyZXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNMgpMEOUBUBtwTgZhZhZhZhZhZhZhZhZhZhZhZhZhNvQneIQneIZhZhZhZhZhZhZhZhTgJUHuHuvRMkXNMgXNXNXNXNXNXNXNXNdOXNXNjXhUXNXNqeQnQnQnNXQnQnhXXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNbleyeyUBUBHuUBUBUBUBUBUBUBUBHuUBUBsUQnLGQnOjUBUBUBHuUBeyUBUBnmvRvRMkXNXNXNXNXNXNXNXNXNXNIWNXhXXNIWhUXNXNXNXNqeQnQnQnQnQnpSXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNyZXNXNXNXNblvRvRvRvREOeyeyeyeyvRvREOvRvRvRsUQneIQnOjvREOvRvREOUBeysUXNXNXNXNXNdOXNXNXNXNXNXNXNXNqeQnQnulhUXNXNXNXNXNXNjXQnQnQnQnpSXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNMgXNpMEOnXMkXNXNXNXNXNMgJXUMEOUMSKMgXNXNyZXNJXEOSKXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNfPhUXNXNXNXNyZXNXNXNjXQnQnadadhUXNXNXNXNXNyZXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNZhZhZhZhZhXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNIWQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNNXNXNXQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNIWNXQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNXNXNXNXNdOXNXNXNXNXNXNXNXNdOXNXNXNrHQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNIWNXQnQnQnhUXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnQnpSXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNyZXNXNXNXNXNjXQnQnQnpSXNyZXNXNXNXNXNXNyZyZXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNPaXNXNyZyZXNXNXNXNXNXNXNXNfPQnQnQnQnQnQGXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnpSXNyZXNdOXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNyZXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNjXQnQnQnQnQnQGXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnhUXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNjXQnQnQnQnQnpSXNXNXNXNXNPaPaXNXNXNXNXNXNdOXNyZyZXNXNXNqeadadXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNfPadadQnQnQnqhXNXNXNXNXNXNXNXNXNXNXNXNdOdOXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNfPadqhXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNdOXNXNyZXNXNXNXNXNXNyZXNXNXNyZXNXNXNyZXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNxdXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNyZyZXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNPaXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNyZyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNyZXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
+XNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXNXN
 "}
