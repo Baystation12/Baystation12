@@ -126,7 +126,7 @@
 	skirts_new += /obj/item/clothing/under/skirt_c/skater
 	skirts_new += /obj/item/clothing/under/skirt_c/tube
 	skirts_new += /obj/item/clothing/under/skirt_c/straightlong
-	gear_tweaks +=  new/datum/gear_tweak/path/specified_types_list(skirts_new)
+	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(skirts_new)
 
 /datum/gear/uniform/casual_pants
 	display_name = "casual pants selection"
