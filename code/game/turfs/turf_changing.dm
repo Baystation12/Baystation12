@@ -209,6 +209,12 @@
 	if(!..())
 		return 0
 	paint_color = other.paint_color
+	stripe_color = other.stripe_color
+	can_open = other.can_open
+	set_material(other.material, other.reinf_material)
+	hitsound = material.hitsound
+	construction_stage = other.construction_stage
+	set_health(other.get_current_health())
 	return 1
 
 //No idea why resetting the base appearence from New() isn't enough, but without this it doesn't work
