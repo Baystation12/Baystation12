@@ -266,6 +266,7 @@
 /area/maintenance/bridge/foreport
 	name = "Bridge Fore Port Maintenance"
 	icon_state = "fpmaint"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/hallway/primary/bridge/fore
 	name = "\improper Bridge Fore Hallway"
@@ -355,6 +356,7 @@
 	base_turf = /turf/simulated/floor/plating
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED | AREA_FLAG_HIDE_FROM_HOLOMAP
 	base_turf_special_handling = TRUE
+	apc_req_access = list(list(access_engine_equip, access_expedition_shuttle_helm))
 
 /area/exploration_shuttle/cockpit
 	name = "\improper Charon - Cockpit"
@@ -391,6 +393,7 @@
 	dynamic_lighting = 1
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED | AREA_FLAG_HIDE_FROM_HOLOMAP
 	base_turf_special_handling = TRUE
+	apc_req_access = list(list(access_engine_equip, access_aquila_helm))
 
 /area/aquila/cockpit
 	name = "\improper SEV Aquila - Cockpit"
@@ -432,6 +435,7 @@
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED | AREA_FLAG_HIDE_FROM_HOLOMAP
 	req_access = list(access_guppy)
 	base_turf_special_handling = TRUE
+	apc_req_access = list()
 
 
 //Petrov
@@ -800,6 +804,7 @@
 	name = "\improper Auxiliary Infirmary"
 	icon_state = "medbay"
 	lighting_tone = AREA_LIGHTING_COOL
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/vacant/monitoring
 	name = "\improper Auxiliary Monitoring Room"
@@ -1241,6 +1246,7 @@
 
 /area/shield/bridge
 	name = "\improper Bridge Shield Generator"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 // Misc
 /area/teleporter
@@ -1626,6 +1632,7 @@
 	name = "\improper Merchant Station"
 	icon_state = "LP"
 	req_access = list(access_merchant)
+	apc_req_access = list(access_merchant)
 
 // ACTORS GUILD
 /area/acting

@@ -90,6 +90,7 @@
 	requires_power = TRUE
 	req_access = list(access_cent_specops)
 	base_turf = /turf/simulated/floor/tiled/techfloor
+	apc_req_access = list(access_cent_specops)
 
 	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED | AREA_FLAG_IS_NOT_PERSISTENT
 

@@ -554,7 +554,7 @@
 	dir = 5
 	},
 /obj/structure/bed/chair/shuttle/blue,
-/obj/machinery/power/apc/shuttle/charon{
+/obj/machinery/power/apc{
 	dir = 4
 	},
 /obj/structure/cable/cyan{
@@ -969,7 +969,7 @@
 "bV" = (
 /obj/machinery/hologram/holopad/longrange,
 /obj/floor_decal/industrial/outline/yellow,
-/obj/machinery/power/apc/shuttle/charon,
+/obj/machinery/power/apc,
 /obj/structure/cable/cyan,
 /obj/machinery/camera/network/exploration_shuttle{
 	c_tag = "Charon - Cockpit";
@@ -1244,7 +1244,7 @@
 /obj/floor_decal/corner/green{
 	dir = 5
 	},
-/obj/machinery/power/apc/shuttle/charon{
+/obj/machinery/power/apc{
 	dir = 8
 	},
 /obj/structure/cable/cyan{
@@ -1832,7 +1832,7 @@
 "dW" = (
 /obj/structure/cable/cyan,
 /obj/structure/table/steel_reinforced,
-/obj/machinery/power/apc/shuttle/charon{
+/obj/machinery/power/apc{
 	name = "south bump";
 	pixel_y = -28
 	},
@@ -2110,7 +2110,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/power/apc/shuttle/charon{
+/obj/machinery/power/apc{
 	dir = 4
 	},
 /obj/structure/cable/cyan,
@@ -2123,7 +2123,7 @@
 "eF" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/structure/table/steel_reinforced,
-/obj/machinery/power/apc/shuttle/charon{
+/obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
 	pixel_y = 24
@@ -3713,7 +3713,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/obj/machinery/power/apc/hyper/shuttle/charon{
+/obj/machinery/power/apc/hyper{
 	dir = 4;
 	pixel_x = 26
 	},
@@ -4468,7 +4468,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
-/obj/machinery/power/apc/hyper/shuttle/charon{
+/obj/machinery/power/apc/hyper{
 	dir = 8;
 	pixel_x = -27
 	},
@@ -5160,8 +5160,7 @@
 "lU" = (
 /obj/machinery/power/apc/hyper{
 	name = "east bump";
-	pixel_y = -24;
-	req_access = list()
+	pixel_y = -24
 	},
 /obj/structure/cable/green{
 	d2 = 4;
@@ -7166,8 +7165,7 @@
 /obj/machinery/power/apc{
 	dir = 1;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = list(list("ACCESS_ENGINE_EQUIP","ACCESS_ATMOS"))
+	pixel_y = 24
 	},
 /obj/structure/cable/green{
 	d2 = 2;

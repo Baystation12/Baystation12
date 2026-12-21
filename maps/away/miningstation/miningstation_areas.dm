@@ -9,6 +9,7 @@
 /area/miningstation/kitchen
 	name = "Kitchen"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/walkin
 	name = "Walk-In"
@@ -45,14 +46,17 @@
 /area/miningstation/hangarhall
 	name = "Hangar Hall"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/operationshall
 	name = "Operations Hall"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/operationshall2
 	name = "Operations Hall"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/dormhall
 	name = "Dormitory Hall"
@@ -69,6 +73,7 @@
 /area/miningstation/dorms3
 	name = "Dormitory"
 	icon_state = "storage"
+	apc_req_access = list(access_merchant)
 
 /area/miningstation/bathroom
 	name = "Showers"
@@ -81,14 +86,17 @@
 /area/miningstation/prep2
 	name = "Suit Storage"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/vault
 	name = "Secure Storage"
 	icon_state = "storage"
+	apc_req_access = list(list(access_engine_equip, access_atmospherics))
 
 /area/miningstation/surgery
 	name = "Operating Room"
 	icon_state = "surgery"
+	apc_req_access = list(access_merchant)
 
 /area/miningstation/intensive
 	name = "Intensive"

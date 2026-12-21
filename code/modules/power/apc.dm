@@ -255,6 +255,8 @@
 	if(autoname)
 		SetName("\improper [area.name] APC")
 	area.apc = src
+	if (!isnull(area.apc_req_access))
+		req_access = area.apc_req_access.Copy()
 
 	. = ..()
 

@@ -179,7 +179,6 @@
 
 /obj/machinery/power/apc/debug/skrell
 	cell_type = /obj/item/cell/infinite
-	req_access = list(access_skrellscoutship)
 
 #undef WEBHOOK_SUBMAP_LOADED_SKRELL
 

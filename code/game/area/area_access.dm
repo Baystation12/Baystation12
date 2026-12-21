@@ -1,5 +1,7 @@
 /// List (`string (access_*)`). Access requirements for the area. Used for autosetting access on doors, etc.
 /area/var/list/req_access = list()
+/// List (`string (access_*)`). Access requirements for the area's APC. Will override the APC's req_access if set.
+/area/var/list/apc_req_access = null
 /// Boolean. Whether or not the area is considered 'secure'. Unsecure areas will have doors between them use access diff; secure ones use union.
 /area/var/secure = TRUE
 

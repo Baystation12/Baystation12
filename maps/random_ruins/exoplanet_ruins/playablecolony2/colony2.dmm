@@ -272,8 +272,7 @@
 	dir = 1;
 	locked = 0;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/structure/closet/crate/med_crate/oxyloss,
 /turf/simulated/floor/tiled/dark/monotile,
@@ -1117,8 +1116,7 @@
 	dir = 1;
 	locked = 0;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/item/clamp,
 /obj/item/clamp,
@@ -1148,8 +1146,7 @@
 	dir = 4;
 	locked = 0;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = newlist()
+	pixel_x = 24
 	},
 /obj/floor_decal/corner/paleblue{
 	dir = 6
@@ -1441,8 +1438,7 @@
 	dir = 1;
 	locked = 0;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/floor_decal/corner/paleblue/mono,
 /turf/simulated/floor/tiled/dark/monotile,
@@ -1747,8 +1743,7 @@
 /obj/machinery/power/apc{
 	locked = 0;
 	name = "south bump";
-	pixel_y = -28;
-	req_access = list()
+	pixel_y = -28
 	},
 /obj/floor_decal/corner/paleblue/mono,
 /turf/simulated/floor/tiled/dark/monotile,
@@ -2258,8 +2253,7 @@
 	dir = 1;
 	locked = 0;
 	name = "north bump";
-	pixel_y = 24;
-	req_access = newlist()
+	pixel_y = 24
 	},
 /obj/structure/cable{
 	d2 = 2;
@@ -2486,8 +2480,7 @@
 	dir = 4;
 	locked = 0;
 	name = "east bump";
-	pixel_x = 24;
-	req_access = newlist()
+	pixel_x = 24
 	},
 /obj/structure/cable,
 /obj/machinery/atmospherics/unary/vent_pump/high_volume/external_air{
