@@ -234,7 +234,7 @@
 				. = AM
 
 /mob/proc/check_space_footing()	//checks for gravity or maglockable turfs to prevent space related movement
-	if(has_gravity() || anchored || buckled)
+	if(has_gravity() || anchored || buckled || !gravity_affected)
 		return 1
 
 	if(Check_Shoegrip())
@@ -246,7 +246,7 @@
 	return 0
 
 /mob/proc/Check_Shoegrip()
-	return 0
+	return !gravity_affected
 
 //return 1 if slipped, 0 otherwise
 /mob/proc/handle_spaceslipping()

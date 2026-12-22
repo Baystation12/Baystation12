@@ -362,6 +362,8 @@
 	return 0
 
 /mob/has_gravity()
+	if (!gravity_affected)
+		return FALSE
 	if(!lastarea)
 		lastarea = get_area(src)
 	if(!lastarea || !lastarea.has_gravity())

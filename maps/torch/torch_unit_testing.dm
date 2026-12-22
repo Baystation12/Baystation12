@@ -86,7 +86,8 @@
 		/area/template_noop,
 		/area/bluespace_interlude,
 		/area/bluespace_interlude/platform,
-		/area/bluespace_interlude/surroundings
+		/area/bluespace_interlude/surroundings,
+		/area/cosmic_dark
 	)
 
 /datum/unit_test/zas_area_test/cargo_bay

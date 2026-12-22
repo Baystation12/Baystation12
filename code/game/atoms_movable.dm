@@ -12,6 +12,8 @@
 
 	/// Bitflag (Directionals). Direction of the last movement. Generally passed to `step()` as the `dir` parameter. Set during `Move()`.
 	var/last_move = FLAGS_OFF
+	/// Whether the mob is gravity affected
+	var/gravity_affected = TRUE
 	/// Boolean. Whether or not the atom is considered anchored.
 	var/anchored = FALSE
 	/// Integer. The atom's current movement speed, calculated as the difference between `world.time` and `l_move_time`. Set during `Move()`.
@@ -91,7 +93,7 @@
 	if(!simulated)
 		return TRUE
 
-	if(has_gravity())
+	if(has_gravity() || !gravity_affected)
 		return TRUE
 
 	if(pulledby)
