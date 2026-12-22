@@ -109,6 +109,8 @@
 	var/welded_file = 'icons/obj/doors/station/welded.dmi'
 	var/emag_file = 'icons/obj/doors/station/emag.dmi'
 
+	var/animate_panel = TRUE
+
 	uncreated_component_parts = list(
 		/obj/item/stock_parts/radio/receiver,
 		/obj/item/stock_parts/power/apc
@@ -119,6 +121,8 @@
 		/singleton/public_access/public_method/airlock_toggle_bolts
 	)
 	stock_part_presets = list(/singleton/stock_part_preset/radio/receiver/airlock = 1)
+
+	var/base_state = ""
 
 /obj/machinery/door/airlock/get_material()
 	return SSmaterials.get_material_by_name(mineral ? mineral : MATERIAL_STEEL)
@@ -620,28 +624,21 @@ About the new airlock wires panel:
 	else
 		return 0
 
-
 /obj/machinery/door/airlock/on_update_icon(state = 0, should_update_overlays = TRUE)
-	if(connections in list(NORTH, SOUTH, NORTH|SOUTH))
-		if(connections in list(WEST, EAST, EAST|WEST))
-			set_dir(SOUTH)
-		else
-			set_dir(EAST)
-	else
-		set_dir(SOUTH)
+	update_dir()
 
 	switch(state)
 		if(0)
 			if(density)
-				icon_state = "closed"
+				icon_state = "[base_state]closed"
 				state = AIRLOCK_CLOSED
 			else
-				icon_state = "open"
+				icon_state = "[base_state]open"
 				state = AIRLOCK_OPEN
 		if(AIRLOCK_OPEN)
-			icon_state = "open"
+			icon_state = "[base_state]open"
 		if(AIRLOCK_CLOSED)
-			icon_state = "closed"
+			icon_state = "[base_state]closed"
 		if(AIRLOCK_OPENING, AIRLOCK_CLOSING, AIRLOCK_EMAG, AIRLOCK_DENY)
 			icon_state = "blank"
 
@@ -670,7 +667,6 @@ About the new airlock wires panel:
 	broken_door.icon = icon
 	broken_door.dir = dir
 	qdel_self()
-
 
 /// Sets an airlock's overlays _and_ lighting, per the airlock state.set_airlock_overlays(state)
 /// Note that this is the only use of the state variable.
@@ -762,7 +758,10 @@ About the new airlock wires panel:
 	if(welded)
 		new_overlays += welded_file
 	if(p_open)
-		new_overlays += panel_file
+		if (animate_panel)
+			new_overlays += panel_file
+		else
+			new_overlays += overlay_image(panel_file, base_state)
 	if(brace)
 		brace.update_icon()
 		new_overlays += image(brace.icon, brace.icon_state)
@@ -780,23 +779,23 @@ About the new airlock wires panel:
 	switch(animation)
 		if("opening")
 			set_airlock_overlays(AIRLOCK_OPENING)
-			flick("opening", src)//[stat ? "_stat":]
+			flick("[base_state]opening", src)//[stat ? "_stat":]
 			update_icon(AIRLOCK_OPEN, FALSE)
 		if("closing")
 			set_airlock_overlays(AIRLOCK_CLOSING)
-			flick("closing", src)
+			flick("[base_state]closing", src)
 			update_icon(AIRLOCK_CLOSED, FALSE)
 		if("deny")
 			set_airlock_overlays(AIRLOCK_DENY)
 			if(density && arePowerSystemsOn())
-				flick("deny", src)
+				flick("[base_state]deny", src)
 				if(world.time > next_clicksound)
 					next_clicksound = world.time + CLICKSOUND_INTERVAL
 					playsound(src, open_failure_access_denied, 40)
 		if("emag")
 			set_airlock_overlays(AIRLOCK_EMAG)
 			if(density && arePowerSystemsOn())
-				flick("deny", src)
+				flick("[base_state]deny", src)
 		else
 			update_icon()
 
@@ -1141,7 +1140,7 @@ About the new airlock wires panel:
 	return ..()
 
 /obj/machinery/door/airlock/deconstruct(mob/user, moved = FALSE)
-	var/obj/structure/door_assembly/da = new assembly_type(src.loc)
+	var/obj/structure/door_assembly/da = new assembly_type(src.loc, src)
 	if (istype(da, /obj/structure/door_assembly/multi_tile))
 		da.set_dir(src.dir)
 	if(mineral)
@@ -1233,22 +1232,23 @@ About the new airlock wires panel:
 	if(!can_close(forced))
 		return 0
 
-	if(safe)
+	if (!(atom_flags & ATOM_FLAG_CHECKS_BORDER))
+		if(safe)
+			for(var/turf/turf in locs)
+				for(var/atom/movable/AM in turf)
+					if(AM.blocks_airlock())
+						close_door_at = world.time + 6
+						return
+
+		var/crushed = FALSE
 		for(var/turf/turf in locs)
 			for(var/atom/movable/AM in turf)
-				if(AM.blocks_airlock())
-					close_door_at = world.time + 6
-					return
-
-	var/crushed = FALSE
-	for(var/turf/turf in locs)
-		for(var/atom/movable/AM in turf)
-			if (AM != src && AM.airlock_can_crush())
-				AM.airlock_crush(door_crush_damage)
-				crushed = TRUE
-	if (crushed)
-		damage_health(door_crush_damage, DAMAGE_BRUTE)
-		use_power_oneoff(door_crush_damage * 100)		// Uses bunch extra power for crushing the target.
+				if (AM != src && AM.airlock_can_crush())
+					AM.airlock_crush(door_crush_damage)
+					crushed = TRUE
+		if (crushed)
+			damage_health(door_crush_damage, DAMAGE_BRUTE)
+			use_power_oneoff(door_crush_damage * 100)		// Uses bunch extra power for crushing the target.
 
 	use_power_oneoff(360)	//360 W seems much more appropriate for an actuator moving an industrial door capable of crushing people
 	if(arePowerSystemsOn())

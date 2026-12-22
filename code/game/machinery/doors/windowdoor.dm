@@ -1,47 +1,42 @@
 /obj/machinery/door/window
+	parent_type = /obj/machinery/door/airlock
 	name = "interior door"
 	desc = "A strong door."
 	icon = 'icons/obj/doors/windoor.dmi'
 	icon_state = "left"
-	var/base_state = "left"
 	health_min_damage = 4
-	damage_hitsound = 'sound/effects/Glasshit.ogg'
 	health_max = 150 //If you change this, consiter changing ../door/window/brigdoor/ health at the bottom of this .dm file
-	visible = FALSE
-	use_power = POWER_USE_OFF
-	stat_immune = MACHINE_STAT_NOSCREEN | MACHINE_STAT_NOINPUT | MACHINE_STAT_NOPOWER
-	uncreated_component_parts = null
 	atom_flags = ATOM_FLAG_NO_TEMP_CHANGE | ATOM_FLAG_CHECKS_BORDER
-	opacity = 0
-	var/obj/item/airlock_electronics/electronics = null
-	explosion_resistance = 5
 	pry_mod = 0.5
+	open_sound_powered = 'sound/machines/windowdoor.ogg'
+	close_sound_powered = 'sound/machines/windowdoor.ogg'
+	base_state = "left"
+	var/facing = "l"
+	open_layer = CLOSED_DOOR_LAYER
+	opacity = FALSE
+	fill_file = null
+	glass_file = null
+	animate_panel = FALSE
+	autoclose_suppress_on_manual_open = TRUE
+	normal_speed_duration = 5 SECONDS
 
-/obj/machinery/door/window/New()
+/obj/machinery/door/window/New(newloc, obj/structure/windoor_assembly/assembly)
 	..()
-	update_nearby_tiles()
 
-/obj/machinery/door/window/Initialize(mapload, obj/structure/windoor_assembly/assembly)
-	if(assembly)
-		set_dir(assembly.dir)
-		set_density(0)
-		if(assembly.electronics)
-			if(assembly.electronics.autoset)
-				autoset_access = TRUE // Being careful in case of subtypes or something.
-			else
-				req_access = assembly.electronics.conf_access
-				if(assembly.electronics.one_access)
-					req_access = list(req_access)
-				autoset_access = FALSE
-			electronics = assembly.electronics
-			electronics.forceMove(src)
+	if (assembly && istype(assembly))
+		facing = assembly.facing
+		switch (assembly.facing)
+			if ("l")
+				base_state = "left"
+			if ("r")
+				base_state = "right"
+
+/obj/machinery/door/window/Initialize()
 	. = ..()
+	glass = TRUE // set after init to avoid sprite issues
 
-/obj/machinery/door/window/on_update_icon()
-	if(density)
-		icon_state = base_state
-	else
-		icon_state = "[base_state]open"
+/obj/machinery/door/window/update_dir()
+	return
 
 /obj/machinery/door/window/proc/shatter(display_message = 1)
 	new /obj/item/material/shard(src.loc)
@@ -65,32 +60,6 @@
 /obj/machinery/door/window/deconstruct(mob/user, moved = FALSE)
 	shatter()
 
-/obj/machinery/door/window/Destroy()
-	set_density(0)
-	update_nearby_tiles()
-	return ..()
-
-/obj/machinery/door/window/Bumped(atom/movable/AM as mob|obj)
-	if (!( ismob(AM) ))
-		var/mob/living/bot/bot = AM
-		if(istype(bot))
-			if(density && src.check_access(bot.botcard))
-				open()
-				addtimer(new Callback(src, PROC_REF(close)), 5 SECONDS, TIMER_UNIQUE | TIMER_OVERRIDE)
-		return
-	var/mob/M = AM // we've returned by here if M is not a mob
-	if (src.operating)
-		return
-	if (src.density && (!issmall(M) || ishuman(M) || issilicon(M)) && src.allowed(AM))
-		open()
-		var/open_timer
-		if(src.check_access(null))
-			open_timer = 5 SECONDS
-		else //secure doors close faster
-			open_timer = 2 SECONDS
-		addtimer(new Callback(src, PROC_REF(close)), open_timer, TIMER_UNIQUE | TIMER_OVERRIDE)
-	return
-
 /obj/machinery/door/window/CanPass(atom/movable/mover, turf/target, height=0, air_group=0)
 	if(istype(mover) && mover.checkpass(PASS_FLAG_GLASS))
 		return 1
@@ -108,137 +77,11 @@
 	else
 		return 1
 
-/obj/machinery/door/window/open()
-	if (operating == DOOR_OPERATING_YES) //doors can still open when emag-disabled
-		return 0
-	if (!src.operating) //in case of emag
-		src.operating = DOOR_OPERATING_YES
-
-	icon_state = "[src.base_state]open"
-	flick("[src.base_state]opening", src)
-	playsound(src.loc, 'sound/machines/windowdoor.ogg', 100, 1)
-	addtimer(new Callback(src, PROC_REF(open_final)), 1 SECOND, TIMER_UNIQUE | TIMER_OVERRIDE)
-
-	return 1
-
-/obj/machinery/door/window/proc/open_final()
-	explosion_resistance = 0
-	set_density(FALSE)
-	update_icon()
-	update_nearby_tiles()
-
-	if(operating == DOOR_OPERATING_YES) //emag again
-		operating = DOOR_OPERATING_NO
-
-/obj/machinery/door/window/close()
-	if (src.operating)
-		return 0
-	operating = DOOR_OPERATING_YES
-	flick("[base_state]closing", src)
-	playsound(src.loc, 'sound/machines/windowdoor.ogg', 100, 1)
-	set_density(1)
-	update_icon()
-	explosion_resistance = initial(explosion_resistance)
-	update_nearby_tiles()
-
-	addtimer(new Callback(src, PROC_REF(close_final)), 1 SECOND, TIMER_UNIQUE | TIMER_OVERRIDE)
-	return TRUE
-
-/obj/machinery/door/window/proc/close_final()
-	operating = DOOR_OPERATING_NO
-
 /obj/machinery/door/window/on_death()
 	shatter()
 
-/obj/machinery/door/window/physical_attack_hand(mob/user)
-	if(istype(user,/mob/living/carbon/human))
-		var/mob/living/carbon/human/H = user
-		if(H.species.can_shred(H))
-			playsound(src.loc, 'sound/effects/Glasshit.ogg', 75, 1)
-			visible_message(SPAN_DANGER("[user] smashes against the [src.name]."), 1)
-			damage_health(25, DAMAGE_BRUTE)
-			return TRUE
-
-/obj/machinery/door/window/emag_act(remaining_charges, mob/user)
-	if (emagged)
-		to_chat(user, SPAN_WARNING("\The [src] has already been locked open."))
-		return FALSE
-	if (!operable())
-		to_chat(user, SPAN_WARNING("\The [src] is not functioning and doesn't respond to your attempt to short the circuitry."))
-		return FALSE
-
-	operating = DOOR_OPERATING_BROKEN
-	emagged = TRUE
-	to_chat(user, SPAN_NOTICE("You short out \the [src]'s internal circuitry, locking it open!"))
-	if (density)
-		flick("[base_state]spark", src)
-		addtimer(new Callback(src, PROC_REF(open)), 6, TIMER_UNIQUE | TIMER_OVERRIDE)
-	return TRUE
-
-/obj/machinery/door/window/emp_act(severity)
-	if(prob(20/severity))
-		spawn(0)
-			open()
-	..()
-
 /obj/machinery/door/window/CanFluidPass(coming_from)
 	return !density || ((dir in GLOB.cardinal) && coming_from != dir)
-
-/obj/machinery/door/window/use_tool(obj/item/I, mob/living/user, list/click_params)
-	if (operating == DOOR_OPERATING_YES)
-		return ..()
-
-	//Emags and ninja swords? You may pass.
-	if (istype(I, /obj/item/melee/energy/blade))
-		if(emag_act(10, user))
-			var/datum/effect/spark_spread/spark_system = new /datum/effect/spark_spread()
-			spark_system.set_up(5, 0, src.loc)
-			spark_system.start()
-			playsound(src.loc, "sparks", 50, 1)
-			playsound(src.loc, 'sound/weapons/blade1.ogg', 50, 1)
-			visible_message(SPAN_WARNING("The glass door was sliced open by [user]!"))
-		return TRUE
-
-	//If it's emagged, crowbar can pry electronics out.
-	if (operating == DOOR_OPERATING_BROKEN && isCrowbar(I))
-		playsound(src.loc, 'sound/items/Crowbar.ogg', 100, 1)
-		user.visible_message("\The [user] starts removing the electronics from the windoor.", "You start to remove electronics from the windoor.")
-		if (do_after(user, 4 SECONDS, src, DO_REPAIR_CONSTRUCT))
-			to_chat(user, SPAN_NOTICE("You removed the windoor electronics!"))
-
-			var/obj/structure/windoor_assembly/wa = new/obj/structure/windoor_assembly(src.loc)
-			if (istype(src, /obj/machinery/door/window/brigdoor))
-				wa.secure = "secure_"
-				wa.SetName("Secure Wired Windoor Assembly")
-			else
-				wa.SetName("Wired Windoor Assembly")
-			if (src.base_state == "right" || src.base_state == "rightsecure")
-				wa.facing = "r"
-			wa.set_dir(src.dir)
-			wa.state = "02"
-			wa.update_icon()
-
-			shatter(src)
-			operating = DOOR_OPERATING_NO
-		return TRUE
-
-	if (allowed(user))
-		if (density)
-			open()
-		else
-			if (emagged)
-				to_chat(user, SPAN_WARNING("\The [src] seems to be stuck and refuses to close!"))
-				return TRUE
-			close()
-		return TRUE
-
-	else if (density)
-		flick("[base_state]deny", src)
-		return TRUE
-
-/obj/machinery/door/window/create_electronics(electronics_type = /obj/item/airlock_electronics)
-	electronics = ..()
-	return electronics
 
 /obj/machinery/door/window/brigdoor
 	name = "secure door"
@@ -248,7 +91,17 @@
 	var/id = null
 	health_max = 300
 	pry_mod = 0.65
+	normal_speed_duration = 2 SECONDS
 
+/obj/machinery/door/window/brigdoor/New(newloc, obj/structure/windoor_assembly/assembly)
+	..()
+
+	if (assembly && istype(assembly))
+		switch (assembly.facing)
+			if ("l")
+				base_state = "leftsecure"
+			if ("r")
+				base_state = "rightsecure"
 
 /obj/machinery/door/window/northleft
 	dir = NORTH
@@ -266,21 +119,25 @@
 	dir = NORTH
 	icon_state = "right"
 	base_state = "right"
+	facing = "r"
 
 /obj/machinery/door/window/eastright
 	dir = EAST
 	icon_state = "right"
 	base_state = "right"
+	facing = "r"
 
 /obj/machinery/door/window/westright
 	dir = WEST
 	icon_state = "right"
 	base_state = "right"
+	facing = "r"
 
 /obj/machinery/door/window/southright
 	dir = SOUTH
 	icon_state = "right"
 	base_state = "right"
+	facing = "r"
 
 /obj/machinery/door/window/brigdoor/northleft
 	dir = NORTH
@@ -298,18 +155,22 @@
 	dir = NORTH
 	icon_state = "rightsecure"
 	base_state = "rightsecure"
+	facing = "r"
 
 /obj/machinery/door/window/brigdoor/eastright
 	dir = EAST
 	icon_state = "rightsecure"
 	base_state = "rightsecure"
+	facing = "r"
 
 /obj/machinery/door/window/brigdoor/westright
 	dir = WEST
 	icon_state = "rightsecure"
 	base_state = "rightsecure"
+	facing = "r"
 
 /obj/machinery/door/window/brigdoor/southright
 	dir = SOUTH
 	icon_state = "rightsecure"
 	base_state = "rightsecure"
+	facing = "r"
