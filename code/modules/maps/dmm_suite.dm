@@ -276,6 +276,7 @@ GLOBAL_TYPED_NEW(maploader, /dmm_suite)
 		/obj/effect,
 		/obj/item,
 		/obj/machinery,
+		/obj/quicksand,
 		/obj/structure,
 	)
 
