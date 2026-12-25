@@ -288,6 +288,52 @@
 	worn_state = "dress_fire"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO
 
+/obj/item/clothing/under/dress/colorable
+	name = "strapless midi dress"
+	desc = "A one-piece fashionable garment."
+	icon_state = "midi_dress"
+	worn_state = "midi_dress"
+	body_parts_covered = UPPER_TORSO | LOWER_TORSO
+
+/obj/item/clothing/under/dress/colorable/sleeveless
+	name = "sleeveless A-line dress"
+	desc = "When you want a little skirt in your dress."
+	icon_state = "shortsleeve_dress"
+	worn_state = "shortsleeve_dress"
+
+/obj/item/clothing/under/dress/colorable/longsleeve
+	name = "longsleeve A-line dress"
+	desc = "For times when long sleeves are just not conservative enough."
+	icon_state = "longsleeve_dress"
+	worn_state = "longsleeve_dress"
+	body_parts_covered = UPPER_TORSO | LOWER_TORSO | ARMS
+
+/obj/item/clothing/under/dress/colorable/evening_gown
+	name = "evening gown"
+	desc = "A dress that reaches the ground, a massive tripping hazard."
+	icon_state = "evening_gown"
+	worn_state = "evening_gown"
+	body_parts_covered = UPPER_TORSO | LOWER_TORSO | LEGS
+
+/obj/item/clothing/under/dress/colorable/tea_dress
+	name = "tea-length dress"
+	desc = "A dress that reaches the ground, a massive tripping hazard."
+	icon_state = "tea_dress"
+	worn_state = "tea_dress"
+	body_parts_covered = UPPER_TORSO | LOWER_TORSO | LEGS
+
+/obj/item/clothing/under/dress/colorable/open_shoulder
+	name = "open-shoulder dress"
+	desc = "A dress with exposed shoulders, how scandalous!"
+	icon_state = "open_shoulder_dress"
+	worn_state = "open_shoulder_dress"
+
+/obj/item/clothing/under/dress/colorable/asymmetric
+	name = "asymmetric dress"
+	desc = "Perfect for that Selenian gala invitation you've received."
+	icon_state = "asymm_dress"
+	worn_state = "asymm_dress"
+
 /obj/item/clothing/under/dress/dress_fire
 	name = "flame dress"
 	desc = "A small black dress with blue flames print on it."
@@ -524,6 +570,7 @@
 	item_state = "mai_yang"
 	worn_state = "mai_yang"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS
+
 
 /obj/item/clothing/under/abaya
 	name = "abaya"
