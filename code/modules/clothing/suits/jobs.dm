@@ -262,6 +262,19 @@
 	name = "black suit jacket"
 	color = "#1f1f1f"
 
+/obj/item/clothing/suit/storage/toggle/suit/blazer
+	name = "blazer"
+	desc = "For when you want to play ball sports like an aristocrat."
+	icon_state = "blazer"
+	blood_overlay_type = "coatblood"
+	body_parts_covered = UPPER_TORSO|ARMS
+	valid_accessory_slots = list(ACCESSORY_SLOT_INSIGNIA)
+
+/obj/item/clothing/suit/storage/toggle/suit/blazer/long
+	name = "long blazer"
+	desc = "For when you want to play ball sports like an aristocrat."
+	icon_state = "longblazer"
+
 //Medical
 /obj/item/clothing/suit/storage/toggle/fr_jacket
 	name = "first responder jacket"

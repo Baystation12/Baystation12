@@ -96,6 +96,13 @@
 	dress_c += /obj/item/clothing/under/skirt_c/dress_elegant
 	dress_c += /obj/item/clothing/under/skirt_c/dress_stripes
 	dress_c += /obj/item/clothing/under/skirt_c/dress_flowers
+	dress_c += /obj/item/clothing/under/dress/colorable
+	dress_c += /obj/item/clothing/under/dress/colorable/sleeveless
+	dress_c += /obj/item/clothing/under/dress/colorable/longsleeve
+	dress_c += /obj/item/clothing/under/dress/colorable/evening_gown
+	dress_c += /obj/item/clothing/under/dress/colorable/tea_dress
+	dress_c += /obj/item/clothing/under/dress/colorable/open_shoulder
+	dress_c += /obj/item/clothing/under/dress/colorable/asymmetric
 	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(dress_c)
 
 /datum/gear/uniform/abaya
