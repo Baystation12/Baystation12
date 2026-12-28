@@ -50,6 +50,8 @@
 	var/ear_damage = null	//Carbon
 	var/stuttering = null	//Carbon
 	var/slurring = null		//Carbon
+	///Carbon, Percent chance to apply a set level of stutter per spoken word
+	var/base_stutter = 0
 
 	var/job = null//Living
 	var/list/obj/aura/auras = null //Basically a catch-all aura/force-field thing.

@@ -14,25 +14,44 @@
 		unstuttered_words -= word //Remove from unstuttered words so we don't stutter it again.
 		var/index = split_phrase.Find(word) //Find the word in the split phrase so we can replace it.
 
-		//Search for dipthongs (two letters that make one sound.)
-		var/first_sound = copytext_char(word,1,3)
-		var/first_letter = copytext_char(word,1,2)
-		if(lowertext(first_sound) in list("ch","th","sh"))
-			first_letter = first_sound
-
-		//Repeat the first letter to create a stutter.
-		var/rnum = rand(1,3)
-		switch(rnum)
-			if(1)
-				word = "[first_letter]-[word]"
-			if(2)
-				word = "[first_letter]-[first_letter]-[word]"
-			if(3)
-				word = "[first_letter]-[word]"
+		word = stutter_word(word)
 
 		split_phrase[index] = word
 
-	return sanitize(jointext(split_phrase," "))
+	return sanitize(jointext(split_phrase," "), 0)
+
+/// Repeats a word's first sound, after any leading markup characters.
+/proc/stutter_word(word)
+	var/static/list/leading = list("*", "_", "~", "|", "\"", "'", "(", "-", "/")
+	var/start = 1
+	while (start <= length_char(word) && (copytext_char(word, start, start + 1) in leading))
+		start++
+	if (start > length_char(word))
+		return word
+
+	//Two letters that make one sound.
+	var/sound = copytext_char(word, start, start + 2)
+	if (!(lowertext(sound) in list("ch","th","sh")))
+		sound = copytext_char(word, start, start + 1)
+	if (lowertext(sound) == uppertext(sound)) //Not a letter.
+		return word
+
+	var/repeat = rand(1,3) == 2 ? "[sound]-[sound]-" : "[sound]-"
+	return "[copytext_char(word, 1, start)][repeat][copytext_char(word, start)]"
+
+/// Stutters each word of phrase with a percent chance.
+/proc/BaseStutter(phrase, chance)
+	var/list/words = splittext(html_decode(phrase), " ")
+	var/changed = FALSE
+	for (var/i in 1 to length(words))
+		if (!prob(chance))
+			continue
+		var/stuttered = stutter_word(words[i])
+		if (stuttered != words[i])
+			words[i] = stuttered
+			changed = TRUE
+	// No length limit: stuttering must not drop a long message.
+	return changed ? sanitize(jointext(words, " "), 0) : phrase
 
 /proc/Stagger(mob/M,d) //Technically not a filter, but it relates to drunkenness.
 	step(M, pick(d,turn(d,90),turn(d,-90)))

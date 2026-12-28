@@ -270,6 +270,7 @@
 	character.pronouns = pronouns
 	character.age = age
 	character.b_type = b_type
+	character.base_stutter = stutter
 
 	character.eye_color = eye_color
 

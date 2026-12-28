@@ -135,6 +135,14 @@ var/global/list/channel_to_radio_key = new
 	var/verb = message_data[2]
 
 	. = 0
+	var/static/list/stutter_verbs = list("stammers", "stutters", "falters", "sputters")
+
+	if (base_stutter)
+		var/stuttered = BaseStutter(message, base_stutter)
+		if (stuttered != message)
+			message = stuttered
+			verb = pick(stutter_verbs)
+			. = 1
 
 	if(slurring)
 		message = slur(message)
@@ -142,7 +150,7 @@ var/global/list/channel_to_radio_key = new
 		. = 1
 	else if(stuttering)
 		message = NewStutter(message)
-		verb = pick("stammers","stutters")
+		verb = pick(stutter_verbs)
 		. = 1
 	else if(has_chem_effect(CE_SQUEAKY, 1))
 		message = "<span style='font-family: Comic Sans MS'>[message]</span>"
@@ -239,7 +247,6 @@ var/global/list/channel_to_radio_key = new
 	message = trim_left(message)
 	message = handle_autohiss(message, speaking)
 	message = format_say_message(message)
-	message = process_chat_markup(message)
 
 	if(speaking && !speaking.can_be_spoken_properly_by(src))
 		message = speaking.muddle(message)
@@ -249,6 +256,9 @@ var/global/list/channel_to_radio_key = new
 		if(handle_speech_problems(message_data))
 			message = message_data[1]
 			verb = message_data[2]
+
+	// After speech problems, which re-encode text and would escape markup tags.
+	message = process_chat_markup(message)
 
 	if(!message || message == "")
 		return 0

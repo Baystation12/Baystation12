@@ -21,6 +21,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	var/list/organ_data
 	var/list/rlimb_data
 	var/disabilities = 0
+	var/stutter = 0
 	var/list/picked_traits
 
 
@@ -62,6 +63,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	pref.facial_hair_style = R.read("facial_style_name")
 	pref.b_type = R.read("b_type")
 	pref.disabilities = R.read("disabilities")
+	pref.stutter = R.read("stutter")
 	pref.organ_data = R.read("organ_data")
 	pref.rlimb_data = R.read("rlimb_data")
 	pref.body_markings = R.read("body_markings")
@@ -85,6 +87,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	W.write("eye_color", pref.eye_color)
 	W.write("b_type", pref.b_type)
 	W.write("disabilities", pref.disabilities)
+	W.write("stutter", pref.stutter)
 	W.write("organ_data", pref.organ_data)
 	W.write("rlimb_data", pref.rlimb_data)
 	W.write("body_markings", pref.body_markings)
@@ -120,6 +123,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 		pref.base_skin = ""
 
 	pref.disabilities	= sanitize_integer(pref.disabilities, 0, 65535, initial(pref.disabilities))
+	pref.stutter = sanitize_integer(pref.stutter, 0, 100, 0)
 	if(!istype(pref.organ_data)) pref.organ_data = list()
 	if(!istype(pref.rlimb_data)) pref.rlimb_data = list()
 	if (!istype(pref.picked_traits)) pref.picked_traits = list()
@@ -156,6 +160,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	. += "<br />[TBTN("age", pref.age, "Age")]"
 	. += "<br />[TBTN("blood_type", pref.b_type, "Blood Type")]"
 	. += "<br />[VTBTN("disabilities", NEARSIGHTED, pref.disabilities & NEARSIGHTED ? "Yes" : "No", "Glasses")]"
+	. += "<br />[TBTN("stutter_window", "[pref.stutter]%", "Stutter")]"
 
 	if (length(pref.body_descriptors))
 		for (var/entry in pref.body_descriptors)
@@ -683,6 +688,20 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 		pref.disabilities ^= disability_flag
 		return TOPIC_REFRESH_UPDATE_PREVIEW
 
+	else if (href_list["stutter_window"])
+		open_stutter_window(user)
+		return TOPIC_NOACTION
+
+	else if (href_list["stutter_change"] || href_list["stutter_set"])
+		var/level = pref.stutter + text2num(href_list["stutter_change"])
+		if (href_list["stutter_set"])
+			level = input(user, "Stutter chance per word (0-100).", "Stutter", pref.stutter) as num|null
+			if (isnull(level) || !CanUseTopic(user))
+				return TOPIC_NOACTION
+		pref.stutter = clamp(round(level), 0, 100)
+		open_stutter_window(user)
+		return TOPIC_REFRESH
+
 	else if (href_list["res_trait"])
 		if (!length(pref.picked_traits))
 			return
@@ -812,3 +831,10 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 		for (var/name in pref.organ_data)
 			if (name in list("heart", "eyes", "lungs", "liver", "kidneys"))
 				pref.organ_data[name] = "mechanical"
+
+/datum/category_item/player_setup_item/physical/body/proc/open_stutter_window(mob/user)
+	var/phrase = "Sir, the warrant officer walked on glass and bled to death again."
+	var/dat = "Level: [pref.stutter]%<br>[VBTN("stutter_change", -10, "-10")] [VBTN("stutter_change", 10, "+10")] [BTN("stutter_set", "Set")] [BTN("stutter_window", "Reroll")]<hr>[BaseStutter(phrase, pref.stutter)]"
+	var/datum/browser/popup = new(user, "stutter_test", "Stutter", 420, 220, src)
+	popup.set_content(dat)
+	popup.open()
