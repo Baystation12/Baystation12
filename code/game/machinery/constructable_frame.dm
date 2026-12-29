@@ -27,6 +27,7 @@
 
 /obj/machinery/constructable_frame/machine_frame
 	expected_machine_type = "machine"
+	obj_flags = OBJ_FLAG_CAN_TABLE | OBJ_FLAG_ROTATABLE
 
 /obj/machinery/constructable_frame/machine_frame/on_update_icon()
 	switch(construct_state && construct_state.type)
@@ -36,13 +37,6 @@
 			icon_state = "box_2"
 		else
 			icon_state = "box_0"
-
-/obj/machinery/constructable_frame/machine_frame/AltClick(mob/user)
-	if (!anchored)
-		set_dir(turn(dir, -90))
-		to_chat(user, SPAN_NOTICE("You turn \the [src] around."))
-		return TRUE
-	return ..()
 
 /obj/machinery/constructable_frame/machine_frame/deconstruct
 	anchored = TRUE
