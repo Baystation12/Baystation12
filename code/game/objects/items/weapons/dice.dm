@@ -47,6 +47,12 @@
 	icon_state = "d10010"
 	sides = 10
 
+/obj/item/dice/proc/get_face(result)
+	return "[result]"
+
+/obj/item/dice/d100/get_face(result)
+	return "[result % sides]0"
+
 /obj/item/dice/proc/roll_die()
 	var/result = rand(1, sides)
 	return list(result, "")
@@ -64,15 +70,17 @@
 	var/list/roll_result = roll_die()
 	var/result = roll_result[1]
 	var/comment = roll_result[2]
+	var/face = get_face(result)
 	icon_state = "[name][result]"
-	user.visible_message(SPAN_NOTICE("[user] has thrown [src]. It lands on [result]. [comment]"), \
-						 SPAN_NOTICE("You throw [src]. It lands on a [result]. [comment]"), \
-						 SPAN_NOTICE("You hear [src] landing on a [result]. [comment]"))
+	user.visible_message(SPAN_NOTICE("[user] has thrown [src]. It lands on [face]. [comment]"), \
+						 SPAN_NOTICE("You throw [src]. It lands on a [face]. [comment]"), \
+						 SPAN_NOTICE("You hear [src] landing on a [face]. [comment]"))
 
 /obj/item/dice/throw_impact()
 	..()
 	var/list/roll_result = roll_die()
 	var/result = roll_result[1]
 	var/comment = roll_result[2]
+	var/face = get_face(result)
 	icon_state = "[name][result]"
-	src.visible_message(SPAN_NOTICE("\The [src] lands on [result]. [comment]"))
+	src.visible_message(SPAN_NOTICE("\The [src] lands on [face]. [comment]"))
