@@ -34,7 +34,7 @@
 /datum/gear/uniform/skirt
 	allowed_roles = SEMIANDFORMAL_ROLES
 
-/datum/gear/uniform/skirt_c
+/datum/gear/uniform/office_skirt
 	allowed_roles = SEMIANDFORMAL_ROLES
 
 /datum/gear/uniform/casual_pants

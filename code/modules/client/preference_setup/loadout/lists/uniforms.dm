@@ -96,6 +96,13 @@
 	dress_c += /obj/item/clothing/under/skirt_c/dress_elegant
 	dress_c += /obj/item/clothing/under/skirt_c/dress_stripes
 	dress_c += /obj/item/clothing/under/skirt_c/dress_flowers
+	dress_c += /obj/item/clothing/under/dress/colorable
+	dress_c += /obj/item/clothing/under/dress/colorable/sleeveless
+	dress_c += /obj/item/clothing/under/dress/colorable/longsleeve
+	dress_c += /obj/item/clothing/under/dress/colorable/evening_gown
+	dress_c += /obj/item/clothing/under/dress/colorable/tea_dress
+	dress_c += /obj/item/clothing/under/dress/colorable/open_shoulder
+	dress_c += /obj/item/clothing/under/dress/colorable/asymmetric
 	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(dress_c)
 
 /datum/gear/uniform/abaya
@@ -108,10 +115,25 @@
 	path = /obj/item/clothing/under/skirt
 	flags = GEAR_HAS_TYPE_SELECTION
 
-/datum/gear/uniform/skirt_c
-	display_name = "short skirt, colour select"
+/datum/gear/uniform/office_skirt
+	display_name = "skirt selection, colourable"
 	path = /obj/item/clothing/under/skirt_c
 	flags = GEAR_HAS_COLOR_SELECTION
+
+/datum/gear/uniform/office_skirt/New()
+	..()
+	var/skirts_new = list()
+	skirts_new += /obj/item/clothing/under/skirt_c/long
+	skirts_new += /obj/item/clothing/under/skirt_c/casual
+	skirts_new += /obj/item/clothing/under/skirt_c/puffy
+	skirts_new += /obj/item/clothing/under/skirt_c/swept
+	skirts_new += /obj/item/clothing/under/skirt_c/plaid
+	skirts_new += /obj/item/clothing/under/skirt_c/pleated
+	skirts_new += /obj/item/clothing/under/skirt_c/high
+	skirts_new += /obj/item/clothing/under/skirt_c/skater
+	skirts_new += /obj/item/clothing/under/skirt_c/tube
+	skirts_new += /obj/item/clothing/under/skirt_c/straightlong
+	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(skirts_new)
 
 /datum/gear/uniform/casual_pants
 	display_name = "casual pants selection"

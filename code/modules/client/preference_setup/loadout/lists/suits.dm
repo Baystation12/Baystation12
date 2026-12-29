@@ -55,6 +55,18 @@
 	path = /obj/item/clothing/suit/storage/toggle/suit_double
 	flags = GEAR_HAS_COLOR_SELECTION
 
+/datum/gear/suit/blazer_custom
+	display_name = "blazer jacket, colour select"
+	path = /obj/item/clothing/suit/storage/toggle/suit/blazer
+	flags = GEAR_HAS_COLOR_SELECTION
+
+/datum/gear/suit/blazer_custom/New()
+	..()
+	var/blazers = list()
+	blazers += /obj/item/clothing/suit/storage/toggle/suit/blazer
+	blazers += /obj/item/clothing/suit/storage/toggle/suit/blazer/long
+	gear_tweaks += new/datum/gear_tweak/path/specified_types_list(blazers)
+
 /datum/gear/suit/hazard
 	display_name = "hazard vests"
 	path = /obj/item/clothing/suit/storage/hazardvest

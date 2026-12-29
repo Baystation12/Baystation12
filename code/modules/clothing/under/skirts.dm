@@ -15,13 +15,6 @@
 	worn_state = "skirt_khaki"
 	body_parts_covered = LOWER_TORSO
 
-/obj/item/clothing/under/skirt/swept
-	name = "swept skirt"
-	desc = "A skirt that is swept to one side."
-	icon_state = "skirt_swept"
-	worn_state = "skirt_swept"
-	body_parts_covered = LOWER_TORSO
-
 /obj/item/clothing/under/skirt/plaid_blue
 	name = "blue plaid skirt"
 	desc = "A preppy blue skirt with a white blouse."
@@ -119,3 +112,73 @@
 	worn_state = "dress_flowers"
 	body_parts_covered = UPPER_TORSO|LOWER_TORSO|LEGS
 	flags_inv = HIDETAIL
+
+/obj/item/clothing/under/skirt_c/casual
+	name = "casual skirt"
+	desc = "Not to be mistaken with the similarly named cut of steak."
+	icon_state = "skirt_casual"
+	worn_state = "skirt_casual"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/puffy
+	name = "puffy skirt"
+	desc = "The opposite of a pencil skirt."
+	icon_state = "skirt_puffy"
+	worn_state = "skirt_puffy"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/long
+	name = "long skirt"
+	desc = "Long enough to do a curtsy, if that's something you want to do."
+	icon_state = "skirt_long"
+	worn_state = "skirt_long"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/high
+	name = "high skirt"
+	desc = "For when covering your legs isn't enough."
+	icon_state = "skirt_high"
+	worn_state = "skirt_high"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/swept
+	name = "swept skirt"
+	desc = "When you want a little more skirt, but not too much."
+	icon_state = "skirt_swept"
+	worn_state = "skirt_swept"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/plaid
+	name = "plaid skirt"
+	desc = "Stick it to gender stereotypes and be the lumberjack you've perhaps always wanted to be."
+	icon_state = "skirt_plaid"
+	worn_state = "skirt_plaid"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/pleated
+	name = "pleated skirt"
+	desc = "Would go great with a sailor uniform."
+	icon_state = "skirt_pleated"
+	worn_state = "skirt_pleated"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/skater
+	name = "skater skirt"
+	desc = "For ice skating, skateboarding, or rollerskating."
+	icon_state = "skirt_skater"
+	worn_state = "skirt_skater"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/tube
+	name = "tube skirt"
+	desc = "A pencil skirt. But longer."
+	icon_state = "skirt_tube"
+	worn_state = "skirt_tube"
+	body_parts_covered = LOWER_TORSO
+
+/obj/item/clothing/under/skirt_c/straightlong
+	name = "straight long skirt"
+	desc = "Enough fabric for two skirts, and then some."
+	icon_state = "skirt_straightlong"
+	worn_state = "skirt_straightlong"
+	body_parts_covered = LOWER_TORSO
