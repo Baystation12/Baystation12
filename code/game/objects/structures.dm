@@ -58,7 +58,7 @@
 
 /obj/structure/use_weapon(obj/item/weapon, mob/living/user, list/click_params)
 	// Natural Weapon - Passthrough to generic attack
-	if (istype(weapon, /obj/item/natural_weapon))
+	if (istype(weapon, /obj/item/natural_weapon) && !istype(weapon, /obj/item/natural_weapon/colossus)) // TODO: debug if this entire block is actually needed
 		attack_generic(user, weapon.force, pick(weapon.attack_verb), damtype = weapon.damtype, dam_flags = weapon.damage_flags())
 		return TRUE
 

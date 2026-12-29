@@ -62,6 +62,14 @@
 			endgame_exits += loc
 			delete_me = 1
 			return
+		if ("cosmic_dark_entry")
+			GLOB.cosmic_dark_entries += loc
+			delete_me = 1
+			return
+		if ("cosmic_breach_point")
+			GLOB.cosmic_station_breach_points += loc
+			delete_me = 1
+			return
 
 	landmarks_list += src
 	return 1
